@@ -1,0 +1,17 @@
+# 本地运行环境（按 README / requirements 可重建）
+gnuradio-env/
+mamba-root/
+tools/
+
+# 运行生成的输出
+out/
+out_grc/
+out_grc_headless/
+out_mcp/
+
+# Python 缓存
+__pycache__/
+*.pyc
+
+# 本机工具配置（含绝对路径）
+opencode.json

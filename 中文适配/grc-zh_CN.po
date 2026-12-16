@@ -1,0 +1,8198 @@
+msgid ""
+msgstr ""
+"Project-Id-Version: GNU Radio Companion\n"
+"Language: zh_CN\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=1; plural=0;\n"
+
+msgid "#Info Bits (K)"
+msgstr "信息比特数 (K)"
+
+msgid "&Align"
+msgstr "对齐(&A)"
+
+msgid "&Build"
+msgstr "生成(&B)"
+
+msgid "&Console"
+msgstr "控制台(&C)"
+
+msgid "&Edit"
+msgstr "编辑(&E)"
+
+msgid "&File"
+msgstr "文件(&F)"
+
+msgid "&Filter Design Tool"
+msgstr "滤波器设计工具(&F)"
+
+msgid "&Get Involved"
+msgstr "参与贡献(&G)"
+
+msgid "&Help"
+msgstr "帮助(&H)"
+
+msgid "&Keys"
+msgstr "快捷键(&K)"
+
+msgid "&More"
+msgstr "更多(&M)"
+
+msgid "&OOT Module Browser"
+msgstr "OOT 模块浏览器(&O)"
+
+msgid "&Panels"
+msgstr "面板(&P)"
+
+msgid "&Toolbars"
+msgstr "工具栏(&T)"
+
+msgid "&Tools"
+msgstr "工具(&T)"
+
+msgid "&Types"
+msgstr "数据类型(&T)"
+
+msgid "&View"
+msgstr "视图(&V)"
+
+msgid "2X Interpolation"
+msgstr "2 倍插值"
+
+msgid "2x Sample Rate"
+msgstr "2 倍采样率"
+
+msgid "3 dB Time-Bandwidth Product"
+msgstr "3 dB 时间带宽积"
+
+msgid "<Open Properties>"
+msgstr "<打开属性>"
+
+msgid "A-posteriori In"
+msgstr "后验输入"
+
+msgid "A-posteriori Out"
+msgstr "后验输出"
+
+msgid "AGC"
+msgstr "自动增益控制"
+
+msgid "AGC Setpoint (-60dB - 0dB)'"
+msgstr "AGC 设定值 (-60dB - 0dB)'"
+
+msgid "AGC Setpoint (dBfs)"
+msgstr "AGC 设定值 (dBfs)"
+
+msgid "AGC2"
+msgstr "自动增益控制 2"
+
+msgid "AGC3"
+msgstr "自动增益控制 3"
+
+msgid "AList File"
+msgstr "AList 文件"
+
+msgid "AM Demod"
+msgstr "AM 解调"
+
+msgid "ATSC"
+msgstr "ATSC"
+
+msgid "ATSC Deinterleaver"
+msgstr "ATSC 解交织器"
+
+msgid "ATSC Depad"
+msgstr "ATSC 去填充"
+
+msgid "ATSC Derandomizer"
+msgstr "ATSC 解随机化器"
+
+msgid "ATSC Equalizer"
+msgstr "ATSC 均衡器"
+
+msgid "ATSC Field Sync Checker"
+msgstr "ATSC 场同步检查"
+
+msgid "ATSC Field Sync Mux"
+msgstr "ATSC 场同步复用"
+
+msgid "ATSC Interleaver"
+msgstr "ATSC 交织器"
+
+msgid "ATSC Pad"
+msgstr "ATSC 填充"
+
+msgid "ATSC RS Encoder"
+msgstr "ATSC RS 编码器"
+
+msgid "ATSC RX Filter"
+msgstr "ATSC 接收滤波器"
+
+msgid "ATSC Randomizer"
+msgstr "ATSC 随机化器"
+
+msgid "ATSC Receive Pipeline"
+msgstr "ATSC 接收流水线"
+
+msgid "ATSC Receiver FPLL"
+msgstr "ATSC 接收机 FPLL"
+
+msgid "ATSC Receiver SYNC"
+msgstr "ATSC 接收机同步"
+
+msgid "ATSC Reed–Solomon Decoder"
+msgstr "ATSC 里德-所罗门解码器"
+
+msgid "ATSC Trellis Encoder"
+msgstr "ATSC 格状编码器"
+
+msgid "ATSC Viterbi Decoder"
+msgstr "ATSC 维特比解码器"
+
+msgid "About GNU Radio"
+msgstr "关于 GNU Radio"
+
+msgid "Abs"
+msgstr "绝对值"
+
+msgid "Absolute (dB)"
+msgstr "绝对值 (dB)"
+
+msgid "Absolute Power (dBm)"
+msgstr "绝对功率 (dBm)"
+
+msgid "Access Code"
+msgstr "接入码"
+
+msgid "Accumulate"
+msgstr "累加"
+
+msgid "Active Constellation Extension"
+msgstr "活动星座扩展"
+
+msgid "Adapt After Training"
+msgstr "训练后自适应"
+
+msgid "Adapter ID List"
+msgstr "适配器 ID 列表"
+
+msgid "Adaptive Algorithm"
+msgstr "自适应算法"
+
+msgid "Adaptive Algorithm Object"
+msgstr "自适应算法对象"
+
+msgid "Add"
+msgstr "加法"
+
+msgid "Add Const"
+msgstr "加常数"
+
+msgid "Add System Time"
+msgstr "添加系统时间"
+
+msgid "Add begin tag"
+msgstr "添加起始标签"
+
+msgid "Add to flowgraph"
+msgstr "添加到流图"
+
+msgid "Additive Scrambler"
+msgstr "加性扰码器"
+
+msgid "Additive Scrambler (Deprecated)"
+msgstr "加性扰码器（已弃用）"
+
+msgid "Address"
+msgstr "地址"
+
+msgid "Advanced"
+msgstr "高级"
+
+msgid "Alaw Audio Decoder"
+msgstr "A-law 音频解码器"
+
+msgid "Algorithm Type"
+msgstr "算法类型"
+
+msgid "Amp On (+11 dB)"
+msgstr "放大器开启 (+11 dB)"
+
+msgid "Amp On (+14 dB)"
+msgstr "放大器开启 (+14 dB)"
+
+msgid "Amplitude"
+msgstr "幅度"
+
+msgid "Amplitude Balance"
+msgstr "幅度平衡"
+
+msgid "And"
+msgstr "逻辑与"
+
+msgid "And Const"
+msgstr "与常数"
+
+msgid "Antenna"
+msgstr "天线"
+
+msgid "Append file"
+msgstr "追加到文件"
+
+msgid "Append to existing file"
+msgstr "追加到现有文件"
+
+msgid "Argmax"
+msgstr "最大值索引"
+
+msgid "Args"
+msgstr "参数"
+
+msgid "Async CRC16"
+msgstr "异步 CRC16"
+
+msgid "Async CRC32"
+msgstr "异步 CRC32"
+
+msgid "Attack Rate"
+msgstr "起音速率"
+
+msgid "Attenuation"
+msgstr "衰减"
+
+msgid "Attenuation TX1 (dB)"
+msgstr "TX1 衰减 (dB)"
+
+msgid "Attenuation TX2 (dB)"
+msgstr "TX2 衰减 (dB)"
+
+msgid "Attribute"
+msgstr "属性"
+
+msgid "Attribute Name"
+msgstr "属性名"
+
+msgid "Attribute Type"
+msgstr "属性类型"
+
+msgid "Audio"
+msgstr "音频"
+
+msgid "Audio Decimation"
+msgstr "音频抽取"
+
+msgid "Audio Pass"
+msgstr "音频通带"
+
+msgid "Audio Rate"
+msgstr "音频速率"
+
+msgid "Audio Sink"
+msgstr "音频输出"
+
+msgid "Audio Source"
+msgstr "音频源"
+
+msgid "Audio Stop"
+msgstr "音频阻带"
+
+msgid "Author"
+msgstr "作者"
+
+msgid "Auto"
+msgstr "自动"
+
+msgid "Auto-Scale"
+msgstr "自动缩放"
+
+msgid "Automatic"
+msgstr "自动"
+
+msgid "Autoscale"
+msgstr "自动缩放"
+
+msgid "Average"
+msgstr "平均"
+
+msgid "Average Alpha"
+msgstr "平均 Alpha"
+
+msgid "Averaging Alpha"
+msgstr "平均 Alpha"
+
+msgid "Axis Labels"
+msgstr "坐标轴标签"
+
+msgid "BB DC Correction"
+msgstr "基带直流校正"
+
+msgid "BBheader"
+msgstr "BB 帧头"
+
+msgid "BBscrambler"
+msgstr "BB 扰码器"
+
+msgid "BCH Encoder"
+msgstr "BCH 编码器"
+
+msgid "BER"
+msgstr "误码率"
+
+msgid "BER Curve Gen."
+msgstr "误码率曲线生成"
+
+msgid "BER Limit"
+msgstr "误码率上限"
+
+msgid "BER Min. Errors"
+msgstr "误码率最小错误数"
+
+msgid "Background"
+msgstr "背景"
+
+msgid "Background Color"
+msgstr "背景颜色"
+
+msgid "Band Pass Filter"
+msgstr "带通滤波器"
+
+msgid "Band Reject Filter"
+msgstr "带阻滤波器"
+
+msgid "Band-pass Filter Taps"
+msgstr "带通滤波器抽头"
+
+msgid "Band-reject Filter Taps"
+msgstr "带阻滤波器抽头"
+
+msgid "Bandwidth"
+msgstr "带宽"
+
+msgid "Bandwidth (0=auto)"
+msgstr "带宽 (0=自动)"
+
+msgid "Bandwidth (Hz)"
+msgstr "带宽 (Hz)"
+
+msgid "Bar Color"
+msgstr "条颜色"
+
+msgid "Baseband Framing Mode"
+msgstr "基带成帧模式"
+
+msgid "Bias"
+msgstr "偏置"
+
+msgid "Bias Tee"
+msgstr "偏置供电"
+
+msgid "Bias Tee Power"
+msgstr "偏置供电"
+
+msgid "Binary Slicer"
+msgstr "二值判决器"
+
+msgid "Bind"
+msgstr "绑定"
+
+msgid "Bit Inner Deinterleaver"
+msgstr "比特内解交织器"
+
+msgid "Bit Inner Interleaver"
+msgstr "比特内交织器"
+
+msgid "Bit Interleaver"
+msgstr "比特交织器"
+
+msgid "Bit rate"
+msgstr "比特率"
+
+msgid "Bits"
+msgstr "比特"
+
+msgid "Bits per Chunk"
+msgstr "每块比特数"
+
+msgid "Bits per Sample"
+msgstr "每采样比特数"
+
+msgid "Bits per byte"
+msgstr "每字节比特数"
+
+msgid "Bits per input byte"
+msgstr "每输入字节比特数"
+
+msgid "Bits per output byte"
+msgstr "每输出字节比特数"
+
+msgid "Black"
+msgstr "黑色"
+
+msgid "Blackman"
+msgstr "布莱克曼窗"
+
+msgid "Block Args"
+msgstr "模块参数"
+
+msgid "Block Descriptor"
+msgstr "模块描述"
+
+msgid "Block ID"
+msgstr "模块 ID"
+
+msgid "Block Library"
+msgstr "模块库"
+
+msgid "Block Size"
+msgstr "块大小"
+
+msgid "Block Tag Propagation"
+msgstr "模块标签传递"
+
+msgid "Block Type"
+msgstr "模块类型"
+
+msgid "Block interleaver"
+msgstr "块交织器"
+
+msgid "Block length"
+msgstr "块长度"
+
+msgid "Block size (N)"
+msgstr "块大小 (N)"
+
+msgid "Blocklength"
+msgstr "块长度"
+
+msgid "Blocks"
+msgstr "块"
+
+msgid "Blocks (12 Bytes)"
+msgstr "块（12 字节）"
+
+msgid "Blocks(1504 Bytes)"
+msgstr "块（1504 字节）"
+
+msgid "Blocks(188 Bytes)"
+msgstr "块（188 字节）"
+
+msgid "Blockwise"
+msgstr "逐块"
+
+msgid "Blue"
+msgstr "蓝色"
+
+msgid "Boolean"
+msgstr "布尔"
+
+msgid "Boolean Operators"
+msgstr "布尔运算"
+
+msgid "Boost Time"
+msgstr "提升时间"
+
+msgid "Both"
+msgstr "两者"
+
+msgid "Both ACE and TR"
+msgstr "ACE 与 TR 并用"
+
+msgid "Buffer Size (Bytes)"
+msgstr "缓冲区大小（字节）"
+
+msgid "Buffer size"
+msgstr "缓冲区大小"
+
+msgid "Burst Shaper"
+msgstr "突发成形"
+
+msgid "Burst Tagger"
+msgstr "突发标签"
+
+msgid "Burst to Stream"
+msgstr "突发转流"
+
+msgid "Bus Connections"
+msgstr "总线连接"
+
+msgid "Bus_Structure_Sink"
+msgstr "总线结构（输出端）"
+
+msgid "Button Background"
+msgstr "按钮背景"
+
+msgid "Button Font Color"
+msgstr "按钮字体颜色"
+
+msgid "Bypass"
+msgstr "旁路"
+
+msgid "Byte"
+msgstr "字节"
+
+msgid "Byte Mask"
+msgstr "字节掩码"
+
+msgid "Byte Operators"
+msgstr "字节操作"
+
+msgid "Byte Padding"
+msgstr "字节填充"
+
+msgid "CC Decoder Definition"
+msgstr "卷积码解码器定义"
+
+msgid "CC Encoder Definition"
+msgstr "卷积码编码器定义"
+
+msgid "CCSDS Encoder Definition"
+msgstr "CCSDS 编码器定义"
+
+msgid "CFO Model"
+msgstr "载波频偏模型"
+
+msgid "CFO Standard Deviation Hz per sample"
+msgstr "每采样载波频偏标准差 (Hz)"
+
+msgid "CHDR DMA Transport Adapter"
+msgstr "CHDR DMA 传输适配器"
+
+msgid "CHDR Width"
+msgstr "CHDR 宽度"
+
+msgid "CMake options"
+msgstr "CMake 选项"
+
+msgid "CODEC2 Audio Decoder"
+msgstr "CODEC2 音频解码器"
+
+msgid "CODEC2 Audio Encoder"
+msgstr "CODEC2 音频编码器"
+
+msgid "CP Length(s)"
+msgstr "循环前缀长度"
+
+msgid "CP length"
+msgstr "循环前缀长度"
+
+msgid "CPFSK"
+msgstr "CPFSK"
+
+msgid "CPM Type"
+msgstr "CPM 类型"
+
+msgid "CRC Append"
+msgstr "追加 CRC"
+
+msgid "CRC Check"
+msgstr "CRC 校验"
+
+msgid "CRC polynomial"
+msgstr "CRC 多项式"
+
+msgid "CRC size (bits)"
+msgstr "CRC 大小（比特）"
+
+msgid "CTCSS Squelch"
+msgstr "CTCSS 静噪"
+
+msgid "CVSD Audio Decoder (Raw Bit-Level)"
+msgstr "CVSD 音频解码器（原始比特级）"
+
+msgid "CVSD Audio Encoder (Raw Bit-Level)"
+msgstr "CVSD 音频编码器（原始比特级）"
+
+msgid "CVSD Decoder"
+msgstr "CVSD 解码器"
+
+msgid "CVSD Encoder"
+msgstr "CVSD 编码器"
+
+msgid "Callback"
+msgstr "回调"
+
+msgid "Carrier Offset Key"
+msgstr "载波偏移键"
+
+msgid "Catch Block Exceptions"
+msgstr "捕获模块异常"
+
+msgid "Category"
+msgstr "分类"
+
+msgid "Cell Alignment"
+msgstr "小区对齐"
+
+msgid "Cell Id"
+msgstr "小区 ID"
+
+msgid "Cell/Time Interleaver"
+msgstr "信元/时间交织器"
+
+msgid "Center Freq (Hz)"
+msgstr "中心频率 (Hz)"
+
+msgid "Center Frequency"
+msgstr "中心频率"
+
+msgid "Center Frequency (Hz)"
+msgstr "中心频率 (Hz)"
+
+msgid "Ch0: AGC"
+msgstr "通道0：自动增益控制"
+
+msgid "Ch0: AMP Gain Value"
+msgstr "通道0：AMP 增益值"
+
+msgid "Ch0: Amplitude"
+msgstr "通道0：幅度"
+
+msgid "Ch0: Antenna"
+msgstr "通道0：天线"
+
+msgid "Ch0: Antenna Select"
+msgstr "通道0：天线选择"
+
+msgid "Ch0: Automatic DC Offset Mode"
+msgstr "通道0：自动直流偏移模式"
+
+msgid "Ch0: Automatic DC Removal"
+msgstr "通道0：自动直流消除"
+
+msgid "Ch0: Automatic Gain Control"
+msgstr "通道0：自动增益控制"
+
+msgid "Ch0: Bandwidth (Hz)"
+msgstr "通道0：带宽 (Hz)"
+
+msgid "Ch0: Center Freq (Hz)"
+msgstr "通道0：中心频率 (Hz)"
+
+msgid "Ch0: Center Frequency (Hz)"
+msgstr "通道0：中心频率 (Hz)"
+
+msgid "Ch0: Coefficients"
+msgstr "通道0：系数"
+
+msgid "Ch0: Coeffs Type"
+msgstr "通道0：系数类型"
+
+msgid "Ch0: DC Offset"
+msgstr "通道0：直流偏移"
+
+msgid "Ch0: DC Offset Correction"
+msgstr "通道0：直流偏移校正"
+
+msgid "Ch0: DC Offset Correction Value"
+msgstr "通道0：直流偏移校正值"
+
+msgid "Ch0: Enable"
+msgstr "通道0：启用"
+
+msgid "Ch0: Enable DC Offset Correction"
+msgstr "通道0：启用直流偏移校正"
+
+msgid "Ch0: Enable IQ Imbalance Correction"
+msgstr "通道0：启用 IQ 不平衡校正"
+
+msgid "Ch0: Enable Manual Gain"
+msgstr "通道0：启用手动增益"
+
+msgid "Ch0: Enable Timestamps"
+msgstr "通道0：启用时间戳"
+
+msgid "Ch0: Frequency"
+msgstr "通道0：频率"
+
+msgid "Ch0: Frequency Correction"
+msgstr "通道0：频率校正"
+
+msgid "Ch0: Frequency Shift (Hz)"
+msgstr "通道0：频率偏移 (Hz)"
+
+msgid "Ch0: Gain"
+msgstr "通道0：增益"
+
+msgid "Ch0: Gain Mode"
+msgstr "通道0：增益模式"
+
+msgid "Ch0: Gain Type"
+msgstr "通道0：增益类型"
+
+msgid "Ch0: Gain Value"
+msgstr "通道0：增益值"
+
+msgid "Ch0: IAMP Gain Value"
+msgstr "通道0：IAMP 增益值"
+
+msgid "Ch0: IFGR Gain Value"
+msgstr "通道0：IFGR 增益值"
+
+msgid "Ch0: IQ Balance"
+msgstr "通道0：IQ 平衡"
+
+msgid "Ch0: IQ Balance Correction"
+msgstr "通道0：IQ 平衡校正"
+
+msgid "Ch0: IQ imbalance Correction Value"
+msgstr "通道0：IQ 不平衡校正值"
+
+msgid "Ch0: Input Rate (Hz)"
+msgstr "通道0：输入速率 (Hz)"
+
+msgid "Ch0: LNA Gain Value"
+msgstr "通道0：LNA 增益值"
+
+msgid "Ch0: LO Export"
+msgstr "通道0：本振导出"
+
+msgid "Ch0: LO Source"
+msgstr "通道0：本振源"
+
+msgid "Ch0: MIX Gain Value"
+msgstr "通道0：MIX 增益值"
+
+msgid "Ch0: NCO Freq (Hz)"
+msgstr "通道0：NCO 频率 (Hz)"
+
+msgid "Ch0: Other settings"
+msgstr "通道0：其他设置"
+
+msgid "Ch0: Output Rate (Hz)"
+msgstr "通道0：输出速率 (Hz)"
+
+msgid "Ch0: Overall Gain Value"
+msgstr "通道0：总增益值"
+
+msgid "Ch0: PAD Gain Value"
+msgstr "通道0：PAD 增益值"
+
+msgid "Ch0: PGA Gain Value"
+msgstr "通道0：PGA 增益值"
+
+msgid "Ch0: Play Offset"
+msgstr "通道0：回放偏移"
+
+msgid "Ch0: Play Size"
+msgstr "通道0：回放大小"
+
+msgid "Ch0: Play Type"
+msgstr "通道0：回放类型"
+
+msgid "Ch0: RF Gain Value"
+msgstr "通道0：射频增益值"
+
+msgid "Ch0: RFGR Gain Value"
+msgstr "通道0：RFGR 增益值"
+
+msgid "Ch0: RXVGA1 Gain Value"
+msgstr "通道0：RXVGA1 增益值"
+
+msgid "Ch0: RXVGA2 Gain Value"
+msgstr "通道0：RXVGA2 增益值"
+
+msgid "Ch0: Record Offset"
+msgstr "通道0：录制偏移"
+
+msgid "Ch0: Record Size"
+msgstr "通道0：录制大小"
+
+msgid "Ch0: Record Type"
+msgstr "通道0：录制类型"
+
+msgid "Ch0: Sample Rate"
+msgstr "通道0：采样率"
+
+msgid "Ch0: Signal Type"
+msgstr "通道0：信号类型"
+
+msgid "Ch0: TIA Gain Value"
+msgstr "通道0：TIA 增益值"
+
+msgid "Ch0: TUNER Gain Value"
+msgstr "通道0：TUNER 增益值"
+
+msgid "Ch0: TXVGA1 Gain Value"
+msgstr "通道0：TXVGA1 增益值"
+
+msgid "Ch0: TXVGA2 Gain Value"
+msgstr "通道0：TXVGA2 增益值"
+
+msgid "Ch0: Tune arguments"
+msgstr "通道0：调谐参数"
+
+msgid "Ch0: VGA Gain Value"
+msgstr "通道0：VGA 增益值"
+
+msgid "Ch10: AGC"
+msgstr "通道10：自动增益控制"
+
+msgid "Ch10: Amplitude"
+msgstr "通道10：幅度"
+
+msgid "Ch10: Antenna"
+msgstr "通道10：天线"
+
+msgid "Ch10: Bandwidth (Hz)"
+msgstr "通道10：带宽 (Hz)"
+
+msgid "Ch10: Center Freq (Hz)"
+msgstr "通道10：中心频率 (Hz)"
+
+msgid "Ch10: Coefficients"
+msgstr "通道10：系数"
+
+msgid "Ch10: Coeffs Type"
+msgstr "通道10：系数类型"
+
+msgid "Ch10: DC Offset Correction Value"
+msgstr "通道10：直流偏移校正值"
+
+msgid "Ch10: Enable"
+msgstr "通道10：启用"
+
+msgid "Ch10: Enable DC Offset Correction"
+msgstr "通道10：启用直流偏移校正"
+
+msgid "Ch10: Enable IQ Imbalance Correction"
+msgstr "通道10：启用 IQ 不平衡校正"
+
+msgid "Ch10: Frequency"
+msgstr "通道10：频率"
+
+msgid "Ch10: Gain Type"
+msgstr "通道10：增益类型"
+
+msgid "Ch10: Gain Value"
+msgstr "通道10：增益值"
+
+msgid "Ch10: IQ imbalance Correction Value"
+msgstr "通道10：IQ 不平衡校正值"
+
+msgid "Ch10: LO Export"
+msgstr "通道10：本振导出"
+
+msgid "Ch10: LO Source"
+msgstr "通道10：本振源"
+
+msgid "Ch10: Sample Rate"
+msgstr "通道10：采样率"
+
+msgid "Ch10: Signal Type"
+msgstr "通道10：信号类型"
+
+msgid "Ch11: AGC"
+msgstr "通道11：自动增益控制"
+
+msgid "Ch11: Amplitude"
+msgstr "通道11：幅度"
+
+msgid "Ch11: Antenna"
+msgstr "通道11：天线"
+
+msgid "Ch11: Bandwidth (Hz)"
+msgstr "通道11：带宽 (Hz)"
+
+msgid "Ch11: Center Freq (Hz)"
+msgstr "通道11：中心频率 (Hz)"
+
+msgid "Ch11: Coefficients"
+msgstr "通道11：系数"
+
+msgid "Ch11: Coeffs Type"
+msgstr "通道11：系数类型"
+
+msgid "Ch11: DC Offset Correction Value"
+msgstr "通道11：直流偏移校正值"
+
+msgid "Ch11: Enable"
+msgstr "通道11：启用"
+
+msgid "Ch11: Enable DC Offset Correction"
+msgstr "通道11：启用直流偏移校正"
+
+msgid "Ch11: Enable IQ Imbalance Correction"
+msgstr "通道11：启用 IQ 不平衡校正"
+
+msgid "Ch11: Frequency"
+msgstr "通道11：频率"
+
+msgid "Ch11: Gain Type"
+msgstr "通道11：增益类型"
+
+msgid "Ch11: Gain Value"
+msgstr "通道11：增益值"
+
+msgid "Ch11: IQ imbalance Correction Value"
+msgstr "通道11：IQ 不平衡校正值"
+
+msgid "Ch11: LO Export"
+msgstr "通道11：本振导出"
+
+msgid "Ch11: LO Source"
+msgstr "通道11：本振源"
+
+msgid "Ch11: Sample Rate"
+msgstr "通道11：采样率"
+
+msgid "Ch11: Signal Type"
+msgstr "通道11：信号类型"
+
+msgid "Ch12: AGC"
+msgstr "通道12：自动增益控制"
+
+msgid "Ch12: Amplitude"
+msgstr "通道12：幅度"
+
+msgid "Ch12: Antenna"
+msgstr "通道12：天线"
+
+msgid "Ch12: Bandwidth (Hz)"
+msgstr "通道12：带宽 (Hz)"
+
+msgid "Ch12: Center Freq (Hz)"
+msgstr "通道12：中心频率 (Hz)"
+
+msgid "Ch12: Coefficients"
+msgstr "通道12：系数"
+
+msgid "Ch12: Coeffs Type"
+msgstr "通道12：系数类型"
+
+msgid "Ch12: DC Offset Correction Value"
+msgstr "通道12：直流偏移校正值"
+
+msgid "Ch12: Enable"
+msgstr "通道12：启用"
+
+msgid "Ch12: Enable DC Offset Correction"
+msgstr "通道12：启用直流偏移校正"
+
+msgid "Ch12: Enable IQ Imbalance Correction"
+msgstr "通道12：启用 IQ 不平衡校正"
+
+msgid "Ch12: Frequency"
+msgstr "通道12：频率"
+
+msgid "Ch12: Gain Type"
+msgstr "通道12：增益类型"
+
+msgid "Ch12: Gain Value"
+msgstr "通道12：增益值"
+
+msgid "Ch12: IQ imbalance Correction Value"
+msgstr "通道12：IQ 不平衡校正值"
+
+msgid "Ch12: LO Export"
+msgstr "通道12：本振导出"
+
+msgid "Ch12: LO Source"
+msgstr "通道12：本振源"
+
+msgid "Ch12: Sample Rate"
+msgstr "通道12：采样率"
+
+msgid "Ch12: Signal Type"
+msgstr "通道12：信号类型"
+
+msgid "Ch13: AGC"
+msgstr "通道13：自动增益控制"
+
+msgid "Ch13: Amplitude"
+msgstr "通道13：幅度"
+
+msgid "Ch13: Antenna"
+msgstr "通道13：天线"
+
+msgid "Ch13: Bandwidth (Hz)"
+msgstr "通道13：带宽 (Hz)"
+
+msgid "Ch13: Center Freq (Hz)"
+msgstr "通道13：中心频率 (Hz)"
+
+msgid "Ch13: Coefficients"
+msgstr "通道13：系数"
+
+msgid "Ch13: Coeffs Type"
+msgstr "通道13：系数类型"
+
+msgid "Ch13: DC Offset Correction Value"
+msgstr "通道13：直流偏移校正值"
+
+msgid "Ch13: Enable"
+msgstr "通道13：启用"
+
+msgid "Ch13: Enable DC Offset Correction"
+msgstr "通道13：启用直流偏移校正"
+
+msgid "Ch13: Enable IQ Imbalance Correction"
+msgstr "通道13：启用 IQ 不平衡校正"
+
+msgid "Ch13: Frequency"
+msgstr "通道13：频率"
+
+msgid "Ch13: Gain Type"
+msgstr "通道13：增益类型"
+
+msgid "Ch13: Gain Value"
+msgstr "通道13：增益值"
+
+msgid "Ch13: IQ imbalance Correction Value"
+msgstr "通道13：IQ 不平衡校正值"
+
+msgid "Ch13: LO Export"
+msgstr "通道13：本振导出"
+
+msgid "Ch13: LO Source"
+msgstr "通道13：本振源"
+
+msgid "Ch13: Sample Rate"
+msgstr "通道13：采样率"
+
+msgid "Ch13: Signal Type"
+msgstr "通道13：信号类型"
+
+msgid "Ch14: AGC"
+msgstr "通道14：自动增益控制"
+
+msgid "Ch14: Amplitude"
+msgstr "通道14：幅度"
+
+msgid "Ch14: Antenna"
+msgstr "通道14：天线"
+
+msgid "Ch14: Bandwidth (Hz)"
+msgstr "通道14：带宽 (Hz)"
+
+msgid "Ch14: Center Freq (Hz)"
+msgstr "通道14：中心频率 (Hz)"
+
+msgid "Ch14: Coefficients"
+msgstr "通道14：系数"
+
+msgid "Ch14: Coeffs Type"
+msgstr "通道14：系数类型"
+
+msgid "Ch14: DC Offset Correction Value"
+msgstr "通道14：直流偏移校正值"
+
+msgid "Ch14: Enable"
+msgstr "通道14：启用"
+
+msgid "Ch14: Enable DC Offset Correction"
+msgstr "通道14：启用直流偏移校正"
+
+msgid "Ch14: Enable IQ Imbalance Correction"
+msgstr "通道14：启用 IQ 不平衡校正"
+
+msgid "Ch14: Frequency"
+msgstr "通道14：频率"
+
+msgid "Ch14: Gain Type"
+msgstr "通道14：增益类型"
+
+msgid "Ch14: Gain Value"
+msgstr "通道14：增益值"
+
+msgid "Ch14: IQ imbalance Correction Value"
+msgstr "通道14：IQ 不平衡校正值"
+
+msgid "Ch14: LO Export"
+msgstr "通道14：本振导出"
+
+msgid "Ch14: LO Source"
+msgstr "通道14：本振源"
+
+msgid "Ch14: Sample Rate"
+msgstr "通道14：采样率"
+
+msgid "Ch14: Signal Type"
+msgstr "通道14：信号类型"
+
+msgid "Ch15: AGC"
+msgstr "通道15：自动增益控制"
+
+msgid "Ch15: Amplitude"
+msgstr "通道15：幅度"
+
+msgid "Ch15: Antenna"
+msgstr "通道15：天线"
+
+msgid "Ch15: Bandwidth (Hz)"
+msgstr "通道15：带宽 (Hz)"
+
+msgid "Ch15: Center Freq (Hz)"
+msgstr "通道15：中心频率 (Hz)"
+
+msgid "Ch15: Coefficients"
+msgstr "通道15：系数"
+
+msgid "Ch15: Coeffs Type"
+msgstr "通道15：系数类型"
+
+msgid "Ch15: DC Offset Correction Value"
+msgstr "通道15：直流偏移校正值"
+
+msgid "Ch15: Enable"
+msgstr "通道15：启用"
+
+msgid "Ch15: Enable DC Offset Correction"
+msgstr "通道15：启用直流偏移校正"
+
+msgid "Ch15: Enable IQ Imbalance Correction"
+msgstr "通道15：启用 IQ 不平衡校正"
+
+msgid "Ch15: Frequency"
+msgstr "通道15：频率"
+
+msgid "Ch15: Gain Type"
+msgstr "通道15：增益类型"
+
+msgid "Ch15: Gain Value"
+msgstr "通道15：增益值"
+
+msgid "Ch15: IQ imbalance Correction Value"
+msgstr "通道15：IQ 不平衡校正值"
+
+msgid "Ch15: LO Export"
+msgstr "通道15：本振导出"
+
+msgid "Ch15: LO Source"
+msgstr "通道15：本振源"
+
+msgid "Ch15: Sample Rate"
+msgstr "通道15：采样率"
+
+msgid "Ch15: Signal Type"
+msgstr "通道15：信号类型"
+
+msgid "Ch16: AGC"
+msgstr "通道16：自动增益控制"
+
+msgid "Ch16: Antenna"
+msgstr "通道16：天线"
+
+msgid "Ch16: Bandwidth (Hz)"
+msgstr "通道16：带宽 (Hz)"
+
+msgid "Ch16: Center Freq (Hz)"
+msgstr "通道16：中心频率 (Hz)"
+
+msgid "Ch16: DC Offset Correction Value"
+msgstr "通道16：直流偏移校正值"
+
+msgid "Ch16: Enable DC Offset Correction"
+msgstr "通道16：启用直流偏移校正"
+
+msgid "Ch16: Enable IQ Imbalance Correction"
+msgstr "通道16：启用 IQ 不平衡校正"
+
+msgid "Ch16: Gain Type"
+msgstr "通道16：增益类型"
+
+msgid "Ch16: Gain Value"
+msgstr "通道16：增益值"
+
+msgid "Ch16: IQ imbalance Correction Value"
+msgstr "通道16：IQ 不平衡校正值"
+
+msgid "Ch16: LO Export"
+msgstr "通道16：本振导出"
+
+msgid "Ch16: LO Source"
+msgstr "通道16：本振源"
+
+msgid "Ch17: AGC"
+msgstr "通道17：自动增益控制"
+
+msgid "Ch17: Antenna"
+msgstr "通道17：天线"
+
+msgid "Ch17: Bandwidth (Hz)"
+msgstr "通道17：带宽 (Hz)"
+
+msgid "Ch17: Center Freq (Hz)"
+msgstr "通道17：中心频率 (Hz)"
+
+msgid "Ch17: DC Offset Correction Value"
+msgstr "通道17：直流偏移校正值"
+
+msgid "Ch17: Enable DC Offset Correction"
+msgstr "通道17：启用直流偏移校正"
+
+msgid "Ch17: Enable IQ Imbalance Correction"
+msgstr "通道17：启用 IQ 不平衡校正"
+
+msgid "Ch17: Gain Type"
+msgstr "通道17：增益类型"
+
+msgid "Ch17: Gain Value"
+msgstr "通道17：增益值"
+
+msgid "Ch17: IQ imbalance Correction Value"
+msgstr "通道17：IQ 不平衡校正值"
+
+msgid "Ch17: LO Export"
+msgstr "通道17：本振导出"
+
+msgid "Ch17: LO Source"
+msgstr "通道17：本振源"
+
+msgid "Ch18: AGC"
+msgstr "通道18：自动增益控制"
+
+msgid "Ch18: Antenna"
+msgstr "通道18：天线"
+
+msgid "Ch18: Bandwidth (Hz)"
+msgstr "通道18：带宽 (Hz)"
+
+msgid "Ch18: Center Freq (Hz)"
+msgstr "通道18：中心频率 (Hz)"
+
+msgid "Ch18: DC Offset Correction Value"
+msgstr "通道18：直流偏移校正值"
+
+msgid "Ch18: Enable DC Offset Correction"
+msgstr "通道18：启用直流偏移校正"
+
+msgid "Ch18: Enable IQ Imbalance Correction"
+msgstr "通道18：启用 IQ 不平衡校正"
+
+msgid "Ch18: Gain Type"
+msgstr "通道18：增益类型"
+
+msgid "Ch18: Gain Value"
+msgstr "通道18：增益值"
+
+msgid "Ch18: IQ imbalance Correction Value"
+msgstr "通道18：IQ 不平衡校正值"
+
+msgid "Ch18: LO Export"
+msgstr "通道18：本振导出"
+
+msgid "Ch18: LO Source"
+msgstr "通道18：本振源"
+
+msgid "Ch19: AGC"
+msgstr "通道19：自动增益控制"
+
+msgid "Ch19: Antenna"
+msgstr "通道19：天线"
+
+msgid "Ch19: Bandwidth (Hz)"
+msgstr "通道19：带宽 (Hz)"
+
+msgid "Ch19: Center Freq (Hz)"
+msgstr "通道19：中心频率 (Hz)"
+
+msgid "Ch19: DC Offset Correction Value"
+msgstr "通道19：直流偏移校正值"
+
+msgid "Ch19: Enable DC Offset Correction"
+msgstr "通道19：启用直流偏移校正"
+
+msgid "Ch19: Enable IQ Imbalance Correction"
+msgstr "通道19：启用 IQ 不平衡校正"
+
+msgid "Ch19: Gain Type"
+msgstr "通道19：增益类型"
+
+msgid "Ch19: Gain Value"
+msgstr "通道19：增益值"
+
+msgid "Ch19: IQ imbalance Correction Value"
+msgstr "通道19：IQ 不平衡校正值"
+
+msgid "Ch19: LO Export"
+msgstr "通道19：本振导出"
+
+msgid "Ch19: LO Source"
+msgstr "通道19：本振源"
+
+msgid "Ch1: AGC"
+msgstr "通道1：自动增益控制"
+
+msgid "Ch1: Amplitude"
+msgstr "通道1：幅度"
+
+msgid "Ch1: Antenna"
+msgstr "通道1：天线"
+
+msgid "Ch1: Antenna Select"
+msgstr "通道1：天线选择"
+
+msgid "Ch1: Automatic DC Offset Mode"
+msgstr "通道1：自动直流偏移模式"
+
+msgid "Ch1: Automatic DC Removal"
+msgstr "通道1：自动直流消除"
+
+msgid "Ch1: Automatic Gain Control"
+msgstr "通道1：自动增益控制"
+
+msgid "Ch1: Bandwidth (Hz)"
+msgstr "通道1：带宽 (Hz)"
+
+msgid "Ch1: Center Freq (Hz)"
+msgstr "通道1：中心频率 (Hz)"
+
+msgid "Ch1: Center Frequency (Hz)"
+msgstr "通道1：中心频率 (Hz)"
+
+msgid "Ch1: Coefficients"
+msgstr "通道1：系数"
+
+msgid "Ch1: Coeffs Type"
+msgstr "通道1：系数类型"
+
+msgid "Ch1: DC Offset"
+msgstr "通道1：直流偏移"
+
+msgid "Ch1: DC Offset Correction"
+msgstr "通道1：直流偏移校正"
+
+msgid "Ch1: DC Offset Correction Value"
+msgstr "通道1：直流偏移校正值"
+
+msgid "Ch1: Enable"
+msgstr "通道1：启用"
+
+msgid "Ch1: Enable DC Offset Correction"
+msgstr "通道1：启用直流偏移校正"
+
+msgid "Ch1: Enable IQ Imbalance Correction"
+msgstr "通道1：启用 IQ 不平衡校正"
+
+msgid "Ch1: Enable Timestamps"
+msgstr "通道1：启用时间戳"
+
+msgid "Ch1: Frequency"
+msgstr "通道1：频率"
+
+msgid "Ch1: Frequency Correction"
+msgstr "通道1：频率校正"
+
+msgid "Ch1: Frequency Shift (Hz)"
+msgstr "通道1：频率偏移 (Hz)"
+
+msgid "Ch1: Gain"
+msgstr "通道1：增益"
+
+msgid "Ch1: Gain Mode"
+msgstr "通道1：增益模式"
+
+msgid "Ch1: Gain Type"
+msgstr "通道1：增益类型"
+
+msgid "Ch1: Gain Value"
+msgstr "通道1：增益值"
+
+msgid "Ch1: IAMP Gain Value"
+msgstr "通道1：IAMP 增益值"
+
+msgid "Ch1: IQ Balance"
+msgstr "通道1：IQ 平衡"
+
+msgid "Ch1: IQ Balance Correction"
+msgstr "通道1：IQ 平衡校正"
+
+msgid "Ch1: IQ imbalance Correction Value"
+msgstr "通道1：IQ 不平衡校正值"
+
+msgid "Ch1: Input Rate (Hz)"
+msgstr "通道1：输入速率 (Hz)"
+
+msgid "Ch1: LNA Gain Value"
+msgstr "通道1：LNA 增益值"
+
+msgid "Ch1: LO Export"
+msgstr "通道1：本振导出"
+
+msgid "Ch1: LO Source"
+msgstr "通道1：本振源"
+
+msgid "Ch1: NCO Freq (Hz)"
+msgstr "通道1：NCO 频率 (Hz)"
+
+msgid "Ch1: Other settings"
+msgstr "通道1：其他设置"
+
+msgid "Ch1: Output Rate (Hz)"
+msgstr "通道1：输出速率 (Hz)"
+
+msgid "Ch1: Overall Gain Value"
+msgstr "通道1：总增益值"
+
+msgid "Ch1: PAD Gain Value"
+msgstr "通道1：PAD 增益值"
+
+msgid "Ch1: PGA Gain Value"
+msgstr "通道1：PGA 增益值"
+
+msgid "Ch1: Play Offset"
+msgstr "通道1：回放偏移"
+
+msgid "Ch1: Play Size"
+msgstr "通道1：回放大小"
+
+msgid "Ch1: Play Type"
+msgstr "通道1：回放类型"
+
+msgid "Ch1: Record Offset"
+msgstr "通道1：录制偏移"
+
+msgid "Ch1: Record Size"
+msgstr "通道1：录制大小"
+
+msgid "Ch1: Record Type"
+msgstr "通道1：录制类型"
+
+msgid "Ch1: Sample Rate"
+msgstr "通道1：采样率"
+
+msgid "Ch1: Signal Type"
+msgstr "通道1：信号类型"
+
+msgid "Ch1: TIA Gain Value"
+msgstr "通道1：TIA 增益值"
+
+msgid "Ch1: Tune arguments"
+msgstr "通道1：调谐参数"
+
+msgid "Ch20: AGC"
+msgstr "通道20：自动增益控制"
+
+msgid "Ch20: Antenna"
+msgstr "通道20：天线"
+
+msgid "Ch20: Bandwidth (Hz)"
+msgstr "通道20：带宽 (Hz)"
+
+msgid "Ch20: Center Freq (Hz)"
+msgstr "通道20：中心频率 (Hz)"
+
+msgid "Ch20: DC Offset Correction Value"
+msgstr "通道20：直流偏移校正值"
+
+msgid "Ch20: Enable DC Offset Correction"
+msgstr "通道20：启用直流偏移校正"
+
+msgid "Ch20: Enable IQ Imbalance Correction"
+msgstr "通道20：启用 IQ 不平衡校正"
+
+msgid "Ch20: Gain Type"
+msgstr "通道20：增益类型"
+
+msgid "Ch20: Gain Value"
+msgstr "通道20：增益值"
+
+msgid "Ch20: IQ imbalance Correction Value"
+msgstr "通道20：IQ 不平衡校正值"
+
+msgid "Ch20: LO Export"
+msgstr "通道20：本振导出"
+
+msgid "Ch20: LO Source"
+msgstr "通道20：本振源"
+
+msgid "Ch21: AGC"
+msgstr "通道21：自动增益控制"
+
+msgid "Ch21: Antenna"
+msgstr "通道21：天线"
+
+msgid "Ch21: Bandwidth (Hz)"
+msgstr "通道21：带宽 (Hz)"
+
+msgid "Ch21: Center Freq (Hz)"
+msgstr "通道21：中心频率 (Hz)"
+
+msgid "Ch21: DC Offset Correction Value"
+msgstr "通道21：直流偏移校正值"
+
+msgid "Ch21: Enable DC Offset Correction"
+msgstr "通道21：启用直流偏移校正"
+
+msgid "Ch21: Enable IQ Imbalance Correction"
+msgstr "通道21：启用 IQ 不平衡校正"
+
+msgid "Ch21: Gain Type"
+msgstr "通道21：增益类型"
+
+msgid "Ch21: Gain Value"
+msgstr "通道21：增益值"
+
+msgid "Ch21: IQ imbalance Correction Value"
+msgstr "通道21：IQ 不平衡校正值"
+
+msgid "Ch21: LO Export"
+msgstr "通道21：本振导出"
+
+msgid "Ch21: LO Source"
+msgstr "通道21：本振源"
+
+msgid "Ch22: AGC"
+msgstr "通道22：自动增益控制"
+
+msgid "Ch22: Antenna"
+msgstr "通道22：天线"
+
+msgid "Ch22: Bandwidth (Hz)"
+msgstr "通道22：带宽 (Hz)"
+
+msgid "Ch22: Center Freq (Hz)"
+msgstr "通道22：中心频率 (Hz)"
+
+msgid "Ch22: DC Offset Correction Value"
+msgstr "通道22：直流偏移校正值"
+
+msgid "Ch22: Enable DC Offset Correction"
+msgstr "通道22：启用直流偏移校正"
+
+msgid "Ch22: Enable IQ Imbalance Correction"
+msgstr "通道22：启用 IQ 不平衡校正"
+
+msgid "Ch22: Gain Type"
+msgstr "通道22：增益类型"
+
+msgid "Ch22: Gain Value"
+msgstr "通道22：增益值"
+
+msgid "Ch22: IQ imbalance Correction Value"
+msgstr "通道22：IQ 不平衡校正值"
+
+msgid "Ch22: LO Export"
+msgstr "通道22：本振导出"
+
+msgid "Ch22: LO Source"
+msgstr "通道22：本振源"
+
+msgid "Ch23: AGC"
+msgstr "通道23：自动增益控制"
+
+msgid "Ch23: Antenna"
+msgstr "通道23：天线"
+
+msgid "Ch23: Bandwidth (Hz)"
+msgstr "通道23：带宽 (Hz)"
+
+msgid "Ch23: Center Freq (Hz)"
+msgstr "通道23：中心频率 (Hz)"
+
+msgid "Ch23: DC Offset Correction Value"
+msgstr "通道23：直流偏移校正值"
+
+msgid "Ch23: Enable DC Offset Correction"
+msgstr "通道23：启用直流偏移校正"
+
+msgid "Ch23: Enable IQ Imbalance Correction"
+msgstr "通道23：启用 IQ 不平衡校正"
+
+msgid "Ch23: Gain Type"
+msgstr "通道23：增益类型"
+
+msgid "Ch23: Gain Value"
+msgstr "通道23：增益值"
+
+msgid "Ch23: IQ imbalance Correction Value"
+msgstr "通道23：IQ 不平衡校正值"
+
+msgid "Ch23: LO Export"
+msgstr "通道23：本振导出"
+
+msgid "Ch23: LO Source"
+msgstr "通道23：本振源"
+
+msgid "Ch24: AGC"
+msgstr "通道24：自动增益控制"
+
+msgid "Ch24: Antenna"
+msgstr "通道24：天线"
+
+msgid "Ch24: Bandwidth (Hz)"
+msgstr "通道24：带宽 (Hz)"
+
+msgid "Ch24: Center Freq (Hz)"
+msgstr "通道24：中心频率 (Hz)"
+
+msgid "Ch24: DC Offset Correction Value"
+msgstr "通道24：直流偏移校正值"
+
+msgid "Ch24: Enable DC Offset Correction"
+msgstr "通道24：启用直流偏移校正"
+
+msgid "Ch24: Enable IQ Imbalance Correction"
+msgstr "通道24：启用 IQ 不平衡校正"
+
+msgid "Ch24: Gain Type"
+msgstr "通道24：增益类型"
+
+msgid "Ch24: Gain Value"
+msgstr "通道24：增益值"
+
+msgid "Ch24: IQ imbalance Correction Value"
+msgstr "通道24：IQ 不平衡校正值"
+
+msgid "Ch24: LO Export"
+msgstr "通道24：本振导出"
+
+msgid "Ch24: LO Source"
+msgstr "通道24：本振源"
+
+msgid "Ch25: AGC"
+msgstr "通道25：自动增益控制"
+
+msgid "Ch25: Antenna"
+msgstr "通道25：天线"
+
+msgid "Ch25: Bandwidth (Hz)"
+msgstr "通道25：带宽 (Hz)"
+
+msgid "Ch25: Center Freq (Hz)"
+msgstr "通道25：中心频率 (Hz)"
+
+msgid "Ch25: DC Offset Correction Value"
+msgstr "通道25：直流偏移校正值"
+
+msgid "Ch25: Enable DC Offset Correction"
+msgstr "通道25：启用直流偏移校正"
+
+msgid "Ch25: Enable IQ Imbalance Correction"
+msgstr "通道25：启用 IQ 不平衡校正"
+
+msgid "Ch25: Gain Type"
+msgstr "通道25：增益类型"
+
+msgid "Ch25: Gain Value"
+msgstr "通道25：增益值"
+
+msgid "Ch25: IQ imbalance Correction Value"
+msgstr "通道25：IQ 不平衡校正值"
+
+msgid "Ch25: LO Export"
+msgstr "通道25：本振导出"
+
+msgid "Ch25: LO Source"
+msgstr "通道25：本振源"
+
+msgid "Ch26: AGC"
+msgstr "通道26：自动增益控制"
+
+msgid "Ch26: Antenna"
+msgstr "通道26：天线"
+
+msgid "Ch26: Bandwidth (Hz)"
+msgstr "通道26：带宽 (Hz)"
+
+msgid "Ch26: Center Freq (Hz)"
+msgstr "通道26：中心频率 (Hz)"
+
+msgid "Ch26: DC Offset Correction Value"
+msgstr "通道26：直流偏移校正值"
+
+msgid "Ch26: Enable DC Offset Correction"
+msgstr "通道26：启用直流偏移校正"
+
+msgid "Ch26: Enable IQ Imbalance Correction"
+msgstr "通道26：启用 IQ 不平衡校正"
+
+msgid "Ch26: Gain Type"
+msgstr "通道26：增益类型"
+
+msgid "Ch26: Gain Value"
+msgstr "通道26：增益值"
+
+msgid "Ch26: IQ imbalance Correction Value"
+msgstr "通道26：IQ 不平衡校正值"
+
+msgid "Ch26: LO Export"
+msgstr "通道26：本振导出"
+
+msgid "Ch26: LO Source"
+msgstr "通道26：本振源"
+
+msgid "Ch27: AGC"
+msgstr "通道27：自动增益控制"
+
+msgid "Ch27: Antenna"
+msgstr "通道27：天线"
+
+msgid "Ch27: Bandwidth (Hz)"
+msgstr "通道27：带宽 (Hz)"
+
+msgid "Ch27: Center Freq (Hz)"
+msgstr "通道27：中心频率 (Hz)"
+
+msgid "Ch27: DC Offset Correction Value"
+msgstr "通道27：直流偏移校正值"
+
+msgid "Ch27: Enable DC Offset Correction"
+msgstr "通道27：启用直流偏移校正"
+
+msgid "Ch27: Enable IQ Imbalance Correction"
+msgstr "通道27：启用 IQ 不平衡校正"
+
+msgid "Ch27: Gain Type"
+msgstr "通道27：增益类型"
+
+msgid "Ch27: Gain Value"
+msgstr "通道27：增益值"
+
+msgid "Ch27: IQ imbalance Correction Value"
+msgstr "通道27：IQ 不平衡校正值"
+
+msgid "Ch27: LO Export"
+msgstr "通道27：本振导出"
+
+msgid "Ch27: LO Source"
+msgstr "通道27：本振源"
+
+msgid "Ch28: AGC"
+msgstr "通道28：自动增益控制"
+
+msgid "Ch28: Antenna"
+msgstr "通道28：天线"
+
+msgid "Ch28: Bandwidth (Hz)"
+msgstr "通道28：带宽 (Hz)"
+
+msgid "Ch28: Center Freq (Hz)"
+msgstr "通道28：中心频率 (Hz)"
+
+msgid "Ch28: DC Offset Correction Value"
+msgstr "通道28：直流偏移校正值"
+
+msgid "Ch28: Enable DC Offset Correction"
+msgstr "通道28：启用直流偏移校正"
+
+msgid "Ch28: Enable IQ Imbalance Correction"
+msgstr "通道28：启用 IQ 不平衡校正"
+
+msgid "Ch28: Gain Type"
+msgstr "通道28：增益类型"
+
+msgid "Ch28: Gain Value"
+msgstr "通道28：增益值"
+
+msgid "Ch28: IQ imbalance Correction Value"
+msgstr "通道28：IQ 不平衡校正值"
+
+msgid "Ch28: LO Export"
+msgstr "通道28：本振导出"
+
+msgid "Ch28: LO Source"
+msgstr "通道28：本振源"
+
+msgid "Ch29: AGC"
+msgstr "通道29：自动增益控制"
+
+msgid "Ch29: Antenna"
+msgstr "通道29：天线"
+
+msgid "Ch29: Bandwidth (Hz)"
+msgstr "通道29：带宽 (Hz)"
+
+msgid "Ch29: Center Freq (Hz)"
+msgstr "通道29：中心频率 (Hz)"
+
+msgid "Ch29: DC Offset Correction Value"
+msgstr "通道29：直流偏移校正值"
+
+msgid "Ch29: Enable DC Offset Correction"
+msgstr "通道29：启用直流偏移校正"
+
+msgid "Ch29: Enable IQ Imbalance Correction"
+msgstr "通道29：启用 IQ 不平衡校正"
+
+msgid "Ch29: Gain Type"
+msgstr "通道29：增益类型"
+
+msgid "Ch29: Gain Value"
+msgstr "通道29：增益值"
+
+msgid "Ch29: IQ imbalance Correction Value"
+msgstr "通道29：IQ 不平衡校正值"
+
+msgid "Ch29: LO Export"
+msgstr "通道29：本振导出"
+
+msgid "Ch29: LO Source"
+msgstr "通道29：本振源"
+
+msgid "Ch2: AGC"
+msgstr "通道2：自动增益控制"
+
+msgid "Ch2: Amplitude"
+msgstr "通道2：幅度"
+
+msgid "Ch2: Antenna"
+msgstr "通道2：天线"
+
+msgid "Ch2: Antenna Select"
+msgstr "通道2：天线选择"
+
+msgid "Ch2: Bandwidth (Hz)"
+msgstr "通道2：带宽 (Hz)"
+
+msgid "Ch2: Center Freq (Hz)"
+msgstr "通道2：中心频率 (Hz)"
+
+msgid "Ch2: Center Frequency (Hz)"
+msgstr "通道2：中心频率 (Hz)"
+
+msgid "Ch2: Coefficients"
+msgstr "通道2：系数"
+
+msgid "Ch2: Coeffs Type"
+msgstr "通道2：系数类型"
+
+msgid "Ch2: DC Offset Correction"
+msgstr "通道2：直流偏移校正"
+
+msgid "Ch2: DC Offset Correction Value"
+msgstr "通道2：直流偏移校正值"
+
+msgid "Ch2: Enable"
+msgstr "通道2：启用"
+
+msgid "Ch2: Enable DC Offset Correction"
+msgstr "通道2：启用直流偏移校正"
+
+msgid "Ch2: Enable IQ Imbalance Correction"
+msgstr "通道2：启用 IQ 不平衡校正"
+
+msgid "Ch2: Enable Timestamps"
+msgstr "通道2：启用时间戳"
+
+msgid "Ch2: Frequency"
+msgstr "通道2：频率"
+
+msgid "Ch2: Frequency Shift (Hz)"
+msgstr "通道2：频率偏移 (Hz)"
+
+msgid "Ch2: Gain"
+msgstr "通道2：增益"
+
+msgid "Ch2: Gain Type"
+msgstr "通道2：增益类型"
+
+msgid "Ch2: Gain Value"
+msgstr "通道2：增益值"
+
+msgid "Ch2: IQ Balance"
+msgstr "通道2：IQ 平衡"
+
+msgid "Ch2: IQ imbalance Correction Value"
+msgstr "通道2：IQ 不平衡校正值"
+
+msgid "Ch2: Input Rate (Hz)"
+msgstr "通道2：输入速率 (Hz)"
+
+msgid "Ch2: LO Export"
+msgstr "通道2：本振导出"
+
+msgid "Ch2: LO Source"
+msgstr "通道2：本振源"
+
+msgid "Ch2: Output Rate (Hz)"
+msgstr "通道2：输出速率 (Hz)"
+
+msgid "Ch2: Play Offset"
+msgstr "通道2：回放偏移"
+
+msgid "Ch2: Play Size"
+msgstr "通道2：回放大小"
+
+msgid "Ch2: Play Type"
+msgstr "通道2：回放类型"
+
+msgid "Ch2: Record Offset"
+msgstr "通道2：录制偏移"
+
+msgid "Ch2: Record Size"
+msgstr "通道2：录制大小"
+
+msgid "Ch2: Record Type"
+msgstr "通道2：录制类型"
+
+msgid "Ch2: Sample Rate"
+msgstr "通道2：采样率"
+
+msgid "Ch2: Signal Type"
+msgstr "通道2：信号类型"
+
+msgid "Ch30: AGC"
+msgstr "通道30：自动增益控制"
+
+msgid "Ch30: Antenna"
+msgstr "通道30：天线"
+
+msgid "Ch30: Bandwidth (Hz)"
+msgstr "通道30：带宽 (Hz)"
+
+msgid "Ch30: Center Freq (Hz)"
+msgstr "通道30：中心频率 (Hz)"
+
+msgid "Ch30: DC Offset Correction Value"
+msgstr "通道30：直流偏移校正值"
+
+msgid "Ch30: Enable DC Offset Correction"
+msgstr "通道30：启用直流偏移校正"
+
+msgid "Ch30: Enable IQ Imbalance Correction"
+msgstr "通道30：启用 IQ 不平衡校正"
+
+msgid "Ch30: Gain Type"
+msgstr "通道30：增益类型"
+
+msgid "Ch30: Gain Value"
+msgstr "通道30：增益值"
+
+msgid "Ch30: IQ imbalance Correction Value"
+msgstr "通道30：IQ 不平衡校正值"
+
+msgid "Ch30: LO Export"
+msgstr "通道30：本振导出"
+
+msgid "Ch30: LO Source"
+msgstr "通道30：本振源"
+
+msgid "Ch31: AGC"
+msgstr "通道31：自动增益控制"
+
+msgid "Ch31: Antenna"
+msgstr "通道31：天线"
+
+msgid "Ch31: Bandwidth (Hz)"
+msgstr "通道31：带宽 (Hz)"
+
+msgid "Ch31: Center Freq (Hz)"
+msgstr "通道31：中心频率 (Hz)"
+
+msgid "Ch31: DC Offset Correction Value"
+msgstr "通道31：直流偏移校正值"
+
+msgid "Ch31: Enable DC Offset Correction"
+msgstr "通道31：启用直流偏移校正"
+
+msgid "Ch31: Enable IQ Imbalance Correction"
+msgstr "通道31：启用 IQ 不平衡校正"
+
+msgid "Ch31: Gain Type"
+msgstr "通道31：增益类型"
+
+msgid "Ch31: Gain Value"
+msgstr "通道31：增益值"
+
+msgid "Ch31: IQ imbalance Correction Value"
+msgstr "通道31：IQ 不平衡校正值"
+
+msgid "Ch31: LO Export"
+msgstr "通道31：本振导出"
+
+msgid "Ch31: LO Source"
+msgstr "通道31：本振源"
+
+msgid "Ch3: AGC"
+msgstr "通道3：自动增益控制"
+
+msgid "Ch3: Amplitude"
+msgstr "通道3：幅度"
+
+msgid "Ch3: Antenna"
+msgstr "通道3：天线"
+
+msgid "Ch3: Antenna Select"
+msgstr "通道3：天线选择"
+
+msgid "Ch3: Bandwidth (Hz)"
+msgstr "通道3：带宽 (Hz)"
+
+msgid "Ch3: Center Freq (Hz)"
+msgstr "通道3：中心频率 (Hz)"
+
+msgid "Ch3: Center Frequency (Hz)"
+msgstr "通道3：中心频率 (Hz)"
+
+msgid "Ch3: Coefficients"
+msgstr "通道3：系数"
+
+msgid "Ch3: Coeffs Type"
+msgstr "通道3：系数类型"
+
+msgid "Ch3: DC Offset Correction"
+msgstr "通道3：直流偏移校正"
+
+msgid "Ch3: DC Offset Correction Value"
+msgstr "通道3：直流偏移校正值"
+
+msgid "Ch3: Enable"
+msgstr "通道3：启用"
+
+msgid "Ch3: Enable DC Offset Correction"
+msgstr "通道3：启用直流偏移校正"
+
+msgid "Ch3: Enable IQ Imbalance Correction"
+msgstr "通道3：启用 IQ 不平衡校正"
+
+msgid "Ch3: Enable Timestamps"
+msgstr "通道3：启用时间戳"
+
+msgid "Ch3: Frequency"
+msgstr "通道3：频率"
+
+msgid "Ch3: Frequency Shift (Hz)"
+msgstr "通道3：频率偏移 (Hz)"
+
+msgid "Ch3: Gain"
+msgstr "通道3：增益"
+
+msgid "Ch3: Gain Type"
+msgstr "通道3：增益类型"
+
+msgid "Ch3: Gain Value"
+msgstr "通道3：增益值"
+
+msgid "Ch3: IQ Balance"
+msgstr "通道3：IQ 平衡"
+
+msgid "Ch3: IQ imbalance Correction Value"
+msgstr "通道3：IQ 不平衡校正值"
+
+msgid "Ch3: Input Rate (Hz)"
+msgstr "通道3：输入速率 (Hz)"
+
+msgid "Ch3: LO Export"
+msgstr "通道3：本振导出"
+
+msgid "Ch3: LO Source"
+msgstr "通道3：本振源"
+
+msgid "Ch3: Output Rate (Hz)"
+msgstr "通道3：输出速率 (Hz)"
+
+msgid "Ch3: Play Offset"
+msgstr "通道3：回放偏移"
+
+msgid "Ch3: Play Size"
+msgstr "通道3：回放大小"
+
+msgid "Ch3: Play Type"
+msgstr "通道3：回放类型"
+
+msgid "Ch3: Record Offset"
+msgstr "通道3：录制偏移"
+
+msgid "Ch3: Record Size"
+msgstr "通道3：录制大小"
+
+msgid "Ch3: Record Type"
+msgstr "通道3：录制类型"
+
+msgid "Ch3: Sample Rate"
+msgstr "通道3：采样率"
+
+msgid "Ch3: Signal Type"
+msgstr "通道3：信号类型"
+
+msgid "Ch4: AGC"
+msgstr "通道4：自动增益控制"
+
+msgid "Ch4: Amplitude"
+msgstr "通道4：幅度"
+
+msgid "Ch4: Antenna"
+msgstr "通道4：天线"
+
+msgid "Ch4: Bandwidth (Hz)"
+msgstr "通道4：带宽 (Hz)"
+
+msgid "Ch4: Center Freq (Hz)"
+msgstr "通道4：中心频率 (Hz)"
+
+msgid "Ch4: Coefficients"
+msgstr "通道4：系数"
+
+msgid "Ch4: Coeffs Type"
+msgstr "通道4：系数类型"
+
+msgid "Ch4: DC Offset Correction Value"
+msgstr "通道4：直流偏移校正值"
+
+msgid "Ch4: Enable"
+msgstr "通道4：启用"
+
+msgid "Ch4: Enable DC Offset Correction"
+msgstr "通道4：启用直流偏移校正"
+
+msgid "Ch4: Enable IQ Imbalance Correction"
+msgstr "通道4：启用 IQ 不平衡校正"
+
+msgid "Ch4: Frequency"
+msgstr "通道4：频率"
+
+msgid "Ch4: Gain Type"
+msgstr "通道4：增益类型"
+
+msgid "Ch4: Gain Value"
+msgstr "通道4：增益值"
+
+msgid "Ch4: IQ imbalance Correction Value"
+msgstr "通道4：IQ 不平衡校正值"
+
+msgid "Ch4: LO Export"
+msgstr "通道4：本振导出"
+
+msgid "Ch4: LO Source"
+msgstr "通道4：本振源"
+
+msgid "Ch4: Sample Rate"
+msgstr "通道4：采样率"
+
+msgid "Ch4: Signal Type"
+msgstr "通道4：信号类型"
+
+msgid "Ch5: AGC"
+msgstr "通道5：自动增益控制"
+
+msgid "Ch5: Amplitude"
+msgstr "通道5：幅度"
+
+msgid "Ch5: Antenna"
+msgstr "通道5：天线"
+
+msgid "Ch5: Bandwidth (Hz)"
+msgstr "通道5：带宽 (Hz)"
+
+msgid "Ch5: Center Freq (Hz)"
+msgstr "通道5：中心频率 (Hz)"
+
+msgid "Ch5: Coefficients"
+msgstr "通道5：系数"
+
+msgid "Ch5: Coeffs Type"
+msgstr "通道5：系数类型"
+
+msgid "Ch5: DC Offset Correction Value"
+msgstr "通道5：直流偏移校正值"
+
+msgid "Ch5: Enable"
+msgstr "通道5：启用"
+
+msgid "Ch5: Enable DC Offset Correction"
+msgstr "通道5：启用直流偏移校正"
+
+msgid "Ch5: Enable IQ Imbalance Correction"
+msgstr "通道5：启用 IQ 不平衡校正"
+
+msgid "Ch5: Frequency"
+msgstr "通道5：频率"
+
+msgid "Ch5: Gain Type"
+msgstr "通道5：增益类型"
+
+msgid "Ch5: Gain Value"
+msgstr "通道5：增益值"
+
+msgid "Ch5: IQ imbalance Correction Value"
+msgstr "通道5：IQ 不平衡校正值"
+
+msgid "Ch5: LO Export"
+msgstr "通道5：本振导出"
+
+msgid "Ch5: LO Source"
+msgstr "通道5：本振源"
+
+msgid "Ch5: Sample Rate"
+msgstr "通道5：采样率"
+
+msgid "Ch5: Signal Type"
+msgstr "通道5：信号类型"
+
+msgid "Ch6: AGC"
+msgstr "通道6：自动增益控制"
+
+msgid "Ch6: Amplitude"
+msgstr "通道6：幅度"
+
+msgid "Ch6: Antenna"
+msgstr "通道6：天线"
+
+msgid "Ch6: Bandwidth (Hz)"
+msgstr "通道6：带宽 (Hz)"
+
+msgid "Ch6: Center Freq (Hz)"
+msgstr "通道6：中心频率 (Hz)"
+
+msgid "Ch6: Coefficients"
+msgstr "通道6：系数"
+
+msgid "Ch6: Coeffs Type"
+msgstr "通道6：系数类型"
+
+msgid "Ch6: DC Offset Correction Value"
+msgstr "通道6：直流偏移校正值"
+
+msgid "Ch6: Enable"
+msgstr "通道6：启用"
+
+msgid "Ch6: Enable DC Offset Correction"
+msgstr "通道6：启用直流偏移校正"
+
+msgid "Ch6: Enable IQ Imbalance Correction"
+msgstr "通道6：启用 IQ 不平衡校正"
+
+msgid "Ch6: Frequency"
+msgstr "通道6：频率"
+
+msgid "Ch6: Gain Type"
+msgstr "通道6：增益类型"
+
+msgid "Ch6: Gain Value"
+msgstr "通道6：增益值"
+
+msgid "Ch6: IQ imbalance Correction Value"
+msgstr "通道6：IQ 不平衡校正值"
+
+msgid "Ch6: LO Export"
+msgstr "通道6：本振导出"
+
+msgid "Ch6: LO Source"
+msgstr "通道6：本振源"
+
+msgid "Ch6: Sample Rate"
+msgstr "通道6：采样率"
+
+msgid "Ch6: Signal Type"
+msgstr "通道6：信号类型"
+
+msgid "Ch7: AGC"
+msgstr "通道7：自动增益控制"
+
+msgid "Ch7: Amplitude"
+msgstr "通道7：幅度"
+
+msgid "Ch7: Antenna"
+msgstr "通道7：天线"
+
+msgid "Ch7: Bandwidth (Hz)"
+msgstr "通道7：带宽 (Hz)"
+
+msgid "Ch7: Center Freq (Hz)"
+msgstr "通道7：中心频率 (Hz)"
+
+msgid "Ch7: Coefficients"
+msgstr "通道7：系数"
+
+msgid "Ch7: Coeffs Type"
+msgstr "通道7：系数类型"
+
+msgid "Ch7: DC Offset Correction Value"
+msgstr "通道7：直流偏移校正值"
+
+msgid "Ch7: Enable"
+msgstr "通道7：启用"
+
+msgid "Ch7: Enable DC Offset Correction"
+msgstr "通道7：启用直流偏移校正"
+
+msgid "Ch7: Enable IQ Imbalance Correction"
+msgstr "通道7：启用 IQ 不平衡校正"
+
+msgid "Ch7: Frequency"
+msgstr "通道7：频率"
+
+msgid "Ch7: Gain Type"
+msgstr "通道7：增益类型"
+
+msgid "Ch7: Gain Value"
+msgstr "通道7：增益值"
+
+msgid "Ch7: IQ imbalance Correction Value"
+msgstr "通道7：IQ 不平衡校正值"
+
+msgid "Ch7: LO Export"
+msgstr "通道7：本振导出"
+
+msgid "Ch7: LO Source"
+msgstr "通道7：本振源"
+
+msgid "Ch7: Sample Rate"
+msgstr "通道7：采样率"
+
+msgid "Ch7: Signal Type"
+msgstr "通道7：信号类型"
+
+msgid "Ch8: AGC"
+msgstr "通道8：自动增益控制"
+
+msgid "Ch8: Amplitude"
+msgstr "通道8：幅度"
+
+msgid "Ch8: Antenna"
+msgstr "通道8：天线"
+
+msgid "Ch8: Bandwidth (Hz)"
+msgstr "通道8：带宽 (Hz)"
+
+msgid "Ch8: Center Freq (Hz)"
+msgstr "通道8：中心频率 (Hz)"
+
+msgid "Ch8: Coefficients"
+msgstr "通道8：系数"
+
+msgid "Ch8: Coeffs Type"
+msgstr "通道8：系数类型"
+
+msgid "Ch8: DC Offset Correction Value"
+msgstr "通道8：直流偏移校正值"
+
+msgid "Ch8: Enable"
+msgstr "通道8：启用"
+
+msgid "Ch8: Enable DC Offset Correction"
+msgstr "通道8：启用直流偏移校正"
+
+msgid "Ch8: Enable IQ Imbalance Correction"
+msgstr "通道8：启用 IQ 不平衡校正"
+
+msgid "Ch8: Frequency"
+msgstr "通道8：频率"
+
+msgid "Ch8: Gain Type"
+msgstr "通道8：增益类型"
+
+msgid "Ch8: Gain Value"
+msgstr "通道8：增益值"
+
+msgid "Ch8: IQ imbalance Correction Value"
+msgstr "通道8：IQ 不平衡校正值"
+
+msgid "Ch8: LO Export"
+msgstr "通道8：本振导出"
+
+msgid "Ch8: LO Source"
+msgstr "通道8：本振源"
+
+msgid "Ch8: Sample Rate"
+msgstr "通道8：采样率"
+
+msgid "Ch8: Signal Type"
+msgstr "通道8：信号类型"
+
+msgid "Ch9: AGC"
+msgstr "通道9：自动增益控制"
+
+msgid "Ch9: Amplitude"
+msgstr "通道9：幅度"
+
+msgid "Ch9: Antenna"
+msgstr "通道9：天线"
+
+msgid "Ch9: Bandwidth (Hz)"
+msgstr "通道9：带宽 (Hz)"
+
+msgid "Ch9: Center Freq (Hz)"
+msgstr "通道9：中心频率 (Hz)"
+
+msgid "Ch9: Coefficients"
+msgstr "通道9：系数"
+
+msgid "Ch9: Coeffs Type"
+msgstr "通道9：系数类型"
+
+msgid "Ch9: DC Offset Correction Value"
+msgstr "通道9：直流偏移校正值"
+
+msgid "Ch9: Enable"
+msgstr "通道9：启用"
+
+msgid "Ch9: Enable DC Offset Correction"
+msgstr "通道9：启用直流偏移校正"
+
+msgid "Ch9: Enable IQ Imbalance Correction"
+msgstr "通道9：启用 IQ 不平衡校正"
+
+msgid "Ch9: Frequency"
+msgstr "通道9：频率"
+
+msgid "Ch9: Gain Type"
+msgstr "通道9：增益类型"
+
+msgid "Ch9: Gain Value"
+msgstr "通道9：增益值"
+
+msgid "Ch9: IQ imbalance Correction Value"
+msgstr "通道9：IQ 不平衡校正值"
+
+msgid "Ch9: LO Export"
+msgstr "通道9：本振导出"
+
+msgid "Ch9: LO Source"
+msgstr "通道9：本振源"
+
+msgid "Ch9: Sample Rate"
+msgstr "通道9：采样率"
+
+msgid "Ch9: Signal Type"
+msgstr "通道9：信号类型"
+
+msgid "Channel"
+msgstr "通道"
+
+msgid "Channel I Freq (Tone 1)"
+msgstr "通道 I 频率 (音 1)"
+
+msgid "Channel I Freq (Tone 2)"
+msgstr "通道 I 频率 (音 2)"
+
+msgid "Channel I Phase (Tone 1)"
+msgstr "通道 I 相位 (音 1)"
+
+msgid "Channel I Phase (Tone 2)"
+msgstr "通道 I 相位 (音 2)"
+
+msgid "Channel I Scale (Tone 1)"
+msgstr "通道 I 缩放 (音 1)"
+
+msgid "Channel I Scale (Tone 2)"
+msgstr "通道 I 缩放 (音 2)"
+
+msgid "Channel Map"
+msgstr "通道映射"
+
+msgid "Channel Model"
+msgstr "信道模型"
+
+msgid "Channel Model 2"
+msgstr "信道模型 2"
+
+msgid "Channel Models"
+msgstr "信道模型"
+
+msgid "Channel Name"
+msgstr "通道名称"
+
+msgid "Channel Q Freq (Tone 1)"
+msgstr "通道 Q 频率 (音 1)"
+
+msgid "Channel Q Freq (Tone 2)"
+msgstr "通道 Q 频率 (音 2)"
+
+msgid "Channel Q Phase (Tone 1)"
+msgstr "通道 Q 相位 (音 1)"
+
+msgid "Channel Q Phase (Tone 2)"
+msgstr "通道 Q 相位 (音 2)"
+
+msgid "Channel Q Scale (Tone 1)"
+msgstr "通道 Q 缩放 (音 1)"
+
+msgid "Channel Q Scale (Tone 2)"
+msgstr "通道 Q 缩放 (音 2)"
+
+msgid "Channel Rate"
+msgstr "通道速率"
+
+msgid "Channel count"
+msgstr "通道数"
+
+msgid "Channel taps noise reduction length"
+msgstr "通道抽头降噪长度"
+
+msgid "Channelizers"
+msgstr "信道化器"
+
+msgid "Channels"
+msgstr "通道"
+
+msgid "Char To Float"
+msgstr "字符转浮点"
+
+msgid "Char To Short"
+msgstr "字符转短整型"
+
+msgid "Checked"
+msgstr "已选中"
+
+msgid "Choose Editor"
+msgstr "选择编辑器"
+
+msgid "Chunks to Symbols"
+msgstr "数据块转符号"
+
+msgid "Circle"
+msgstr "圆形"
+
+msgid "Clip"
+msgstr "裁剪"
+
+msgid "Clock Rate (Hz)"
+msgstr "时钟速率 (Hz)"
+
+msgid "Clock Recovery MM"
+msgstr "时钟恢复（Mueller-Müller）"
+
+msgid "Clock Source"
+msgstr "时钟源"
+
+msgid "Code Snippet"
+msgstr "代码片段"
+
+msgid "Code rate"
+msgstr "码率"
+
+msgid "Code rate HP"
+msgstr "码率高优先级"
+
+msgid "Code rate LP"
+msgstr "码率低优先级"
+
+msgid "Codec"
+msgstr "编解码器"
+
+msgid "Coding"
+msgstr "编码"
+
+msgid "Color"
+msgstr "颜色"
+
+msgid "Column Encoder Polynomials"
+msgstr "列编码器多项式"
+
+msgid "Columns"
+msgstr "列数"
+
+msgid "Command"
+msgstr "命令"
+
+msgid "Command Offset"
+msgstr "命令偏移"
+
+msgid "Command Size"
+msgstr "命令大小"
+
+msgid "Command Time"
+msgstr "命令时间"
+
+msgid "Complex"
+msgstr "复数"
+
+msgid "Complex Byte"
+msgstr "复数字节"
+
+msgid "Complex Conjugate"
+msgstr "复共轭"
+
+msgid "Complex Float32"
+msgstr "复数 Float32"
+
+msgid "Complex Int16"
+msgstr "复数 Int16"
+
+msgid "Complex To Float"
+msgstr "复数转浮点"
+
+msgid "Complex To IChar"
+msgstr "复数转字符"
+
+msgid "Complex To IShort"
+msgstr "复数转短整型"
+
+msgid "Complex To Mag Phase"
+msgstr "复数转幅度相位"
+
+msgid "Complex To Real"
+msgstr "复数转实部"
+
+msgid "Complex float32"
+msgstr "复数 Float32"
+
+msgid "Complex int16"
+msgstr "复数 Int16"
+
+msgid "Complex to Arg"
+msgstr "复数转幅角"
+
+msgid "Complex to Imag"
+msgstr "复数转虚部"
+
+msgid "Complex to Mag"
+msgstr "复数转幅度"
+
+msgid "Complex to Mag^2"
+msgstr "复数转幅度平方"
+
+msgid "Config"
+msgstr "配置"
+
+msgid "Config File"
+msgstr "配置文件"
+
+msgid "Config Port"
+msgstr "配置端口"
+
+msgid "Config Schema"
+msgstr "配置模式"
+
+msgid "Connection"
+msgstr "连接"
+
+msgid "Connections"
+msgstr "连接"
+
+msgid "Console"
+msgstr "控制台"
+
+msgid "Constant"
+msgstr "常数"
+
+msgid "Constant Source"
+msgstr "常数源"
+
+msgid "Constellation"
+msgstr "星座图"
+
+msgid "Constellation Decoder"
+msgstr "星座解码器"
+
+msgid "Constellation Encoder"
+msgstr "星座编码器"
+
+msgid "Constellation Modulator"
+msgstr "星座调制器"
+
+msgid "Constellation Object"
+msgstr "星座图对象"
+
+msgid "Constellation Points"
+msgstr "星座点"
+
+msgid "Constellation Receiver"
+msgstr "星座接收机"
+
+msgid "Constellation Rect. Object"
+msgstr "矩形星座对象"
+
+msgid "Constellation Soft Decoder"
+msgstr "星座软解码器"
+
+msgid "Constellation Type"
+msgstr "星座图类型"
+
+msgid "Constellation rotation"
+msgstr "星座图旋转"
+
+msgid "Constituent Decoder"
+msgstr "分量解码器"
+
+msgid "Constituent Encoder"
+msgstr "分量编码器"
+
+msgid "Constraint Length (K)"
+msgstr "约束长度 (K)"
+
+msgid "Continuous Phase Modulation"
+msgstr "连续相位调制"
+
+msgid "Control Clock"
+msgstr "控制时钟"
+
+msgid "Control Panel"
+msgstr "控制面板"
+
+msgid "Control Port"
+msgstr "控制端口"
+
+msgid "Control Size"
+msgstr "控件大小"
+
+msgid "Control Size (px)"
+msgstr "控件大小（像素）"
+
+msgid "Control Word"
+msgstr "控制字"
+
+msgid "Convolutional Deinterleaver"
+msgstr "卷积解交织器"
+
+msgid "Convolutional Interleaver"
+msgstr "卷积交织器"
+
+msgid "Copy"
+msgstr "复制"
+
+msgid "Copyright"
+msgstr "版权"
+
+msgid "Core"
+msgstr "核心"
+
+msgid "Correlate Access Code - Tag"
+msgstr "接入码相关（标签）"
+
+msgid "Correlate Access Code - Tag Stream"
+msgstr "接入码相关（标签流）"
+
+msgid "Correlation Estimator"
+msgstr "相关估计器"
+
+msgid "Costas Loop"
+msgstr "Costas 环"
+
+msgid "Could not apply dark theme. Is QDarkStyle installed?"
+msgstr "无法应用深色主题，是否已安装 QDarkStyle？"
+
+msgid "Count"
+msgstr "计数"
+
+msgid "Cross"
+msgstr "十字"
+
+msgid "CtrlPort Monitor"
+msgstr "CtrlPort 监视器"
+
+msgid "CtrlPort Performance Monitor"
+msgstr "CtrlPort 性能监视器"
+
+msgid "Ctrlport Complex Probe"
+msgstr "Ctrlport 复数探针"
+
+msgid "Ctrlport Probe"
+msgstr "Ctrlport 探针"
+
+msgid "Ctrlport Probe PSD"
+msgstr "Ctrlport 功率谱探针"
+
+msgid "Curve Names"
+msgstr "曲线名称"
+
+msgid "Cutoff Freq"
+msgstr "截止频率"
+
+msgid "Cutoff Freq (Hz)"
+msgstr "截止频率 (Hz)"
+
+msgid "Cyan"
+msgstr "青色"
+
+msgid "Cyclic"
+msgstr "循环"
+
+msgid "Cyclic Prefix Length"
+msgstr "循环前缀长度"
+
+msgid "Cyclic Prefix length"
+msgstr "循环前缀长度"
+
+msgid "DAB Notch Filter"
+msgstr "DAB 陷波滤波器"
+
+msgid "DC Blocker"
+msgstr "直流消除器"
+
+msgid "DDS Control"
+msgstr "DDS 控制"
+
+msgid "DRAM Width (bits)"
+msgstr "DRAM 宽度（比特）"
+
+msgid "DVB"
+msgstr "DVB"
+
+msgid "DVB-S2"
+msgstr "DVB-S2"
+
+msgid "DVB-S2X Modulator"
+msgstr "DVB-S2X 调制器"
+
+msgid "DVB-T"
+msgstr "DVB-T"
+
+msgid "DVB-T Demap"
+msgstr "DVB-T 解映射"
+
+msgid "DVB-T Map"
+msgstr "DVB-T 映射"
+
+msgid "DVB-T2"
+msgstr "DVB-T2"
+
+msgid "DVB-T2 Modulator"
+msgstr "DVB-T2 调制器"
+
+msgid "Damping Factor"
+msgstr "阻尼系数"
+
+msgid "Dark Blue"
+msgstr "深蓝色"
+
+msgid "Dark Green"
+msgstr "深绿色"
+
+msgid "Dark Red"
+msgstr "深红色"
+
+msgid "Dash"
+msgstr "虚线"
+
+msgid "Dash-Dot"
+msgstr "点划线"
+
+msgid "Dash-Dot-Dot"
+msgstr "双点划线"
+
+msgid "Data Type"
+msgstr "数据类型"
+
+msgid "Data vector"
+msgstr "数据向量"
+
+msgid "Debug Tools"
+msgstr "调试工具"
+
+msgid "Decay Rate"
+msgstr "衰减速率"
+
+msgid "Decimating FIR Filter"
+msgstr "抽取 FIR 滤波器"
+
+msgid "Decimation"
+msgstr "抽取"
+
+msgid "Decision Feedback Equalizer"
+msgstr "判决反馈均衡器"
+
+msgid "Decode CCSDS 27"
+msgstr "CCSDS 27 解码"
+
+msgid "Decoder Obj."
+msgstr "解码器对象"
+
+msgid "Decoder Object"
+msgstr "解码器对象"
+
+msgid "Decoder Objects"
+msgstr "解码器对象"
+
+msgid "Decoder Type"
+msgstr "解码器类型"
+
+msgid "Decoder list"
+msgstr "解码器列表"
+
+msgid "Decoders"
+msgstr "解码器"
+
+msgid "Deemphasis Tau"
+msgstr "去加重时间常数"
+
+msgid "Default"
+msgstr "默认"
+
+msgid "Default Adapter ID"
+msgstr "默认适配器 ID"
+
+msgid "Default Header Format Obj."
+msgstr "默认帧头格式对象"
+
+msgid "Default Target"
+msgstr "默认目标"
+
+msgid "Default Value"
+msgstr "默认值"
+
+msgid "Default option"
+msgstr "默认选项"
+
+msgid "Degree"
+msgstr "阶数"
+
+msgid "Deinterleave"
+msgstr "解交织"
+
+msgid "Delay"
+msgstr "延迟"
+
+msgid "Delete"
+msgstr "删除"
+
+msgid "Demod Reference Signals"
+msgstr "解调参考信号"
+
+msgid "Deprecated"
+msgstr "已弃用"
+
+msgid "Depth of shift registers"
+msgstr "移位寄存器深度"
+
+msgid "Depuncture"
+msgstr "解删余"
+
+msgid "Descrambler"
+msgstr "解扰器"
+
+msgid "Description"
+msgstr "描述"
+
+msgid "Destination Port"
+msgstr "目标端口"
+
+msgid "Detached"
+msgstr "分离"
+
+msgid "Detached Header"
+msgstr "分离帧头"
+
+msgid "Detect Peak"
+msgstr "峰值检测"
+
+msgid "Deviation"
+msgstr "偏差"
+
+msgid "Device Addr"
+msgstr "设备地址"
+
+msgid "Device Address"
+msgstr "设备地址"
+
+msgid "Device Args"
+msgstr "设备参数"
+
+msgid "Device Arguments"
+msgstr "设备参数"
+
+msgid "Device Control"
+msgstr "设备控制"
+
+msgid "Device Name"
+msgstr "设备名称"
+
+msgid "Device Name/ID"
+msgstr "设备名称/ID"
+
+msgid "Device Select"
+msgstr "设备选择"
+
+msgid "Device String"
+msgstr "设备字符串"
+
+msgid "Device Type"
+msgstr "设备类型"
+
+msgid "Device arguments"
+msgstr "设备参数"
+
+msgid "Diamond"
+msgstr "菱形"
+
+msgid "Did not find QDarkstyle. Dark mode disabled"
+msgstr "未找到 QDarkStyle，深色模式已禁用"
+
+msgid "Differential Decoder"
+msgstr "差分解码器"
+
+msgid "Differential Encoder"
+msgstr "差分编码器"
+
+msgid "Differential Encoding"
+msgstr "差分编码"
+
+msgid "Differential Phasor"
+msgstr "差分相量"
+
+msgid "Digital Constellation Object"
+msgstr "数字星座图对象"
+
+msgid "Digital Television"
+msgstr "数字电视"
+
+msgid "Dimension"
+msgstr "维度"
+
+msgid "Dimension 1"
+msgstr "维度 1"
+
+msgid "Dimension 2"
+msgstr "维度 2"
+
+msgid "Dimensionality"
+msgstr "维数"
+
+msgid "Direction"
+msgstr "方向"
+
+msgid "Disable"
+msgstr "禁用"
+
+msgid "Disabled"
+msgstr "禁用"
+
+msgid "Discard CRC"
+msgstr "丢弃 CRC"
+
+msgid "Disp. Tags"
+msgstr "显示标签"
+
+msgid "Display"
+msgstr "显示"
+
+msgid "Display Height"
+msgstr "显示高度"
+
+msgid "Display Mask"
+msgstr "显示掩码"
+
+msgid "Display Width"
+msgstr "显示宽度"
+
+msgid "Distortion"
+msgstr "失真"
+
+msgid "Distribution"
+msgstr "分布"
+
+msgid "Dither Enable"
+msgstr "启用抖动"
+
+msgid "Divide"
+msgstr "除法"
+
+msgid "Divisor"
+msgstr "除数"
+
+msgid "Dot Color"
+msgstr "点颜色"
+
+msgid "Dots"
+msgstr "点线"
+
+msgid "Down Triangle"
+msgstr "下三角"
+
+msgid "Driver"
+msgstr "驱动"
+
+msgid "Dummy Decoder Definition"
+msgstr "空解码器定义"
+
+msgid "Dummy Encoder Definition"
+msgstr "空编码器定义"
+
+msgid "Dynamic Channel Model"
+msgstr "动态信道模型"
+
+msgid "EOB Alignment"
+msgstr "EOB 对齐"
+
+msgid "EOB Offset"
+msgstr "EOB 偏移"
+
+msgid "EVM Meas Type"
+msgstr "EVM 测量类型"
+
+msgid "EVM Measurement"
+msgstr "EVM 测量"
+
+msgid "Early Behavior"
+msgstr "提前行为"
+
+msgid "Edit"
+msgstr "编辑"
+
+msgid "Emit Detections"
+msgstr "发出检测结果"
+
+msgid "Empty"
+msgstr "空"
+
+msgid "Empty Bar Color"
+msgstr "空条颜色"
+
+msgid "Enable"
+msgstr "启用"
+
+msgid "Enable Advanced Clock Control"
+msgstr "启用高级时钟控制"
+
+msgid "Enable DRAM"
+msgstr "启用 DRAM"
+
+msgid "Enable IPv6 Support"
+msgstr "启用 IPv6 支持"
+
+msgid "Enabled"
+msgstr "启用"
+
+msgid "Enabled DDSs (TX1)"
+msgstr "启用的 DDS (TX1)"
+
+msgid "Enabled DDSs (TX2)"
+msgstr "启用的 DDS (TX2)"
+
+msgid "Encode CCSDS 27"
+msgstr "CCSDS 27 编码"
+
+msgid "Encoder Obj."
+msgstr "编码器对象"
+
+msgid "Encoder Objects"
+msgstr "编码器对象"
+
+msgid "Encoder list"
+msgstr "编码器列表"
+
+msgid "Encoders"
+msgstr "编码器"
+
+msgid "End State"
+msgstr "结束状态"
+
+msgid "End Tag"
+msgstr "结束标签"
+
+msgid "Endian Swap"
+msgstr "字节序交换"
+
+msgid "Endianness"
+msgstr "字节序"
+
+msgid "Energy Descramble"
+msgstr "能量解扰"
+
+msgid "Energy Dispersal"
+msgstr "能量扩散"
+
+msgid "Equalizer"
+msgstr "均衡器"
+
+msgid "Equalizers"
+msgstr "均衡器"
+
+msgid "Error Coding"
+msgstr "纠错编码"
+
+msgid "Error limit"
+msgstr "误差上限"
+
+msgid "Errors and Warnings"
+msgstr "错误与警告"
+
+msgid "Ethernet Transport Adapter"
+msgstr "以太网传输适配器"
+
+msgid "Examples..."
+msgstr "示例..."
+
+msgid "Excess BW"
+msgstr "额外带宽"
+
+msgid "Expected TED Gain"
+msgstr "期望 TED 增益"
+
+msgid "Exponent"
+msgstr "指数"
+
+msgid "Exponentiate Const Int"
+msgstr "整数幂运算"
+
+msgid "Extended Carrier Mode"
+msgstr "扩展载波模式"
+
+msgid "External"
+msgstr "外部"
+
+msgid "Extra Dict."
+msgstr "额外字典"
+
+msgid "FAC Decimation"
+msgstr "FAC 抽取"
+
+msgid "FAC Size"
+msgstr "FAC 大小"
+
+msgid "FE Corrections"
+msgstr "前端校正"
+
+msgid "FEC Async Decoder"
+msgstr "FEC 异步解码器"
+
+msgid "FEC Async Encoder"
+msgstr "FEC 异步编码器"
+
+msgid "FEC Decoder"
+msgstr "FEC 解码器"
+
+msgid "FEC Encoder"
+msgstr "FEC 编码器"
+
+msgid "FEC Extended Async Encoder"
+msgstr "FEC 扩展异步编码器"
+
+msgid "FEC Extended Decoder"
+msgstr "FEC 扩展解码器"
+
+msgid "FEC Extended Encoder"
+msgstr "FEC 扩展编码器"
+
+msgid "FEC Extended Tagged Decoder"
+msgstr "FEC 扩展标签解码器"
+
+msgid "FEC Extended Tagged Encoder"
+msgstr "FEC 扩展标签编码器"
+
+msgid "FEC Tagged Decoder"
+msgstr "FEC 标签解码器"
+
+msgid "FEC Tagged Encoder"
+msgstr "FEC 标签编码器"
+
+msgid "FEC blocks per frame"
+msgstr "每帧 FEC 块数"
+
+msgid "FECFRAME size"
+msgstr "FEC 帧大小"
+
+msgid "FFT"
+msgstr "快速傅里叶变换"
+
+msgid "FFT Direction"
+msgstr "FFT 方向"
+
+msgid "FFT Filter"
+msgstr "FFT 滤波器"
+
+msgid "FFT Length"
+msgstr "FFT 长度"
+
+msgid "FFT Low Pass Filter"
+msgstr "FFT 低通滤波器"
+
+msgid "FFT Magnitude Mode"
+msgstr "FFT 幅度模式"
+
+msgid "FFT Root Raised Cosine Filter"
+msgstr "FFT 根升余弦滤波器"
+
+msgid "FFT Scaling Schedule"
+msgstr "FFT 缩放调度"
+
+msgid "FFT Shift"
+msgstr "FFT 移位"
+
+msgid "FFT Shift Configuration"
+msgstr "FFT 移位配置"
+
+msgid "FFT Size"
+msgstr "FFT 大小"
+
+msgid "FFT length"
+msgstr "FFT 长度"
+
+msgid "FIR Type"
+msgstr "FIR 类型"
+
+msgid "FLL Band-Edge"
+msgstr "FLL 带边"
+
+msgid "FM Deemphasis"
+msgstr "FM 去加重"
+
+msgid "FM Demod"
+msgstr "FM 解调"
+
+msgid "FM Detector"
+msgstr "FM 检波器"
+
+msgid "FM Preemphasis"
+msgstr "FM 预加重"
+
+msgid "FMComms"
+msgstr "FMComms"
+
+msgid "FMComms2/3/4 Sink"
+msgstr "FMComms2/3/4 输出"
+
+msgid "FMComms2/3/4 Source"
+msgstr "FMComms2/3/4 信号源"
+
+msgid "FSM 1"
+msgstr "状态机 1"
+
+msgid "FSM 2"
+msgstr "状态机 2"
+
+msgid "FSM Args"
+msgstr "状态机参数"
+
+msgid "Fading Model"
+msgstr "衰落模型"
+
+msgid "False"
+msgstr "假"
+
+msgid "False KeyID"
+msgstr "假 KeyID"
+
+msgid "False Value"
+msgstr "假值"
+
+msgid "Fast Multiply Const"
+msgstr "快速乘常数"
+
+msgid "Fast Noise Source"
+msgstr "快速噪声源"
+
+msgid "Feed Forward AGC"
+msgstr "前馈自动增益控制"
+
+msgid "Feed-forward Taps"
+msgstr "前馈抽头"
+
+msgid "Feedback Taps"
+msgstr "反馈抽头"
+
+msgid "Field 0"
+msgstr "字段 0"
+
+msgid "Field 1"
+msgstr "字段 1"
+
+msgid "Field 10"
+msgstr "字段 10"
+
+msgid "Field 11"
+msgstr "字段 11"
+
+msgid "Field 12"
+msgstr "字段 12"
+
+msgid "Field 13"
+msgstr "字段 13"
+
+msgid "Field 14"
+msgstr "字段 14"
+
+msgid "Field 15"
+msgstr "字段 15"
+
+msgid "Field 16"
+msgstr "字段 16"
+
+msgid "Field 17"
+msgstr "字段 17"
+
+msgid "Field 18"
+msgstr "字段 18"
+
+msgid "Field 19"
+msgstr "字段 19"
+
+msgid "Field 2"
+msgstr "字段 2"
+
+msgid "Field 3"
+msgstr "字段 3"
+
+msgid "Field 4"
+msgstr "字段 4"
+
+msgid "Field 5"
+msgstr "字段 5"
+
+msgid "Field 6"
+msgstr "字段 6"
+
+msgid "Field 7"
+msgstr "字段 7"
+
+msgid "Field 8"
+msgstr "字段 8"
+
+msgid "Field 9"
+msgstr "字段 9"
+
+msgid "Fields"
+msgstr "字段"
+
+msgid "File"
+msgstr "文件"
+
+msgid "File Descriptor"
+msgstr "文件描述符"
+
+msgid "File Descriptor Sink"
+msgstr "文件描述符输出"
+
+msgid "File Descriptor Source"
+msgstr "文件描述符源"
+
+msgid "File Meta Sink"
+msgstr "文件元数据输出"
+
+msgid "File Meta Source"
+msgstr "文件元数据源"
+
+msgid "File Name"
+msgstr "文件名"
+
+msgid "File Operators"
+msgstr "文件操作"
+
+msgid "File Sink"
+msgstr "文件输出"
+
+msgid "File Source"
+msgstr "文件源"
+
+msgid "Filled Bar Color"
+msgstr "填充条颜色"
+
+msgid "Filter"
+msgstr "滤波器"
+
+msgid "Filter Alpha"
+msgstr "滤波器 Alpha"
+
+msgid "Filter Configuration"
+msgstr "滤波器配置"
+
+msgid "Filter Delay"
+msgstr "滤波器延迟"
+
+msgid "Filter Key"
+msgstr "滤波器键"
+
+msgid "Filter Rolloff Factor"
+msgstr "滤波器滚降系数"
+
+msgid "Filter Size"
+msgstr "滤波器大小"
+
+msgid "Filter Taps Loader"
+msgstr "滤波器抽头加载器"
+
+msgid "Filter taps"
+msgstr "滤波器抽头"
+
+msgid "Filterbank Arms"
+msgstr "滤波器组支路数"
+
+msgid "Filters"
+msgstr "滤波器"
+
+msgid "Final State"
+msgstr "最终状态"
+
+msgid "Final State 1"
+msgstr "最终状态 1"
+
+msgid "Final State 2"
+msgstr "最终状态 2"
+
+msgid "Final XOR value"
+msgstr "最终 XOR 值"
+
+msgid "Find a block"
+msgstr "查找模块"
+
+msgid "Fixed Size"
+msgstr "固定大小"
+
+msgid "Fixed frame length"
+msgstr "固定帧长"
+
+msgid "Flag"
+msgstr "标志"
+
+msgid "Float"
+msgstr "浮点"
+
+msgid "Float To Char"
+msgstr "浮点转字符"
+
+msgid "Float To Complex"
+msgstr "浮点转复数"
+
+msgid "Float To Int"
+msgstr "浮点转整数"
+
+msgid "Float To Short"
+msgstr "浮点转短整型"
+
+msgid "Float To UChar"
+msgstr "浮点转无符号字符"
+
+msgid "Font Color"
+msgstr "字体颜色"
+
+msgid "Force One Synchronisation Symbol"
+msgstr "强制一个同步符号"
+
+msgid "Forgetting Factor"
+msgstr "遗忘因子"
+
+msgid "Format Obj."
+msgstr "格式对象"
+
+msgid "Formatter"
+msgstr "格式化器"
+
+msgid "Formatter Object"
+msgstr "格式化器对象"
+
+msgid "Forward/Reverse"
+msgstr "正向/反向"
+
+msgid "Fourier Analysis"
+msgstr "傅里叶分析"
+
+msgid "Fpass (Hz)"
+msgstr "通带边缘 (Hz)"
+
+msgid "Frac. Bandwidth"
+msgstr "分数带宽"
+
+msgid "Fraction of Channel to Keep"
+msgstr "保留的通道比例"
+
+msgid "Fractional BW"
+msgstr "分数带宽"
+
+msgid "Fractional Resampler"
+msgstr "分数重采样器"
+
+msgid "Frame Bits"
+msgstr "帧比特数"
+
+msgid "Frame Mapper"
+msgstr "帧映射器"
+
+msgid "Frame Rate"
+msgstr "帧速率"
+
+msgid "Frame Sync Encoder"
+msgstr "帧同步编码器"
+
+msgid "Frame tag name"
+msgstr "帧标签名"
+
+msgid "Framer Sink 1"
+msgstr "成帧输出 1"
+
+msgid "Framerate"
+msgstr "帧速率"
+
+msgid "FreeDV demodulator"
+msgstr "FreeDV 解调器"
+
+msgid "FreeDV modulator"
+msgstr "FreeDV 调制器"
+
+msgid "Freq Error"
+msgstr "频率误差"
+
+msgid "Freq. Selective IQ Correction"
+msgstr "频率选择性 IQ 校正"
+
+msgid "Frequency"
+msgstr "频率"
+
+msgid "Frequency BW"
+msgstr "频率带宽"
+
+msgid "Frequency Correction (PPM)"
+msgstr "频率校正 (PPM)"
+
+msgid "Frequency Interleaver"
+msgstr "频率交织器"
+
+msgid "Frequency Mod"
+msgstr "频率调制"
+
+msgid "Frequency Offset"
+msgstr "频率偏移"
+
+msgid "Frequency Selective Fading Model"
+msgstr "频率选择性衰落模型"
+
+msgid "Frequency Selective Fading Model2"
+msgstr "频率选择性衰落模型 2"
+
+msgid "Frequency Shift"
+msgstr "频率偏移"
+
+msgid "Frequency Xlating FFT Filter"
+msgstr "频移 FFT 滤波器"
+
+msgid "Frequency Xlating FIR Filter"
+msgstr "频移 FIR 滤波器"
+
+msgid "Frozen Bit Positions"
+msgstr "冻结比特位置"
+
+msgid "Frozen Bit Values"
+msgstr "冻结比特值"
+
+msgid "Fstop (Hz)"
+msgstr "阻带边缘 (Hz)"
+
+msgid "Function"
+msgstr "函数"
+
+msgid "Function Args"
+msgstr "函数参数"
+
+msgid "Function Name"
+msgstr "函数名"
+
+msgid "Function Probe"
+msgstr "函数探针"
+
+msgid "GF polynomial"
+msgstr "GF 多项式"
+
+msgid "GFSK Demod"
+msgstr "GFSK 解调"
+
+msgid "GFSK Mod"
+msgstr "GFSK 调制"
+
+msgid "GLFSR Source"
+msgstr "GLFSR 源"
+
+msgid "GMSK Demod"
+msgstr "GMSK 解调"
+
+msgid "GMSK Mod"
+msgstr "GMSK 调制"
+
+msgid "GMSK Modulator"
+msgstr "GMSK 调制器"
+
+msgid "GRC Examples"
+msgstr "GRC 示例"
+
+msgid "GRC OOT Modules"
+msgstr "GRC OOT 模块"
+
+msgid "GRC Preferences"
+msgstr "GRC 首选项"
+
+msgid "GRC did not find any examples. Please ensure that the example path in grc.conf is correct."
+msgstr "GRC 没有找到任何示例。请确认 grc.conf 中的示例路径是否正确。"
+
+msgid "GRC is still indexing examples, please try again shortly."
+msgstr "GRC 仍在索引示例，请稍后再试。"
+
+msgid "GRC still indexing examples"
+msgstr "GRC 仍在索引示例"
+
+msgid "GRC: No examples"
+msgstr "GRC：没有示例"
+
+msgid "GRC: No examples found"
+msgstr "GRC：未找到示例"
+
+msgid "GUI Hint"
+msgstr "界面布局提示"
+
+msgid "GUI Widgets"
+msgstr "GUI 控件"
+
+msgid "Gain"
+msgstr "增益"
+
+msgid "Gain (0dB - 39dB)"
+msgstr "增益 (0dB - 39dB)"
+
+msgid "Gain Mode (RX1)"
+msgstr "增益模式 (RX1)"
+
+msgid "Gain Mode (RX2)"
+msgstr "增益模式 (RX2)"
+
+msgid "Gain Mu"
+msgstr "增益 Mu"
+
+msgid "Gain Omega"
+msgstr "增益 Omega"
+
+msgid "Gap"
+msgstr "间隔"
+
+msgid "Gate"
+msgstr "门控"
+
+msgid "General"
+msgstr "常规"
+
+msgid "Generate CMakeLists.txt"
+msgstr "生成 CMakeLists.txt"
+
+msgid "Generate Options"
+msgstr "生成选项"
+
+msgid "Generic"
+msgstr "通用"
+
+msgid "Generic Filterbank"
+msgstr "通用滤波器组"
+
+msgid "Get Involved Instructions"
+msgstr "参与贡献说明"
+
+msgid "Goertzel"
+msgstr "Goertzel 算法"
+
+msgid "Gold Code"
+msgstr "Gold 码"
+
+msgid "Graph Type"
+msgstr "Graph 类型"
+
+msgid "Gray Code"
+msgstr "格雷码"
+
+msgid "Green"
+msgstr "绿色"
+
+msgid "Grid"
+msgstr "网格"
+
+msgid "Guard Interval"
+msgstr "保护间隔"
+
+msgid "Guard Interval (items)"
+msgstr "保护间隔（项）"
+
+msgid "HDLC Deframer"
+msgstr "HDLC 解帧器"
+
+msgid "HDLC Framer"
+msgstr "HDLC 成帧器"
+
+msgid "HW Impairments"
+msgstr "硬件损伤"
+
+msgid "Hamming"
+msgstr "汉明窗"
+
+msgid "Hann"
+msgstr "汉宁窗"
+
+msgid "Hardware Info"
+msgstr "硬件信息"
+
+msgid "Head"
+msgstr "取头部"
+
+msgid "Header"
+msgstr "帧头"
+
+msgid "Header File"
+msgstr "帧头文件"
+
+msgid "Header Length"
+msgstr "帧头长度"
+
+msgid "Header Length (Symbols)"
+msgstr "帧头长度（符号）"
+
+msgid "Header Modulation"
+msgstr "帧头调制"
+
+msgid "Header Padding (Uncertainty / Symbols)"
+msgstr "帧头填充 (不确定度 / 符号)"
+
+msgid "Header bytes to skip"
+msgstr "跳过的帧头字节数"
+
+msgid "Header/Payload Demux"
+msgstr "帧头/载荷解复用"
+
+msgid "Help"
+msgstr "帮助"
+
+msgid "Hi clipping"
+msgstr "高端限幅"
+
+msgid "Hier Block Source Path"
+msgstr "层次模块源路径"
+
+msgid "Hierarchical Polyphase Channelizer"
+msgstr "分层多相信道化器"
+
+msgid "Hierarchy Type"
+msgstr "层次类型"
+
+msgid "High"
+msgstr "高"
+
+msgid "High Corner Freq"
+msgstr "高转角频率"
+
+msgid "High Cutoff Freq"
+msgstr "高截止频率"
+
+msgid "High Cutoff Freq (Hz)"
+msgstr "高截止频率 (Hz)"
+
+msgid "High Pass Filter"
+msgstr "高通滤波器"
+
+msgid "High Watermark"
+msgstr "高水位"
+
+msgid "High-pass Filter Taps"
+msgstr "高通滤波器抽头"
+
+msgid "Highest frequency"
+msgstr "最高频率"
+
+msgid "Hilbert"
+msgstr "希尔伯特变换"
+
+msgid "Histogram Decay Time"
+msgstr "直方图衰减时间"
+
+msgid "Histogram Decimation"
+msgstr "直方图抽取"
+
+msgid "Histogram Offset"
+msgstr "直方图偏移"
+
+msgid "Histogram Rise Time"
+msgstr "直方图上升时间"
+
+msgid "Histogram Scale"
+msgstr "直方图缩放"
+
+msgid "Host"
+msgstr "主机"
+
+msgid "I/O Type"
+msgstr "IO 类型"
+
+msgid "IChar To Complex"
+msgstr "字符转复数"
+
+msgid "IF Gain (0dB - 40dB)"
+msgstr "IF 增益 (0dB - 40dB)"
+
+msgid "IF Mode"
+msgstr "IF 模式"
+
+msgid "IIO Attribute Sink"
+msgstr "IIO 属性输出"
+
+msgid "IIO Attribute Source"
+msgstr "IIO 属性源"
+
+msgid "IIO Attribute Updater"
+msgstr "IIO 属性更新器"
+
+msgid "IIO Device Sink"
+msgstr "IIO 设备输出"
+
+msgid "IIO Device Source"
+msgstr "IIO 设备源"
+
+msgid "IIO context URI"
+msgstr "IIO 上下文 URI"
+
+msgid "IIR Filter"
+msgstr "IIR 滤波器"
+
+msgid "IIR Update Decimation"
+msgstr "IIR 更新抽取"
+
+msgid "IO Type"
+msgstr "IO 类型"
+
+msgid "IQ Correction"
+msgstr "IQ 校正"
+
+msgid "IQ Correction Manual Offset"
+msgstr "IQ 校正手动偏移"
+
+msgid "IQ Imbalance Generator"
+msgstr "IQ 不平衡发生器"
+
+msgid "IQ Mag. Imbalance"
+msgstr "IQ 幅度不平衡"
+
+msgid "IQ Phase. Imbalance"
+msgstr "IQ 相位不平衡"
+
+msgid "IShort To Complex"
+msgstr "短整型转复数"
+
+msgid "ITU-T J.83B"
+msgstr "ITU-T J.83B"
+
+msgid "If List Repeat"
+msgstr "列表重复"
+
+msgid "If List Send With Delay (sec)"
+msgstr "列表发送延迟（秒）"
+
+msgid "Ignore Me"
+msgstr "忽略此项"
+
+msgid "Ignore rx_rate tag"
+msgstr "忽略 rx_rate 标签"
+
+msgid "Imag (Q)"
+msgstr "虚部 (Q)"
+
+msgid "Image Alignment"
+msgstr "图像对齐"
+
+msgid "Imaginary Sectors"
+msgstr "虚部扇区"
+
+msgid "Impairment Models"
+msgstr "损伤模型"
+
+msgid "Import"
+msgstr "导入"
+
+msgid "Imports"
+msgstr "导入"
+
+msgid "In Port Count"
+msgstr "输入端口数"
+
+msgid "In-band Signalling"
+msgstr "带内信令"
+
+msgid "Include Cell ID"
+msgstr "包含小区 ID"
+
+msgid "Incoming Meta Name"
+msgstr "传入元数据名"
+
+msgid "Industrial I/O"
+msgstr "工业 I/O"
+
+msgid "Industrial IO"
+msgstr "工业 I/O"
+
+msgid "Info Bits (K)"
+msgstr "信息比特数 (K)"
+
+msgid "Initial Phase"
+msgstr "初始相位"
+
+msgid "Initial Phase (Radians)"
+msgstr "初始相位 (弧度)"
+
+msgid "Initial State"
+msgstr "初始状态"
+
+msgid "Initial State 1"
+msgstr "初始状态 1"
+
+msgid "Initial State 2"
+msgstr "初始状态 2"
+
+msgid "Initial Value"
+msgstr "初始值"
+
+msgid "Initial register value"
+msgstr "寄存器初始值"
+
+msgid "Inner Coder"
+msgstr "内编码器"
+
+msgid "Inner FSM"
+msgstr "内层状态机"
+
+msgid "Inner Final State"
+msgstr "内层最终状态"
+
+msgid "Inner Initial State"
+msgstr "内层初始状态"
+
+msgid "Inphase Offset"
+msgstr "同相偏移"
+
+msgid "Input Height"
+msgstr "输入高度"
+
+msgid "Input Index"
+msgstr "输入索引"
+
+msgid "Input Port"
+msgstr "输入端口"
+
+msgid "Input Rate"
+msgstr "输入速率"
+
+msgid "Input Samples per Symbol"
+msgstr "输入每符号采样数"
+
+msgid "Input Type"
+msgstr "输入类型"
+
+msgid "Input Vector Length"
+msgstr "输入向量长度"
+
+msgid "Input Width"
+msgstr "输入宽度"
+
+msgid "Input is shifted"
+msgstr "输入已移位"
+
+msgid "Input length"
+msgstr "输入长度"
+
+msgid "Input/Output"
+msgstr "输入/输出"
+
+msgid "Insert phasing symbols"
+msgstr "插入相位符号"
+
+msgid "Instance Select"
+msgstr "实例选择"
+
+msgid "Instrumentation"
+msgstr "仪表"
+
+msgid "Int"
+msgstr "整数"
+
+msgid "Int To Float"
+msgstr "整数转浮点"
+
+msgid "Int. max"
+msgstr "整数最大值"
+
+msgid "Int. min"
+msgstr "整数最小值"
+
+msgid "Integer"
+msgstr "整数"
+
+msgid "Integrate"
+msgstr "积分"
+
+msgid "Intensity Max"
+msgstr "强度最大值"
+
+msgid "Intensity Min"
+msgstr "强度最小值"
+
+msgid "Interface Name"
+msgstr "接口名称"
+
+msgid "Interleave"
+msgstr "交织"
+
+msgid "Interleave Frames"
+msgstr "交织帧"
+
+msgid "Interleaved Stream Decimator"
+msgstr "交织流抽取器"
+
+msgid "Interleaver"
+msgstr "交织器"
+
+msgid "Interleaver Size"
+msgstr "交织器大小"
+
+msgid "Interleaver indices"
+msgstr "交织器索引"
+
+msgid "Internal"
+msgstr "内部"
+
+msgid "Interpolating FIR Filter"
+msgstr "插值 FIR 滤波器"
+
+msgid "Interpolating Resampler"
+msgstr "插值重采样器"
+
+msgid "Interpolation"
+msgstr "插值"
+
+msgid "Interval (ms)"
+msgstr "间隔（毫秒）"
+
+msgid "Invert Filter"
+msgstr "反转滤波器"
+
+msgid "Item Type"
+msgstr "项目类型"
+
+msgid "Item Width (Bits)"
+msgstr "项目宽度（比特）"
+
+msgid "Items per Clock Cycle"
+msgstr "每时钟周期项目数"
+
+msgid "Items per symbol"
+msgstr "每符号项目数"
+
+msgid "Iterations"
+msgstr "迭代次数"
+
+msgid "JSON Config"
+msgstr "JSON 配置"
+
+msgid "K Col"
+msgstr "K 列"
+
+msgid "K Row"
+msgstr "K 行"
+
+msgid "Kaiser"
+msgstr "凯泽窗"
+
+msgid "Keep 1 in N"
+msgstr "每 N 个保留 1 个"
+
+msgid "Keep M in N"
+msgstr "每 N 个保留 M 个"
+
+msgid "Key"
+msgstr "键"
+
+msgid "Key (PMT)"
+msgstr "键 (PMT)"
+
+msgid "Key Filter"
+msgstr "键过滤"
+
+msgid "Keyboard shortcuts"
+msgstr "快捷键"
+
+msgid "L1 Constellation"
+msgstr "L1 星座图"
+
+msgid "L1-post Scrambling"
+msgstr "L1-post 扰码"
+
+msgid "LDPC Bit Flip Decoder Definition"
+msgstr "LDPC 比特翻转解码器定义"
+
+msgid "LDPC Decoder Definition"
+msgstr "LDPC 解码器定义"
+
+msgid "LDPC Encoder"
+msgstr "LDPC 编码器"
+
+msgid "LDPC Encoder Definition"
+msgstr "LDPC 编码器定义"
+
+msgid "LDPC Encoder Definition (via Generator)"
+msgstr "LDPC 编码器定义（生成矩阵）"
+
+msgid "LDPC Encoder Definition (via Parity Check)"
+msgstr "LDPC 编码器定义（校验矩阵）"
+
+msgid "LDPC FEC Matrix ID"
+msgstr "LDPC FEC 矩阵 ID"
+
+msgid "LDPC Generator Matrix"
+msgstr "LDPC 生成矩阵"
+
+msgid "LDPC Parity Check Matrix"
+msgstr "LDPC 校验矩阵"
+
+msgid "LNA On (+6 dB)"
+msgstr "低噪声放大器开启 (+6 dB)"
+
+msgid "LNA State (atten step)"
+msgstr "低噪声放大器状态 (衰减步进)"
+
+msgid "LO Frequency"
+msgstr "本振频率"
+
+msgid "LOS Model"
+msgstr "视距模型"
+
+msgid "LSB CRC in PDU"
+msgstr "PDU 中的 LSB CRC"
+
+msgid "LSB-first input"
+msgstr "LSB 优先输入"
+
+msgid "LSB-first result"
+msgstr "LSB 优先结果"
+
+msgid "Label"
+msgstr "标签"
+
+msgid "Label 0"
+msgstr "标签 0"
+
+msgid "Label 1"
+msgstr "标签 1"
+
+msgid "Label 10"
+msgstr "标签 10"
+
+msgid "Label 11"
+msgstr "标签 11"
+
+msgid "Label 12"
+msgstr "标签 12"
+
+msgid "Label 13"
+msgstr "标签 13"
+
+msgid "Label 14"
+msgstr "标签 14"
+
+msgid "Label 15"
+msgstr "标签 15"
+
+msgid "Label 16"
+msgstr "标签 16"
+
+msgid "Label 17"
+msgstr "标签 17"
+
+msgid "Label 18"
+msgstr "标签 18"
+
+msgid "Label 19"
+msgstr "标签 19"
+
+msgid "Label 2"
+msgstr "标签 2"
+
+msgid "Label 3"
+msgstr "标签 3"
+
+msgid "Label 4"
+msgstr "标签 4"
+
+msgid "Label 5"
+msgstr "标签 5"
+
+msgid "Label 6"
+msgstr "标签 6"
+
+msgid "Label 7"
+msgstr "标签 7"
+
+msgid "Label 8"
+msgstr "标签 8"
+
+msgid "Label 9"
+msgstr "标签 9"
+
+msgid "Label Position"
+msgstr "标签位置"
+
+msgid "Labels"
+msgstr "标签"
+
+msgid "Left Triangle"
+msgstr "左三角"
+
+msgid "Legend"
+msgstr "图例"
+
+msgid "Length"
+msgstr "长度"
+
+msgid "Length Modulo"
+msgstr "长度取模"
+
+msgid "Length Scalar"
+msgstr "长度标量"
+
+msgid "Length Tag Key"
+msgstr "长度标签键"
+
+msgid "Length Tag Name"
+msgstr "长度标签名"
+
+msgid "Length of Vectors"
+msgstr "向量长度"
+
+msgid "Length tag key"
+msgstr "长度标签键"
+
+msgid "Length tag name"
+msgstr "长度标签名"
+
+msgid "Length tag names"
+msgstr "长度标签名"
+
+msgid "Lengths"
+msgstr "长度"
+
+msgid "Level"
+msgstr "电平"
+
+msgid "Level Controllers"
+msgstr "电平控制"
+
+msgid "Limit"
+msgstr "限值"
+
+msgid "Line 1 Alpha"
+msgstr "曲线 1 Alpha"
+
+msgid "Line 1 Color"
+msgstr "曲线 1 颜色"
+
+msgid "Line 1 Factor"
+msgstr "曲线 1 系数"
+
+msgid "Line 1 Label"
+msgstr "曲线 1 标签"
+
+msgid "Line 1 Marker"
+msgstr "曲线 1 标记"
+
+msgid "Line 1 Style"
+msgstr "曲线 1 样式"
+
+msgid "Line 1 Unit"
+msgstr "曲线 1 单位"
+
+msgid "Line 1 Width"
+msgstr "曲线 1 宽度"
+
+msgid "Line 10 Alpha"
+msgstr "曲线 10 Alpha"
+
+msgid "Line 10 Color"
+msgstr "曲线 10 颜色"
+
+msgid "Line 10 Factor"
+msgstr "曲线 10 系数"
+
+msgid "Line 10 Label"
+msgstr "曲线 10 标签"
+
+msgid "Line 10 Marker"
+msgstr "曲线 10 标记"
+
+msgid "Line 10 Style"
+msgstr "曲线 10 样式"
+
+msgid "Line 10 Unit"
+msgstr "曲线 10 单位"
+
+msgid "Line 10 Width"
+msgstr "曲线 10 宽度"
+
+msgid "Line 2 Alpha"
+msgstr "曲线 2 Alpha"
+
+msgid "Line 2 Color"
+msgstr "曲线 2 颜色"
+
+msgid "Line 2 Factor"
+msgstr "曲线 2 系数"
+
+msgid "Line 2 Label"
+msgstr "曲线 2 标签"
+
+msgid "Line 2 Marker"
+msgstr "曲线 2 标记"
+
+msgid "Line 2 Style"
+msgstr "曲线 2 样式"
+
+msgid "Line 2 Unit"
+msgstr "曲线 2 单位"
+
+msgid "Line 2 Width"
+msgstr "曲线 2 宽度"
+
+msgid "Line 3 Alpha"
+msgstr "曲线 3 Alpha"
+
+msgid "Line 3 Color"
+msgstr "曲线 3 颜色"
+
+msgid "Line 3 Factor"
+msgstr "曲线 3 系数"
+
+msgid "Line 3 Label"
+msgstr "曲线 3 标签"
+
+msgid "Line 3 Marker"
+msgstr "曲线 3 标记"
+
+msgid "Line 3 Style"
+msgstr "曲线 3 样式"
+
+msgid "Line 3 Unit"
+msgstr "曲线 3 单位"
+
+msgid "Line 3 Width"
+msgstr "曲线 3 宽度"
+
+msgid "Line 4 Alpha"
+msgstr "曲线 4 Alpha"
+
+msgid "Line 4 Color"
+msgstr "曲线 4 颜色"
+
+msgid "Line 4 Factor"
+msgstr "曲线 4 系数"
+
+msgid "Line 4 Label"
+msgstr "曲线 4 标签"
+
+msgid "Line 4 Marker"
+msgstr "曲线 4 标记"
+
+msgid "Line 4 Style"
+msgstr "曲线 4 样式"
+
+msgid "Line 4 Unit"
+msgstr "曲线 4 单位"
+
+msgid "Line 4 Width"
+msgstr "曲线 4 宽度"
+
+msgid "Line 5 Alpha"
+msgstr "曲线 5 Alpha"
+
+msgid "Line 5 Color"
+msgstr "曲线 5 颜色"
+
+msgid "Line 5 Factor"
+msgstr "曲线 5 系数"
+
+msgid "Line 5 Label"
+msgstr "曲线 5 标签"
+
+msgid "Line 5 Marker"
+msgstr "曲线 5 标记"
+
+msgid "Line 5 Style"
+msgstr "曲线 5 样式"
+
+msgid "Line 5 Unit"
+msgstr "曲线 5 单位"
+
+msgid "Line 5 Width"
+msgstr "曲线 5 宽度"
+
+msgid "Line 6 Alpha"
+msgstr "曲线 6 Alpha"
+
+msgid "Line 6 Color"
+msgstr "曲线 6 颜色"
+
+msgid "Line 6 Factor"
+msgstr "曲线 6 系数"
+
+msgid "Line 6 Label"
+msgstr "曲线 6 标签"
+
+msgid "Line 6 Marker"
+msgstr "曲线 6 标记"
+
+msgid "Line 6 Style"
+msgstr "曲线 6 样式"
+
+msgid "Line 6 Unit"
+msgstr "曲线 6 单位"
+
+msgid "Line 6 Width"
+msgstr "曲线 6 宽度"
+
+msgid "Line 7 Alpha"
+msgstr "曲线 7 Alpha"
+
+msgid "Line 7 Color"
+msgstr "曲线 7 颜色"
+
+msgid "Line 7 Factor"
+msgstr "曲线 7 系数"
+
+msgid "Line 7 Label"
+msgstr "曲线 7 标签"
+
+msgid "Line 7 Marker"
+msgstr "曲线 7 标记"
+
+msgid "Line 7 Style"
+msgstr "曲线 7 样式"
+
+msgid "Line 7 Unit"
+msgstr "曲线 7 单位"
+
+msgid "Line 7 Width"
+msgstr "曲线 7 宽度"
+
+msgid "Line 8 Alpha"
+msgstr "曲线 8 Alpha"
+
+msgid "Line 8 Color"
+msgstr "曲线 8 颜色"
+
+msgid "Line 8 Factor"
+msgstr "曲线 8 系数"
+
+msgid "Line 8 Label"
+msgstr "曲线 8 标签"
+
+msgid "Line 8 Marker"
+msgstr "曲线 8 标记"
+
+msgid "Line 8 Style"
+msgstr "曲线 8 样式"
+
+msgid "Line 8 Unit"
+msgstr "曲线 8 单位"
+
+msgid "Line 8 Width"
+msgstr "曲线 8 宽度"
+
+msgid "Line 9 Alpha"
+msgstr "曲线 9 Alpha"
+
+msgid "Line 9 Color"
+msgstr "曲线 9 颜色"
+
+msgid "Line 9 Factor"
+msgstr "曲线 9 系数"
+
+msgid "Line 9 Label"
+msgstr "曲线 9 标签"
+
+msgid "Line 9 Marker"
+msgstr "曲线 9 标记"
+
+msgid "Line 9 Style"
+msgstr "曲线 9 样式"
+
+msgid "Line 9 Unit"
+msgstr "曲线 9 单位"
+
+msgid "Line 9 Width"
+msgstr "曲线 9 宽度"
+
+msgid "Linear Equalizer"
+msgstr "线性均衡器"
+
+msgid "Linking"
+msgstr "链接"
+
+msgid "Log"
+msgstr "日志"
+
+msgid "Log Debug Info"
+msgstr "记录调试信息"
+
+msgid "Log Power FFT"
+msgstr "对数功率 FFT"
+
+msgid "Log level"
+msgstr "日志级别"
+
+msgid "Log10"
+msgstr "常用对数"
+
+msgid "Long Form"
+msgstr "长格式"
+
+msgid "Look Ahead"
+msgstr "前瞻"
+
+msgid "Loop Bandwidth"
+msgstr "环路带宽"
+
+msgid "Lout"
+msgstr "左声道输出"
+
+msgid "Low"
+msgstr "低"
+
+msgid "Low Cutoff Freq"
+msgstr "低截止频率"
+
+msgid "Low Cutoff Freq (Hz)"
+msgstr "低截止频率 (Hz)"
+
+msgid "Low Pass Filter"
+msgstr "低通滤波器"
+
+msgid "Low clipping"
+msgstr "低端限幅"
+
+msgid "Low-pass Filter Taps"
+msgstr "低通滤波器抽头"
+
+msgid "Lowest frequency"
+msgstr "最低频率"
+
+msgid "MISO Group"
+msgstr "MISO 组"
+
+msgid "MISO Processing"
+msgstr "MISO 处理"
+
+msgid "MPSK SNR Estimator"
+msgstr "MPSK 信噪比估计器"
+
+msgid "MPSK SNR Estimator Probe"
+msgstr "MPSK 信噪比估计探针"
+
+msgid "MSK Timing Recovery"
+msgstr "MSK 定时恢复"
+
+msgid "MTU (bytes)"
+msgstr "MTU（字节）"
+
+msgid "Magenta"
+msgstr "品红色"
+
+msgid "Magnitude"
+msgstr "幅度"
+
+msgid "Magnitude and Phase To Complex"
+msgstr "幅度相位转复数"
+
+msgid "Manual"
+msgstr "手动"
+
+msgid "Manual Gain (RX1)(dB)"
+msgstr "手动增益 (RX1)(dB)"
+
+msgid "Manual Gain (RX2)(dB)"
+msgstr "手动增益 (RX2)(dB)"
+
+msgid "Map"
+msgstr "映射"
+
+msgid "Mask"
+msgstr "掩码"
+
+msgid "Master Clock Rate"
+msgstr "主时钟速率"
+
+msgid "Math Operators"
+msgstr "数学运算"
+
+msgid "Matrix A"
+msgstr "矩阵 A"
+
+msgid "Matrix Interleaver"
+msgstr "矩阵交织器"
+
+msgid "Max"
+msgstr "最大值"
+
+msgid "Max Bytes"
+msgstr "最大字节数"
+
+msgid "Max CFO Bound Hz"
+msgstr "载波频偏上限 (Hz)"
+
+msgid "Max Deviation"
+msgstr "最大偏差"
+
+msgid "Max Doppler Freq (Hz)"
+msgstr "最大多普勒频率 (Hz)"
+
+msgid "Max Freq (Hz)"
+msgstr "最大频率 (Hz)"
+
+msgid "Max Gain"
+msgstr "最大增益"
+
+msgid "Max Hold Decay"
+msgstr "最大保持衰减"
+
+msgid "Max Iter"
+msgstr "最大迭代次数"
+
+msgid "Max Iterations"
+msgstr "最大迭代次数"
+
+msgid "Max Number of Output"
+msgstr "最大输出数量"
+
+msgid "Max PDU Size"
+msgstr "最大 PDU 大小"
+
+msgid "Max Phase/sample"
+msgstr "每采样最大相位"
+
+msgid "Max Regen Count"
+msgstr "最大再生次数"
+
+msgid "Max SRO Bound Hz"
+msgstr "采样率偏移上限 (Hz)"
+
+msgid "Max Seg. Size"
+msgstr "最大段大小"
+
+msgid "Max length"
+msgstr "最大长度"
+
+msgid "Max x-axis"
+msgstr "X 轴最大值"
+
+msgid "Max. plateau length"
+msgstr "最大平台长度"
+
+msgid "Maximum"
+msgstr "最大值"
+
+msgid "Maximum CIC Decimation"
+msgstr "最大 CIC 抽取"
+
+msgid "Maximum CIC Interpolation"
+msgstr "最大 CIC 插值"
+
+msgid "Maximum Deviation"
+msgstr "最大偏差"
+
+msgid "Maximum Freq Deviation"
+msgstr "最大频率偏差"
+
+msgid "Maximum List Size (L)"
+msgstr "最大列表大小 (L)"
+
+msgid "Maximum Rate Deviation"
+msgstr "最大速率偏差"
+
+msgid "Maximum carrier offset"
+msgstr "最大载波偏移"
+
+msgid "Mb0: Clock Source"
+msgstr "母板0：时钟源"
+
+msgid "Mb0: Subdev Spec"
+msgstr "母板0：子设备规格"
+
+msgid "Mb0: Time Source"
+msgstr "母板0：时间源"
+
+msgid "Mb1: Clock Source"
+msgstr "母板1：时钟源"
+
+msgid "Mb1: Subdev Spec"
+msgstr "母板1：子设备规格"
+
+msgid "Mb1: Time Source"
+msgstr "母板1：时间源"
+
+msgid "Mb2: Clock Source"
+msgstr "母板2：时钟源"
+
+msgid "Mb2: Subdev Spec"
+msgstr "母板2：子设备规格"
+
+msgid "Mb2: Time Source"
+msgstr "母板2：时间源"
+
+msgid "Mb3: Clock Source"
+msgstr "母板3：时钟源"
+
+msgid "Mb3: Subdev Spec"
+msgstr "母板3：子设备规格"
+
+msgid "Mb3: Time Source"
+msgstr "母板3：时间源"
+
+msgid "Mb4: Clock Source"
+msgstr "母板4：时钟源"
+
+msgid "Mb4: Subdev Spec"
+msgstr "母板4：子设备规格"
+
+msgid "Mb4: Time Source"
+msgstr "母板4：时间源"
+
+msgid "Mb5: Clock Source"
+msgstr "母板5：时钟源"
+
+msgid "Mb5: Subdev Spec"
+msgstr "母板5：子设备规格"
+
+msgid "Mb5: Time Source"
+msgstr "母板5：时间源"
+
+msgid "Mb6: Clock Source"
+msgstr "母板6：时钟源"
+
+msgid "Mb6: Subdev Spec"
+msgstr "母板6：子设备规格"
+
+msgid "Mb6: Time Source"
+msgstr "母板6：时间源"
+
+msgid "Mb7: Clock Source"
+msgstr "母板7：时钟源"
+
+msgid "Mb7: Subdev Spec"
+msgstr "母板7：子设备规格"
+
+msgid "Mb7: Time Source"
+msgstr "母板7：时间源"
+
+msgid "Mean (ms)"
+msgstr "均值（毫秒）"
+
+msgid "Measurement Tools"
+msgstr "测量工具"
+
+msgid "Memory Address Width"
+msgstr "存储器地址宽度"
+
+msgid "Memory Data Width"
+msgstr "存储器数据宽度"
+
+msgid "Message Debug"
+msgstr "消息调试"
+
+msgid "Message Meta Value to Pair"
+msgstr "消息元值转键值对"
+
+msgid "Message PMT"
+msgstr "消息 PMT"
+
+msgid "Message Pair to Var"
+msgstr "消息键值对转变量"
+
+msgid "Message Property Name"
+msgstr "消息属性名"
+
+msgid "Message Strobe"
+msgstr "消息选通"
+
+msgid "Message Strobe Random-Delay"
+msgstr "随机延迟消息选通"
+
+msgid "Message Tools"
+msgstr "消息工具"
+
+msgid "Message Value"
+msgstr "消息值"
+
+msgid "Message Variable Name"
+msgstr "消息变量名"
+
+msgid "Metric Type"
+msgstr "度量类型"
+
+msgid "Min"
+msgstr "最小值"
+
+msgid "Min Bytes"
+msgstr "最小字节数"
+
+msgid "Min Freq (Hz)"
+msgstr "最小频率 (Hz)"
+
+msgid "Min Phase/sample"
+msgstr "每采样最小相位"
+
+msgid "Min Size (px)"
+msgstr "最小尺寸（像素）"
+
+msgid "Min Update Time (ms)"
+msgstr "最小更新间隔（毫秒）"
+
+msgid "Min length"
+msgstr "最小长度"
+
+msgid "Min x-axis"
+msgstr "X 轴最小值"
+
+msgid "Min. BER Errs."
+msgstr "误码率最小错误数"
+
+msgid "Minimum"
+msgstr "最小值"
+
+msgid "Minimum Freq Deviation"
+msgstr "最小频率偏差"
+
+msgid "Minimum Length"
+msgstr "最小长度"
+
+msgid "Minimum Size"
+msgstr "最小尺寸"
+
+msgid "Misc"
+msgstr "其他"
+
+msgid "Mode"
+msgstr "模式"
+
+msgid "Modulate Vector"
+msgstr "向量调制"
+
+msgid "Modulation Index"
+msgstr "调制指数"
+
+msgid "Modulator"
+msgstr "调制器"
+
+msgid "Modulators"
+msgstr "调制器"
+
+msgid "Modulus"
+msgstr "模数"
+
+msgid "Move"
+msgstr "移动"
+
+msgid "Moving Average"
+msgstr "滑动平均"
+
+msgid "Mu (Unused)"
+msgstr "Mu（未使用）"
+
+msgid "Multiplier"
+msgstr "乘数"
+
+msgid "Multiply"
+msgstr "乘法"
+
+msgid "Multiply Conjugate"
+msgstr "共轭相乘"
+
+msgid "Multiply Const"
+msgstr "乘常数"
+
+msgid "Multiply by Matrix"
+msgstr "矩阵相乘"
+
+msgid "Multiply by Tag Value"
+msgstr "乘以标签值"
+
+msgid "Mute"
+msgstr "静音"
+
+msgid "N Channels"
+msgstr "通道数"
+
+msgid "NBFM Receive"
+msgstr "窄带 FM 接收"
+
+msgid "NBFM Transmit"
+msgstr "窄带 FM 发射"
+
+msgid "NUM Turbo Iterations"
+msgstr "NUM Turbo 迭代次数"
+
+msgid "Name"
+msgstr "名称"
+
+msgid "Needle"
+msgstr "指针"
+
+msgid "Needle Body Color"
+msgstr "指针主体颜色"
+
+msgid "Needle Tip Color"
+msgstr "指针尖端颜色"
+
+msgid "Networking Tools"
+msgstr "网络工具"
+
+msgid "New"
+msgstr "新建"
+
+msgid "No"
+msgstr "否"
+
+msgid "No Connect"
+msgstr "不连接"
+
+msgid "Noise Magnitude"
+msgstr "噪声幅度"
+
+msgid "Noise Power"
+msgstr "噪声功率"
+
+msgid "Noise Seed"
+msgstr "噪声种子"
+
+msgid "Noise Source"
+msgstr "噪声源"
+
+msgid "Noise Type"
+msgstr "噪声类型"
+
+msgid "Noise Voltage"
+msgstr "噪声电压"
+
+msgid "None"
+msgstr "无"
+
+msgid "Nop"
+msgstr "空操作"
+
+msgid "Normal"
+msgstr "正常"
+
+msgid "Normalization Type"
+msgstr "归一化类型"
+
+msgid "Normalize Window Power"
+msgstr "归一化窗功率"
+
+msgid "Normalized"
+msgstr "归一化"
+
+msgid "Normalized Max Doppler (fD*Ts)"
+msgstr "归一化最大多普勒 (fD*Ts)"
+
+msgid "Not"
+msgstr "逻辑非"
+
+msgid "Not implemented"
+msgstr "未实现"
+
+msgid "Note"
+msgstr "注释"
+
+msgid "Notify Missed Frames"
+msgstr "通知丢失帧"
+
+msgid "Null Sink"
+msgstr "空输出"
+
+msgid "Null Source"
+msgstr "空源"
+
+msgid "Num Channels"
+msgstr "通道数量"
+
+msgid "Num Curves"
+msgstr "曲线数"
+
+msgid "Num Inputs"
+msgstr "输入数量"
+
+msgid "Num Items"
+msgstr "项目数"
+
+msgid "Num Mboards"
+msgstr "母板数"
+
+msgid "Num Options"
+msgstr "选项数"
+
+msgid "Num Outputs"
+msgstr "输出数量"
+
+msgid "Num Ports"
+msgstr "端口数量"
+
+msgid "Num Samples"
+msgstr "采样点数"
+
+msgid "Num Sinusoids (SoS model)"
+msgstr "正弦波数量 (SoS 模型)"
+
+msgid "Num Sinusoids (Stochastic SoS model + delay drift)"
+msgstr "正弦波数量 (随机 SoS 模型 + 延迟漂移)"
+
+msgid "Num Streams"
+msgstr "流数量"
+
+msgid "Num Tabs"
+msgstr "选项卡数"
+
+msgid "Num Taps"
+msgstr "抽头数"
+
+msgid "Num. Cols"
+msgstr "列数"
+
+msgid "Num. Rows"
+msgstr "行数"
+
+msgid "Num. Samples"
+msgstr "采样点数"
+
+msgid "Num. Taps"
+msgstr "抽头数"
+
+msgid "Num. Taps (Feedback)"
+msgstr "抽头数 (反馈)"
+
+msgid "Num. Taps (Forward)"
+msgstr "抽头数 (前向)"
+
+msgid "Num. Threads"
+msgstr "线程数"
+
+msgid "Number of Bins"
+msgstr "分箱数量"
+
+msgid "Number of Branches"
+msgstr "分支数量"
+
+msgid "Number of Channels"
+msgstr "通道数量"
+
+msgid "Number of Constellation Points"
+msgstr "星座点数量"
+
+msgid "Number of DRAM Banks"
+msgstr "DRAM 组数量"
+
+msgid "Number of DRAM Channels"
+msgstr "DRAM 通道数量"
+
+msgid "Number of Data Symbols"
+msgstr "数据符号数量"
+
+msgid "Number of Filterbanks"
+msgstr "滤波器组数量"
+
+msgid "Number of Filters"
+msgstr "滤波器数量"
+
+msgid "Number of Halfband Filters"
+msgstr "半带滤波器数量"
+
+msgid "Number of Input Ports"
+msgstr "输入端口数量"
+
+msgid "Number of Inputs"
+msgstr "输入数量"
+
+msgid "Number of Output Ports"
+msgstr "输出端口数量"
+
+msgid "Number of Outputs"
+msgstr "输出数量"
+
+msgid "Number of Points"
+msgstr "点数"
+
+msgid "Number of Ports"
+msgstr "端口数量"
+
+msgid "Number of Shift registers"
+msgstr "移位寄存器数量"
+
+msgid "Number of branches per port"
+msgstr "每端口分支数"
+
+msgid "Number of data symbols"
+msgstr "数据符号数量"
+
+msgid "Number of inputs"
+msgstr "输入数量"
+
+msgid "O&riginal size"
+msgstr "原始大小(&R)"
+
+msgid "OFDM"
+msgstr "OFDM"
+
+msgid "OFDM Carrier Allocator"
+msgstr "OFDM 载波分配器"
+
+msgid "OFDM Channel Estimation"
+msgstr "OFDM 信道估计"
+
+msgid "OFDM Cyclic Prefixer"
+msgstr "OFDM 循环前缀器"
+
+msgid "OFDM Frame Equalizer"
+msgstr "OFDM 帧均衡器"
+
+msgid "OFDM Receiver"
+msgstr "OFDM 接收机"
+
+msgid "OFDM Serializer"
+msgstr "OFDM 串行化器"
+
+msgid "OFDM Symbol Acquisition"
+msgstr "OFDM 符号捕获"
+
+msgid "OFDM Transmitter"
+msgstr "OFDM 发射机"
+
+msgid "OK to Block"
+msgstr "允许阻塞"
+
+msgid "Occupied Carriers"
+msgstr "占用载波"
+
+msgid "Occupied Tones"
+msgstr "占用音"
+
+msgid "Off"
+msgstr "关闭"
+
+msgid "Off Color"
+msgstr "关闭颜色"
+
+msgid "Off Value"
+msgstr "关闭值"
+
+msgid "Offset"
+msgstr "偏移"
+
+msgid "Old Style of Taps"
+msgstr "旧式抽头"
+
+msgid "Omega Relative Limit"
+msgstr "Omega 相对限制"
+
+msgid "On"
+msgstr "开启"
+
+msgid "On Color"
+msgstr "开启颜色"
+
+msgid "On Full Buffer"
+msgstr "缓冲区满时"
+
+msgid "On Value"
+msgstr "开启值"
+
+msgid "Open in Editor"
+msgstr "在编辑器中打开"
+
+msgid "Open recent file"
+msgstr "最近打开的文件"
+
+msgid "Operating Mode"
+msgstr "工作模式"
+
+msgid "Option"
+msgstr "选项"
+
+msgid "Option 0"
+msgstr "选项 0"
+
+msgid "Option 1"
+msgstr "选项 1"
+
+msgid "Option 2"
+msgstr "选项 2"
+
+msgid "Option 3"
+msgstr "选项 3"
+
+msgid "Option 4"
+msgstr "选项 4"
+
+msgid "Optional"
+msgstr "可选"
+
+msgid "Options"
+msgstr "选项"
+
+msgid "Or"
+msgstr "逻辑或"
+
+msgid "Order"
+msgstr "阶数"
+
+msgid "Orientation"
+msgstr "方向"
+
+msgid "Origin"
+msgstr "原点"
+
+msgid "Out Port Count"
+msgstr "输出端口数"
+
+msgid "Outer FSM"
+msgstr "外层状态机"
+
+msgid "Outer Final State"
+msgstr "外层最终状态"
+
+msgid "Outer Initial State"
+msgstr "外层初始状态"
+
+msgid "Outgoing Pair Name"
+msgstr "传出对名"
+
+msgid "Output"
+msgstr "输出"
+
+msgid "Output Cardinality"
+msgstr "输出基数"
+
+msgid "Output Channel"
+msgstr "输出通道"
+
+msgid "Output Channels"
+msgstr "输出通道"
+
+msgid "Output Format"
+msgstr "输出格式"
+
+msgid "Output Index"
+msgstr "输出索引"
+
+msgid "Output Language"
+msgstr "输出语言"
+
+msgid "Output Port"
+msgstr "输出端口"
+
+msgid "Output SPS"
+msgstr "输出每符号采样数"
+
+msgid "Output Samples/Symbol"
+msgstr "输出每符号采样数"
+
+msgid "Output Type"
+msgstr "输出类型"
+
+msgid "Output Vector Length"
+msgstr "输出向量长度"
+
+msgid "Output length"
+msgstr "输出长度"
+
+msgid "Output samples per symbol"
+msgstr "输出每符号采样数"
+
+msgid "Overlay Dict or List(dict)"
+msgstr "叠加字典或字典列表"
+
+msgid "Oversampling Ratio"
+msgstr "过采样比"
+
+msgid "P1 Symbol Insertion"
+msgstr "P1 符号插入"
+
+msgid "PAPR Mode"
+msgstr "PAPR 模式"
+
+msgid "PCCC Decoder"
+msgstr "PCCC 解码器"
+
+msgid "PCCC Decoder Combo"
+msgstr "PCCC 组合解码器"
+
+msgid "PCCC Encoder"
+msgstr "PCCC 编码器"
+
+msgid "PDP Delay Max-Dev (per samp)"
+msgstr "每采样 PDP 延迟最大偏差"
+
+msgid "PDP Delay StdDev (per samp)"
+msgstr "每采样 PDP 延迟标准差"
+
+msgid "PDP Delays (in samps)"
+msgstr "PDP 延迟（采样点）"
+
+msgid "PDP Delays (samp)"
+msgstr "PDP 延迟（采样点）"
+
+msgid "PDP Magnitudes"
+msgstr "PDP 幅度"
+
+msgid "PDU Filter"
+msgstr "PDU 过滤器"
+
+msgid "PDU Lambda"
+msgstr "PDU Lambda 函数"
+
+msgid "PDU Remove"
+msgstr "PDU 移除"
+
+msgid "PDU Set"
+msgstr "PDU 集合"
+
+msgid "PDU Split"
+msgstr "PDU 拆分"
+
+msgid "PDU To Stream"
+msgstr "PDU 转流"
+
+msgid "PDU Tools"
+msgstr "PDU 工具"
+
+msgid "PDU Type"
+msgstr "PDU 类型"
+
+msgid "PDU to Tagged Stream"
+msgstr "PDU 转标签流"
+
+msgid "PFB MF Taps"
+msgstr "PFB 匹配滤波器抽头"
+
+msgid "PHY Device Name/ID"
+msgstr "PHY 设备名称/ID"
+
+msgid "PLL Carrier Regeneration"
+msgstr "PLL 载波再生"
+
+msgid "PLL Carrier Tracking"
+msgstr "PLL 载波跟踪"
+
+msgid "PLL Frequency Detector"
+msgstr "PLL 频率检测器"
+
+msgid "PN Correlator"
+msgstr "伪随机序列相关器"
+
+msgid "POLAR Decoder SC Definition"
+msgstr "POLAR SC 解码器定义"
+
+msgid "POLAR Decoder SC List Definition"
+msgstr "POLAR SC-List 解码器定义"
+
+msgid "POLAR Encoder Definition"
+msgstr "POLAR 编码器定义"
+
+msgid "POLAR code Configurator"
+msgstr "POLAR 码配置器"
+
+msgid "PSK Demod"
+msgstr "PSK 解调"
+
+msgid "PSK Mod"
+msgstr "PSK 调制"
+
+msgid "Pack K Bits"
+msgstr "打包 K 比特"
+
+msgid "Packed"
+msgstr "打包"
+
+msgid "Packed Bits"
+msgstr "打包比特"
+
+msgid "Packed bytes"
+msgstr "打包字节"
+
+msgid "Packed to Unpacked"
+msgstr "打包转非打包"
+
+msgid "Packet Alignment"
+msgstr "分组对齐"
+
+msgid "Packet Header Generator"
+msgstr "分组头生成器"
+
+msgid "Packet Header Generator (Default)"
+msgstr "分组头生成器（默认）"
+
+msgid "Packet Header Parser"
+msgstr "分组头解析器"
+
+msgid "Packet Header Parser (Default)"
+msgstr "分组头解析器（默认）"
+
+msgid "Packet Length"
+msgstr "分组长度"
+
+msgid "Packet Length Tag"
+msgstr "分组长度标签"
+
+msgid "Packet Length Tag Key"
+msgstr "分组长度标签键"
+
+msgid "Packet Operators"
+msgstr "分组操作"
+
+msgid "Packet Sink"
+msgstr "分组输出"
+
+msgid "Pad Sink"
+msgstr "填充输出"
+
+msgid "Pad Source"
+msgstr "填充源"
+
+msgid "Pair Mode"
+msgstr "成对模式"
+
+msgid "Parallelism"
+msgstr "并行度"
+
+msgid "Parameter"
+msgstr "参数"
+
+msgid "Parameters"
+msgstr "参数"
+
+msgid "Parity Check Matrix"
+msgstr "校验矩阵"
+
+msgid "Pass Control Traffic"
+msgstr "传递控制流量"
+
+msgid "Pass Data Traffic"
+msgstr "传递数据流量"
+
+msgid "Pass Tags"
+msgstr "传递标签"
+
+msgid "Passband Ripple in dB"
+msgstr "通带纹波 (dB)"
+
+msgid "Pattern"
+msgstr "模式"
+
+msgid "Patterned Interleaver"
+msgstr "模式交织器"
+
+msgid "Payload Bits per Symbol"
+msgstr "每符号载荷比特数"
+
+msgid "Payload Modulation"
+msgstr "载荷调制"
+
+msgid "Peak Detector"
+msgstr "峰值检测器"
+
+msgid "Peak Detector2"
+msgstr "峰值检测器 2"
+
+msgid "Peak Detectors"
+msgstr "峰值检测"
+
+msgid "Period"
+msgstr "周期"
+
+msgid "Period (ms)"
+msgstr "周期（毫秒）"
+
+msgid "Periodicity"
+msgstr "周期性"
+
+msgid "Phase"
+msgstr "相位"
+
+msgid "Phase BW"
+msgstr "相位带宽"
+
+msgid "Phase Balance"
+msgstr "相位平衡"
+
+msgid "Phase Increment"
+msgstr "相位增量"
+
+msgid "Phase Mod"
+msgstr "相位调制"
+
+msgid "Phase Noise Generator"
+msgstr "相位噪声发生器"
+
+msgid "Phase Noise Mag. (dB)"
+msgstr "相位噪声幅度 (dB)"
+
+msgid "Phase Response Parameter (BT or Beta)"
+msgstr "相位响应参数 (BT 或 Beta)"
+
+msgid "Phase Shift"
+msgstr "相移"
+
+msgid "Physical Layer Framer"
+msgstr "物理层成帧器"
+
+msgid "Pilot Carriers"
+msgstr "导频载波"
+
+msgid "Pilot Generator and IFFT"
+msgstr "导频发生器与 IFFT"
+
+msgid "Pilot Pattern"
+msgstr "导频图案"
+
+msgid "Pilot Symbols"
+msgstr "导频符号"
+
+msgid "Pilots"
+msgstr "导频"
+
+msgid "Plateau Detector"
+msgstr "平台检测器"
+
+msgid "Plot Const"
+msgstr "绘制星座图"
+
+msgid "Plot Frequency"
+msgstr "绘制频谱"
+
+msgid "Plot Time"
+msgstr "绘制时域"
+
+msgid "Plot Waterfall"
+msgstr "绘制瀑布图"
+
+msgid "PlutoSDR"
+msgstr "PlutoSDR"
+
+msgid "PlutoSDR Sink"
+msgstr "PlutoSDR 输出"
+
+msgid "PlutoSDR Source"
+msgstr "PlutoSDR 信号源"
+
+msgid "Poll Rate (Hz)"
+msgstr "轮询速率 (Hz)"
+
+msgid "Polynomials"
+msgstr "多项式"
+
+msgid "Polyphase Arbitrary Resampler"
+msgstr "多相任意重采样器"
+
+msgid "Polyphase Channelizer"
+msgstr "多相信道化器"
+
+msgid "Polyphase Clock Sync"
+msgstr "多相时钟同步"
+
+msgid "Polyphase Decimator"
+msgstr "多相抽取器"
+
+msgid "Polyphase Interpolator"
+msgstr "多相插值器"
+
+msgid "Polyphase Synthesizer"
+msgstr "多相合成器"
+
+msgid "Port"
+msgstr "端口"
+
+msgid "Port 0 Ethernet Type"
+msgstr "端口 0 以太网类型"
+
+msgid "Port 1 Ethernet Type"
+msgstr "端口 1 以太网类型"
+
+msgid "Port 2 Ethernet Type"
+msgstr "端口 2 以太网类型"
+
+msgid "Port 3 Ethernet Type"
+msgstr "端口 3 以太网类型"
+
+msgid "Post-padding Length"
+msgstr "后填充长度"
+
+msgid "Power Squelch"
+msgstr "功率静噪"
+
+msgid "Pre-padding Length"
+msgstr "前填充长度"
+
+msgid "Preamble"
+msgstr "前导码"
+
+msgid "Preamble Carriers"
+msgstr "前导码载波"
+
+msgid "Preemphasis High Corner Freq"
+msgstr "预加重高转角频率"
+
+msgid "Prepend"
+msgstr "前置"
+
+msgid "Pressed"
+msgstr "按下"
+
+msgid "Pressed Background"
+msgstr "按下背景"
+
+msgid "Pressed Font Color"
+msgstr "按下字体颜色"
+
+msgid "Print PDU contents"
+msgstr "打印 PDU 内容"
+
+msgid "Print Updates"
+msgstr "打印更新信息"
+
+msgid "Priority"
+msgstr "优先级"
+
+msgid "Probe Avg Mag^2"
+msgstr "平均幅度平方探针"
+
+msgid "Probe Density"
+msgstr "密度探针"
+
+msgid "Probe Rate"
+msgstr "探针速率"
+
+msgid "Probe Signal"
+msgstr "信号探针"
+
+msgid "Probe Signal Vector"
+msgstr "信号向量探针"
+
+msgid "Propagate Channel State"
+msgstr "传递通道状态"
+
+msgid "Propagate Tags"
+msgstr "传递标签"
+
+msgid "Propagate tags"
+msgstr "传递标签"
+
+msgid "Properties"
+msgstr "属性"
+
+msgid "Protocol Formatter"
+msgstr "协议格式化器"
+
+msgid "Protocol Formatter (Async)"
+msgstr "协议格式化器（异步）"
+
+msgid "Protocol Parser"
+msgstr "协议解析器"
+
+msgid "Prototype Filter Size"
+msgstr "原型滤波器大小"
+
+msgid "Pulse Duration (Symbols)"
+msgstr "脉冲持续时间（符号）"
+
+msgid "Puncture"
+msgstr "删余"
+
+msgid "Puncture Pat."
+msgstr "删余图案"
+
+msgid "Puncture Pattern"
+msgstr "删余图案"
+
+msgid "Puncture Size"
+msgstr "删余大小"
+
+msgid "Python Snippet"
+msgstr "Python 代码片段"
+
+msgid "QAM Demod"
+msgstr "QAM 解调"
+
+msgid "QAM Mod"
+msgstr "QAM 调制"
+
+msgid "QSFP Number"
+msgstr "QSFP 编号"
+
+msgid "QSS Theme"
+msgstr "QSS 主题"
+
+msgid "QT"
+msgstr "QT"
+
+msgid "QT GUI App Background"
+msgstr "QT 界面背景"
+
+msgid "QT GUI Az-El Plot"
+msgstr "QT 方位-仰角图"
+
+msgid "QT GUI Bercurve Sink"
+msgstr "QT 误码率曲线显示"
+
+msgid "QT GUI Check Box"
+msgstr "QT 复选框"
+
+msgid "QT GUI Chooser"
+msgstr "QT 选择器"
+
+msgid "QT GUI Compass"
+msgstr "QT 罗盘"
+
+msgid "QT GUI Constellation Sink"
+msgstr "QT 星座图显示"
+
+msgid "QT GUI Dial"
+msgstr "QT 旋钮"
+
+msgid "QT GUI Dial Gauge"
+msgstr "QT 表盘"
+
+msgid "QT GUI Digital Number Control"
+msgstr "QT 数字输入控件"
+
+msgid "QT GUI Distance Radar"
+msgstr "QT 距离雷达图"
+
+msgid "QT GUI Entry"
+msgstr "QT 文本框"
+
+msgid "QT GUI Eye Sink"
+msgstr "QT 眼图显示"
+
+msgid "QT GUI Fast Auto-Correlator Sink"
+msgstr "QT 快速自相关显示"
+
+msgid "QT GUI Frequency Sink"
+msgstr "QT 频谱显示"
+
+msgid "QT GUI Graphic Item"
+msgstr "QT 图形项"
+
+msgid "QT GUI Graphic Overlay Sample Source"
+msgstr "QT 图形叠加样本源"
+
+msgid "QT GUI Histogram Sink"
+msgstr "QT 直方图显示"
+
+msgid "QT GUI LED Indicator"
+msgstr "QT LED 指示灯"
+
+msgid "QT GUI Label"
+msgstr "QT 标签"
+
+msgid "QT GUI Level Gauge"
+msgstr "QT 电平表"
+
+msgid "QT GUI Message Edit Box"
+msgstr "QT 消息编辑框"
+
+msgid "QT GUI Msg CheckBox"
+msgstr "QT 消息复选框"
+
+msgid "QT GUI Msg Push Button"
+msgstr "QT 消息按钮"
+
+msgid "QT GUI Number Sink"
+msgstr "QT 数值显示"
+
+msgid "QT GUI Push Button"
+msgstr "QT 按钮"
+
+msgid "QT GUI Range"
+msgstr "QT 范围控件"
+
+msgid "QT GUI Sink"
+msgstr "QT 综合显示"
+
+msgid "QT GUI Tab Widget"
+msgstr "QT 选项卡控件"
+
+msgid "QT GUI Time Raster Sink"
+msgstr "QT 时域栅格图"
+
+msgid "QT GUI Time Sink"
+msgstr "QT 时域显示"
+
+msgid "QT GUI Toggle Button"
+msgstr "QT 切换按钮"
+
+msgid "QT GUI Toggle Switch"
+msgstr "QT 拨动开关"
+
+msgid "QT GUI Vector Sink"
+msgstr "QT 向量显示"
+
+msgid "QT GUI Waterfall Sink"
+msgstr "QT 瀑布图显示"
+
+msgid "Quadrature"
+msgstr "正交分量"
+
+msgid "Quadrature Demod"
+msgstr "正交解调"
+
+msgid "Quadrature Offset"
+msgstr "正交偏移"
+
+msgid "Quadrature Rate"
+msgstr "正交速率"
+
+msgid "Quantizer"
+msgstr "量化器"
+
+msgid "Queue Depth"
+msgstr "队列深度"
+
+msgid "RF Bandwidth"
+msgstr "射频带宽"
+
+msgid "RF Bandwidth (Hz)"
+msgstr "射频带宽 (Hz)"
+
+msgid "RF Bandwidth (MHz)"
+msgstr "射频带宽 (MHz)"
+
+msgid "RF DC Correction"
+msgstr "射频直流校正"
+
+msgid "RF Gain"
+msgstr "射频增益"
+
+msgid "RF Gain (-1.0dB - 60dB)"
+msgstr "射频增益 (-1.0dB - 60dB)"
+
+msgid "RF Gain (-12dB - 61dB)"
+msgstr "射频增益 (-12dB - 61dB)"
+
+msgid "RF Gain (-12dB - 64dB)"
+msgstr "射频增益 (-12dB - 64dB)"
+
+msgid "RF Gain (-48dB - 0dB)"
+msgstr "射频增益 (-48dB - 0dB)"
+
+msgid "RF Gain (0dB - 73dB)"
+msgstr "射频增益 (0dB - 73dB)"
+
+msgid "RF Gain (0dB - 89dB)"
+msgstr "射频增益 (0dB - 89dB)"
+
+msgid "RF Gain (17.0dB - 73dB)"
+msgstr "射频增益 (17.0dB - 73dB)"
+
+msgid "RF Notch Filter"
+msgstr "射频陷波滤波器"
+
+msgid "RF Options"
+msgstr "射频选项"
+
+msgid "RF Port Select"
+msgstr "射频端口选择"
+
+msgid "RFNoC"
+msgstr "RFNoC"
+
+msgid "RFNoC Add/Subtract"
+msgstr "RFNoC 加/减"
+
+msgid "RFNoC Block Type"
+msgstr "RFNoC 模块类型"
+
+msgid "RFNoC DDC"
+msgstr "RFNoC 数字下变频"
+
+msgid "RFNoC DRAM Replay/Capture"
+msgstr "RFNoC DRAM 回放/捕获"
+
+msgid "RFNoC DUC"
+msgstr "RFNoC 数字上变频"
+
+msgid "RFNoC Device BSP"
+msgstr "RFNoC 设备 BSP"
+
+msgid "RFNoC Digital Downconverter Block"
+msgstr "RFNoC 数字下变频模块"
+
+msgid "RFNoC Digital Upconverter Block"
+msgstr "RFNoC 数字上变频模块"
+
+msgid "RFNoC F15 (FPGA Fosphor)"
+msgstr "RFNoC F15（FPGA 频谱显示）"
+
+msgid "RFNoC FFT"
+msgstr "RFNoC FFT"
+
+msgid "RFNoC FIR Filter Block"
+msgstr "RFNoC FIR 滤波器模块"
+
+msgid "RFNoC Fast Add-Subtract Block"
+msgstr "RFNoC 快速加减模块"
+
+msgid "RFNoC Fast Fourier Transform (FFT) Block"
+msgstr "RFNoC 快速傅里叶变换（FFT）模块"
+
+msgid "RFNoC Fosphor Block"
+msgstr "RFNoC 频谱显示模块"
+
+msgid "RFNoC Graph (Device)"
+msgstr "RFNoC 图（设备）"
+
+msgid "RFNoC Image Builder"
+msgstr "RFNoC 镜像构建"
+
+msgid "RFNoC Keep One in N Block"
+msgstr "RFNoC 每 N 保留 1 模块"
+
+msgid "RFNoC Keep One-in-N"
+msgstr "RFNoC 每 N 保留 1"
+
+msgid "RFNoC Log-Power Block"
+msgstr "RFNoC 对数功率模块"
+
+msgid "RFNoC Moving Average Block"
+msgstr "RFNoC 滑动平均模块"
+
+msgid "RFNoC Null Source Sink Block"
+msgstr "RFNoC 空源/空输出模块"
+
+msgid "RFNoC Null Source/Sink"
+msgstr "RFNoC 空源/空输出"
+
+msgid "RFNoC RX Radio"
+msgstr "RFNoC 接收射频"
+
+msgid "RFNoC Radio"
+msgstr "RFNoC 射频"
+
+msgid "RFNoC Replay Block"
+msgstr "RFNoC 回放模块"
+
+msgid "RFNoC Rx Streamer"
+msgstr "RFNoC 接收流"
+
+msgid "RFNoC SigGen Block"
+msgstr "RFNoC 信号发生器模块"
+
+msgid "RFNoC Signal Generator"
+msgstr "RFNoC 信号发生器"
+
+msgid "RFNoC Split Stream"
+msgstr "RFNoC 分流"
+
+msgid "RFNoC Split Stream Block"
+msgstr "RFNoC 分流模块"
+
+msgid "RFNoC Switchboard"
+msgstr "RFNoC 交换板"
+
+msgid "RFNoC Switchboard Block"
+msgstr "RFNoC 交换板模块"
+
+msgid "RFNoC TX Radio"
+msgstr "RFNoC 发射射频"
+
+msgid "RFNoC Tx Streamer"
+msgstr "RFNoC 发射流"
+
+msgid "RFNoC Vector IIR Block"
+msgstr "RFNoC 向量 IIR 模块"
+
+msgid "RFNoC Window Block"
+msgstr "RFNoC 窗函数模块"
+
+msgid "RMS"
+msgstr "均方根"
+
+msgid "RRC Filter Taps"
+msgstr "根升余弦滤波器抽头"
+
+msgid "RX1 Enabled"
+msgstr "启用 RX1"
+
+msgid "RX2 Enabled"
+msgstr "启用 RX2"
+
+msgid "Rail"
+msgstr "限幅"
+
+msgid "Ramp"
+msgstr "斜坡"
+
+msgid "Random PDU Generator"
+msgstr "随机 PDU 发生器"
+
+msgid "Random Source"
+msgstr "随机源"
+
+msgid "Random Uniform Source"
+msgstr "均匀随机源"
+
+msgid "Randomization Enable"
+msgstr "启用随机化"
+
+msgid "Randomizer"
+msgstr "随机化器"
+
+msgid "Rate"
+msgstr "速率"
+
+msgid "Rate Inverse (1/R) (1/2) --> 2"
+msgstr "速率倒数 (1/R) (1/2) --> 2"
+
+msgid "Rational Resampler"
+msgstr "有理重采样器"
+
+msgid "Read Only"
+msgstr "只读"
+
+msgid "Real (I)"
+msgstr "实部 (I)"
+
+msgid "Real Sectors"
+msgstr "实部扇区"
+
+msgid "Realtime Scheduling"
+msgstr "实时调度"
+
+msgid "Rectangle"
+msgstr "矩形"
+
+msgid "Rectangular"
+msgstr "矩形窗"
+
+msgid "Red"
+msgstr "红色"
+
+msgid "Reed-Solomon Decoder"
+msgstr "里德-所罗门解码器"
+
+msgid "Reed-Solomon Encoder"
+msgstr "里德-所罗门编码器"
+
+msgid "Ref Level"
+msgstr "参考电平"
+
+msgid "Reference"
+msgstr "参考"
+
+msgid "Reference Scale"
+msgstr "参考刻度"
+
+msgid "Reference Signals"
+msgstr "参考信号"
+
+msgid "Regenerate"
+msgstr "再生"
+
+msgid "Register Address"
+msgstr "寄存器地址"
+
+msgid "Relative Rate Change"
+msgstr "相对速率变化"
+
+msgid "Released"
+msgstr "释放"
+
+msgid "Released Background"
+msgstr "释放背景"
+
+msgid "Released Font Color"
+msgstr "释放字体颜色"
+
+msgid "Remove DC Spike"
+msgstr "去除直流尖峰"
+
+msgid "Remove DC Spike AutoSync"
+msgstr "自动同步去除直流尖峰"
+
+msgid "Repack Bits"
+msgstr "重打包比特"
+
+msgid "Repeat"
+msgstr "重复"
+
+msgid "Repeat?"
+msgstr "重复？"
+
+msgid "Repetition Decoder Definition"
+msgstr "重复码解码器定义"
+
+msgid "Repetition Encoder Definition"
+msgstr "重复码编码器定义"
+
+msgid "Repetitions"
+msgstr "重复次数"
+
+msgid "Replay Msg Push Button"
+msgstr "回放消息按钮"
+
+msgid "Resample"
+msgstr "重采样"
+
+msgid "Resamplers"
+msgstr "重采样器"
+
+msgid "Resampling Rate"
+msgstr "重采样率"
+
+msgid "Resampling Ratio"
+msgstr "重采样比"
+
+msgid "Reserve memory for items"
+msgstr "为项目预留内存"
+
+msgid "Reserved Bits Bias Balancing"
+msgstr "保留比特偏置平衡"
+
+msgid "Reset tag key"
+msgstr "重置标签键"
+
+msgid "Rev. Packing"
+msgstr "反向打包"
+
+msgid "Rev. Unpacking"
+msgstr "反向解包"
+
+msgid "Rician factor (K)"
+msgstr "莱斯因子 (K)"
+
+msgid "Right Triangle"
+msgstr "右三角"
+
+msgid "Ring Color"
+msgstr "圆环颜色"
+
+msgid "Ring Labels"
+msgstr "圆环标签"
+
+msgid "Rolloff"
+msgstr "滚降"
+
+msgid "Rolloff factor"
+msgstr "滚降系数"
+
+msgid "Rolloff length (samples)"
+msgstr "滚降长度（采样点）"
+
+msgid "Root Raised Cosine Filter"
+msgstr "根升余弦滤波器"
+
+msgid "Rotate"
+msgstr "旋转"
+
+msgid "Rotational Symmetry"
+msgstr "旋转对称性"
+
+msgid "Rotator"
+msgstr "旋转器"
+
+msgid "Rout"
+msgstr "右声道输出"
+
+msgid "Row Encoder Polynomials"
+msgstr "行编码器多项式"
+
+msgid "Rows"
+msgstr "行数"
+
+msgid "Run"
+msgstr "运行"
+
+msgid "Run Command"
+msgstr "运行命令"
+
+msgid "Run Options"
+msgstr "运行选项"
+
+msgid "Runtime"
+msgstr "运行时"
+
+msgid "SCCC Decoder"
+msgstr "SCCC 解码器"
+
+msgid "SCCC Decoder Combo"
+msgstr "SCCC 组合解码器"
+
+msgid "SCCC Encoder"
+msgstr "SCCC 编码器"
+
+msgid "SISO"
+msgstr "软输入软输出"
+
+msgid "SISO Combo"
+msgstr "软输入软输出组合"
+
+msgid "SISO Type"
+msgstr "SISO 类型"
+
+msgid "SNR"
+msgstr "信噪比"
+
+msgid "SRO Model"
+msgstr "采样率偏移模型"
+
+msgid "SRO Standard Deviation Hz per sample"
+msgstr "每采样采样率偏移标准差 (Hz)"
+
+msgid "Samp rate (Sps)"
+msgstr "采样率 (Sps)"
+
+msgid "Sample Delay"
+msgstr "采样延迟"
+
+msgid "Sample Rate"
+msgstr "采样率"
+
+msgid "Sample Rate (Hz)"
+msgstr "采样率 (Hz)"
+
+msgid "Sample Rate Hz"
+msgstr "采样率 (Hz)"
+
+msgid "Sample and Hold"
+msgstr "采样保持"
+
+msgid "Sample rate"
+msgstr "采样率"
+
+msgid "Samples Per Symbol"
+msgstr "每符号采样数"
+
+msgid "Samples Per Update"
+msgstr "每次更新采样数"
+
+msgid "Samples between SNR messages"
+msgstr "SNR 消息间采样数"
+
+msgid "Samples between tags"
+msgstr "标签间采样数"
+
+msgid "Samples per Cycle"
+msgstr "每周期采样数"
+
+msgid "Samples per Symbol"
+msgstr "每符号采样数"
+
+msgid "Samples per symbol"
+msgstr "每符号采样数"
+
+msgid "Samples/Symbol"
+msgstr "每符号采样数"
+
+msgid "Sampling Rate"
+msgstr "采样率"
+
+msgid "Sampling Rate (Hz)"
+msgstr "采样率 (Hz)"
+
+msgid "Save changes to {filename} before closing? Your changes will be lost otherwise."
+msgstr "关闭前要保存对 {filename} 的更改吗？否则更改将会丢失。"
+
+msgid "Save flowgraph?"
+msgstr "保存流图吗？"
+
+msgid "Save reports not implemented"
+msgstr "保存报告功能尚未实现"
+
+msgid "Scale"
+msgstr "缩放"
+
+msgid "Scale Color"
+msgstr "刻度颜色"
+
+msgid "Scale Factor"
+msgstr "缩放系数"
+
+msgid "Scale Image"
+msgstr "缩放图像"
+
+msgid "Scale factor"
+msgstr "缩放系数"
+
+msgid "Scaling"
+msgstr "缩放"
+
+msgid "Schmidl & Cox OFDM synch."
+msgstr "Schmidl & Cox OFDM 同步"
+
+msgid "Scramble Bits"
+msgstr "扰码比特"
+
+msgid "Scrambler"
+msgstr "扰码器"
+
+msgid "Second Order Distortion"
+msgstr "二阶失真"
+
+msgid "Section"
+msgstr "分区"
+
+msgid "Section of Flowgraph"
+msgstr "流图分区"
+
+msgid "Seed"
+msgstr "随机种子"
+
+msgid "Select None"
+msgstr "全不选"
+
+msgid "Selector"
+msgstr "选择器"
+
+msgid "Send Null Packet as EOF"
+msgstr "发送空包作为 EOF"
+
+msgid "Sensitivity"
+msgstr "灵敏度"
+
+msgid "Share Type"
+msgstr "共享类型"
+
+msgid "Shift"
+msgstr "偏移"
+
+msgid "Shift Output"
+msgstr "移位输出"
+
+msgid "Short"
+msgstr "短整型"
+
+msgid "Short ID"
+msgstr "短 ID"
+
+msgid "Short To Char"
+msgstr "短整型转字符"
+
+msgid "Short To Float"
+msgstr "短整型转浮点"
+
+msgid "Shortening size"
+msgstr "缩短大小"
+
+msgid "Show"
+msgstr "显示"
+
+msgid "Show Grid"
+msgstr "显示网格"
+
+msgid "Show LO Controls"
+msgstr "显示本振控件"
+
+msgid "Show Msg Ports"
+msgstr "显示消息端口"
+
+msgid "Show Peak IQ Levels"
+msgstr "显示峰值 IQ 电平"
+
+msgid "Show RF Freq"
+msgstr "显示射频频率"
+
+msgid "Show Value"
+msgstr "显示数值"
+
+msgid "SigMF Sink (Minimal)"
+msgstr "SigMF 输出（精简）"
+
+msgid "SigMF Source (Minimal)"
+msgstr "SigMF 源（精简）"
+
+msgid "Signal Source"
+msgstr "信号源"
+
+msgid "Simple Squelch"
+msgstr "简单静噪"
+
+msgid "Sin(x)/x Equalization"
+msgstr "Sin(x)/x 均衡"
+
+msgid "Single Key"
+msgstr "单键"
+
+msgid "Single Pole IIR Filter"
+msgstr "单极点 IIR 滤波器"
+
+msgid "Sink"
+msgstr "输出端"
+
+msgid "Size"
+msgstr "大小"
+
+msgid "Sizing Mode"
+msgstr "尺寸模式"
+
+msgid "Skip"
+msgstr "跳过"
+
+msgid "Skip Head"
+msgstr "跳过头部"
+
+msgid "Soapy"
+msgstr "Soapy"
+
+msgid "Soapy AirspyHF Source"
+msgstr "Soapy AirspyHF 信号源"
+
+msgid "Soapy BladeRF Sink"
+msgstr "Soapy BladeRF 输出"
+
+msgid "Soapy BladeRF Source"
+msgstr "Soapy BladeRF 信号源"
+
+msgid "Soapy Custom Sink"
+msgstr "Soapy 自定义输出"
+
+msgid "Soapy Custom Source"
+msgstr "Soapy 自定义源"
+
+msgid "Soapy HackRF Sink"
+msgstr "Soapy HackRF 输出"
+
+msgid "Soapy HackRF Source"
+msgstr "Soapy HackRF 信号源"
+
+msgid "Soapy LimeSDR Sink"
+msgstr "Soapy LimeSDR 输出"
+
+msgid "Soapy LimeSDR Source"
+msgstr "Soapy LimeSDR 信号源"
+
+msgid "Soapy PLUTO Sink"
+msgstr "Soapy PLUTO 输出"
+
+msgid "Soapy PLUTO Source"
+msgstr "Soapy PLUTO 信号源"
+
+msgid "Soapy RTLSDR Source"
+msgstr "Soapy RTLSDR 信号源"
+
+msgid "Soapy SDRPlay Source"
+msgstr "Soapy SDRPlay 信号源"
+
+msgid "Soapy Sink"
+msgstr "Soapy 输出"
+
+msgid "Soapy Source"
+msgstr "Soapy 源"
+
+msgid "Socket PDU"
+msgstr "Socket PDU"
+
+msgid "Soft Decisions LUT"
+msgstr "软判决查找表"
+
+msgid "Soft Decisions Precision"
+msgstr "软判决精度"
+
+msgid "Soft bits precision"
+msgstr "软比特精度"
+
+msgid "Solid"
+msgstr "实线"
+
+msgid "Source"
+msgstr "信号源"
+
+msgid "Source ID"
+msgstr "源 ID"
+
+msgid "Special Tag Keys"
+msgstr "特殊标签键"
+
+msgid "Specification Version"
+msgstr "规范版本"
+
+msgid "Spectrum Width"
+msgstr "频谱宽度"
+
+msgid "Squelch Enable"
+msgstr "启用静噪"
+
+msgid "Squelch Threshold"
+msgstr "静噪阈值"
+
+msgid "Src 0s If No Data"
+msgstr "无数据时补 0"
+
+msgid "Standard"
+msgstr "标准"
+
+msgid "Standard Squelch"
+msgstr "标准静噪"
+
+msgid "Start"
+msgstr "开始"
+
+msgid "Start State"
+msgstr "起始状态"
+
+msgid "Start Tag"
+msgstr "起始标签"
+
+msgid "Start Time (s)"
+msgstr "开始时间（秒）"
+
+msgid "Start Time (seconds)"
+msgstr "开始时间（秒）"
+
+msgid "Start profiler"
+msgstr "开始性能分析"
+
+msgid "Start stream"
+msgstr "启动流"
+
+msgid "Start time"
+msgstr "开始时间"
+
+msgid "Start time spec [s]"
+msgstr "开始时间 [秒]"
+
+msgid "State"
+msgstr "状态"
+
+msgid "Static Mode"
+msgstr "静态模式"
+
+msgid "Stem Plot"
+msgstr "火柴杆图"
+
+msgid "Step"
+msgstr "步进"
+
+msgid "Step Size"
+msgstr "步长"
+
+msgid "Stop"
+msgstr "停止"
+
+msgid "Stop profiler"
+msgstr "停止性能分析"
+
+msgid "Stop-band Attenuation"
+msgstr "阻带衰减"
+
+msgid "Stream CRC32"
+msgstr "流 CRC32"
+
+msgid "Stream Demux"
+msgstr "流解复用"
+
+msgid "Stream Endpoint"
+msgstr "流端点"
+
+msgid "Stream Mux"
+msgstr "流复用"
+
+msgid "Stream Operators"
+msgstr "流操作"
+
+msgid "Stream Tag Tools"
+msgstr "流标签工具"
+
+msgid "Stream Type"
+msgstr "流类型"
+
+msgid "Stream Types"
+msgstr "数据类型"
+
+msgid "Stream args"
+msgstr "流参数"
+
+msgid "Stream arguments"
+msgstr "流参数"
+
+msgid "Stream channels"
+msgstr "流通道"
+
+msgid "Stream to Streams"
+msgstr "流转多流"
+
+msgid "Stream to Tagged Stream"
+msgstr "流转标签流"
+
+msgid "Stream to Vec Decim"
+msgstr "流转向量抽取"
+
+msgid "Stream to Vector"
+msgstr "流转向量"
+
+msgid "Streaming Behavior"
+msgstr "流行为"
+
+msgid "Streams to Stream"
+msgstr "多流转单流"
+
+msgid "Streams to Vector"
+msgstr "多流转向量"
+
+msgid "Stretch"
+msgstr "拉伸"
+
+msgid "String"
+msgstr "字符串"
+
+msgid "Struct Variable"
+msgstr "结构体变量"
+
+msgid "Subtract"
+msgstr "减法"
+
+msgid "Sum Length"
+msgstr "总和长度"
+
+msgid "Swap"
+msgstr "交换"
+
+msgid "Swap IQ"
+msgstr "IQ 交换"
+
+msgid "Switch On Background"
+msgstr "开关开启背景"
+
+msgid "Symbol"
+msgstr "符号"
+
+msgid "Symbol Coding"
+msgstr "符号编码"
+
+msgid "Symbol Inner Interleaver"
+msgstr "符号内交织器"
+
+msgid "Symbol Map"
+msgstr "符号映射"
+
+msgid "Symbol Rate"
+msgstr "符号速率"
+
+msgid "Symbol Rate (Hz)"
+msgstr "符号速率 (Hz)"
+
+msgid "Symbol Sync"
+msgstr "符号同步"
+
+msgid "Symbol Table"
+msgstr "符号表"
+
+msgid "Symbols"
+msgstr "符号"
+
+msgid "Symbols per Block"
+msgstr "每块符号数"
+
+msgid "Symbols skipped"
+msgstr "跳过符号数"
+
+msgid "Sync"
+msgstr "同步"
+
+msgid "Sync Learning Period (sec)"
+msgstr "同步学习周期（秒）"
+
+msgid "Sync Vector"
+msgstr "同步向量"
+
+msgid "Sync Word 1"
+msgstr "同步字 1"
+
+msgid "Sync Word 2"
+msgstr "同步字 2"
+
+msgid "Sync Words"
+msgstr "同步字"
+
+msgid "Synch. symbol 1"
+msgstr "同步符号 1"
+
+msgid "Synch. symbol 2"
+msgstr "同步符号 2"
+
+msgid "Synchronizers"
+msgstr "同步器"
+
+msgid "T2 Frames per Super-frame"
+msgstr "每超帧的 T2 帧数"
+
+msgid "TCP No Delay"
+msgstr "TCP 无延迟"
+
+msgid "TCP Sink"
+msgstr "TCP 输出"
+
+msgid "TCP Source"
+msgstr "TCP 源"
+
+msgid "TED Slicer Constellation"
+msgstr "TED 判决器星座图"
+
+msgid "TH Factor Fall"
+msgstr "下降门限因子"
+
+msgid "TH Factor Rise"
+msgstr "上升门限因子"
+
+msgid "TI blocks per frame"
+msgstr "每帧 TI 块数"
+
+msgid "TPC Decoder Definition"
+msgstr "TPC 解码器定义"
+
+msgid "TPC Encoder Definition"
+msgstr "TPC 编码器定义"
+
+msgid "TSB tag name"
+msgstr "TSB 标签名"
+
+msgid "TUNTAP PDU"
+msgstr "TUN/TAP PDU"
+
+msgid "TX1"
+msgstr "TX1"
+
+msgid "TX1 Enabled"
+msgstr "启用 TX1"
+
+msgid "TX2"
+msgstr "TX2"
+
+msgid "TX2 Enabled"
+msgstr "启用 TX2"
+
+msgid "T_avg"
+msgstr "平均周期"
+
+msgid "T_inst"
+msgstr "瞬时周期"
+
+msgid "Table"
+msgstr "表格"
+
+msgid "Tag Debug"
+msgstr "标签调试"
+
+msgid "Tag Gate"
+msgstr "标签门"
+
+msgid "Tag Increment Updates"
+msgstr "标签增量更新"
+
+msgid "Tag Name"
+msgstr "标签名"
+
+msgid "Tag Object"
+msgstr "标签对象"
+
+msgid "Tag Share"
+msgstr "标签共享"
+
+msgid "Tag marking delay"
+msgstr "标签标记延迟"
+
+msgid "Tagged File Sink"
+msgstr "标签文件输出"
+
+msgid "Tagged Stream Align"
+msgstr "标签流对齐"
+
+msgid "Tagged Stream Multiply Length Tag"
+msgstr "标签流长度标签乘"
+
+msgid "Tagged Stream Mux"
+msgstr "标签流复用"
+
+msgid "Tagged Stream to PDU"
+msgstr "标签流转 PDU"
+
+msgid "Tags"
+msgstr "标签"
+
+msgid "Tags Strobe"
+msgstr "标签选通"
+
+msgid "Tags To PDU"
+msgstr "标签转 PDU"
+
+msgid "Tags: Preserve head position on input"
+msgstr "标签：输入时保留头部位置"
+
+msgid "Tail Size"
+msgstr "尾部大小"
+
+msgid "Take"
+msgstr "取"
+
+msgid "Take/Skip To PDU"
+msgstr "取/跳过转 PDU"
+
+msgid "Tap Type"
+msgstr "抽头类型"
+
+msgid "Taps"
+msgstr "抽头"
+
+msgid "Taps(list of lists)"
+msgstr "抽头（列表的列表）"
+
+msgid "Target Message Queue"
+msgstr "目标消息队列"
+
+msgid "Test Mode"
+msgstr "测试模式"
+
+msgid "Test Tag Variable Rate"
+msgstr "可变速率测试标签"
+
+msgid "Text Message"
+msgstr "文本消息"
+
+msgid "There are no examples for this block."
+msgstr "此模块没有示例。"
+
+msgid "Third Order Distortion"
+msgstr "三阶失真"
+
+msgid "This flowgraph has not been saved"
+msgstr "此流图尚未保存"
+
+msgid "Thousands Separator"
+msgstr "千位分隔符"
+
+msgid "Thread-safe setters"
+msgstr "线程安全设置器"
+
+msgid "Threading Type"
+msgstr "线程类型"
+
+msgid "Threshold"
+msgstr "阈值"
+
+msgid "Threshold (dB)"
+msgstr "阈值 (dB)"
+
+msgid "Threshold Method"
+msgstr "阈值方法"
+
+msgid "Throttle"
+msgstr "限速"
+
+msgid "Throttle (old)"
+msgstr "限速（旧版）"
+
+msgid "Time Delta"
+msgstr "时间差"
+
+msgid "Time Delta Key"
+msgstr "时间差键"
+
+msgid "Time Key"
+msgstr "时间键"
+
+msgid "Time Offset"
+msgstr "时间偏移"
+
+msgid "Time Source"
+msgstr "时间源"
+
+msgid "Timebase Clock"
+msgstr "时基时钟"
+
+msgid "Timeout (msec)"
+msgstr "超时（毫秒）"
+
+msgid "Timing BW"
+msgstr "定时带宽"
+
+msgid "Timing Error Detector"
+msgstr "定时误差检测器"
+
+msgid "Timing tag key"
+msgstr "定时标签键"
+
+msgid "Title"
+msgstr "标题"
+
+msgid "Toggle bus {direction}"
+msgstr "切换总线（{direction}）"
+
+msgid "Tone Frequency"
+msgstr "音频率"
+
+msgid "Tone Reservation"
+msgstr "预留音"
+
+msgid "Tone Reservation PAPR"
+msgstr "预留音 PAPR"
+
+msgid "Training Sequence"
+msgstr "训练序列"
+
+msgid "Training Start Tag"
+msgstr "训练起始标签"
+
+msgid "Transcendental"
+msgstr "超越函数"
+
+msgid "Transition Band (as a fraction of channel width)"
+msgstr "过渡带（占通道宽度的比例）"
+
+msgid "Transition Width"
+msgstr "过渡带宽"
+
+msgid "Transition Width (Hz)"
+msgstr "过渡带宽 (Hz)"
+
+msgid "Transmission Mode"
+msgstr "传输模式"
+
+msgid "Transport Framing Encoder"
+msgstr "传输成帧编码器"
+
+msgid "Transport Stream Rate"
+msgstr "传输流速率"
+
+msgid "Trellis Coding"
+msgstr "格状编码"
+
+msgid "Trellis Encoder"
+msgstr "格状编码器"
+
+msgid "Trellis Metrics"
+msgstr "格状度量"
+
+msgid "Trellis Permutation"
+msgstr "格状置换"
+
+msgid "Triangle"
+msgstr "三角形"
+
+msgid "Trigger"
+msgstr "触发"
+
+msgid "Trigger Channel"
+msgstr "触发通道"
+
+msgid "Trigger Delay"
+msgstr "触发延迟"
+
+msgid "Trigger Level"
+msgstr "触发电平"
+
+msgid "Trigger Mode"
+msgstr "触发模式"
+
+msgid "Trigger Slope"
+msgstr "触发斜率"
+
+msgid "Trigger Tag Key"
+msgstr "触发标签键"
+
+msgid "Trigger tag key"
+msgstr "触发标签键"
+
+msgid "True"
+msgstr "真"
+
+msgid "True KeyID"
+msgstr "真 KeyID"
+
+msgid "True Value"
+msgstr "真值"
+
+msgid "Truncate Filter Transient"
+msgstr "截断滤波器瞬态"
+
+msgid "Tx BPF"
+msgstr "发射带通滤波器"
+
+msgid "Type"
+msgstr "类型"
+
+msgid "Type Converters"
+msgstr "类型转换"
+
+msgid "UChar To Float"
+msgstr "无符号字符转浮点"
+
+msgid "UDP Packet Data Size"
+msgstr "UDP 数据包大小"
+
+msgid "UDP Sink"
+msgstr "UDP 输出"
+
+msgid "UDP Source"
+msgstr "UDP 源"
+
+msgid "UHD"
+msgstr "UHD"
+
+msgid "UHD: USRP Async Msg Source"
+msgstr "UHD：USRP 异步消息源"
+
+msgid "UHD: USRP Sink"
+msgstr "UHD：USRP 输出"
+
+msgid "UHD: USRP Source"
+msgstr "UHD：USRP 信号源"
+
+msgid "USB Buffer Size"
+msgstr "USB 缓冲区大小"
+
+msgid "Unbuffered"
+msgstr "无缓冲"
+
+msgid "Unchecked"
+msgstr "未选中"
+
+msgid "Undo stack"
+msgstr "撤销历史"
+
+msgid "Units"
+msgstr "单位"
+
+msgid "Unpack"
+msgstr "解包"
+
+msgid "Unpack K Bits"
+msgstr "解包 K 比特"
+
+msgid "Unpacked to Packed"
+msgstr "非打包转打包"
+
+msgid "Untitled"
+msgstr "未命名"
+
+msgid "Update Alpha"
+msgstr "更新 Alpha"
+
+msgid "Update Interval (ms)"
+msgstr "更新间隔（毫秒）"
+
+msgid "Update Once"
+msgstr "仅更新一次"
+
+msgid "Update Period"
+msgstr "更新周期"
+
+msgid "Update Rate"
+msgstr "更新速率"
+
+msgid "Update Step"
+msgstr "更新步长"
+
+msgid "Update Trigger"
+msgstr "更新触发"
+
+msgid "Upstream Gain"
+msgstr "上游增益"
+
+msgid "Use FFT Filters"
+msgstr "使用 FFT 滤波器"
+
+msgid "Use FFT Rotator"
+msgstr "使用 FFT 旋转器"
+
+msgid "Use SNR"
+msgstr "使用信噪比"
+
+msgid "VCO"
+msgstr "压控振荡器"
+
+msgid "VCO (complex)"
+msgstr "压控振荡器（复数）"
+
+msgid "VGA Gain (0dB - 47dB)"
+msgstr "VGA 增益 (0dB - 47dB)"
+
+msgid "VGA Gain (0dB - 62dB)"
+msgstr "VGA 增益 (0dB - 62dB)"
+
+msgid "Value"
+msgstr "值"
+
+msgid "Value (PMT)"
+msgstr "值 (PMT)"
+
+msgid "Variable"
+msgstr "变量"
+
+msgid "Variable Config"
+msgstr "变量配置"
+
+msgid "Variable Editor"
+msgstr "变量编辑器"
+
+msgid "Variable to Message"
+msgstr "变量转消息"
+
+msgid "Variables"
+msgstr "变量"
+
+msgid "Variate Pool Size"
+msgstr "变量池大小"
+
+msgid "Vclip"
+msgstr "限幅"
+
+msgid "Vec Length"
+msgstr "向量长度"
+
+msgid "Vec. Length"
+msgstr "向量长度"
+
+msgid "Vector"
+msgstr "向量"
+
+msgid "Vector Input"
+msgstr "向量输入"
+
+msgid "Vector Insert"
+msgstr "向量插入"
+
+msgid "Vector Length"
+msgstr "向量长度"
+
+msgid "Vector Output"
+msgstr "向量输出"
+
+msgid "Vector Rate"
+msgstr "向量速率"
+
+msgid "Vector Sink"
+msgstr "向量显示"
+
+msgid "Vector Size"
+msgstr "向量大小"
+
+msgid "Vector Source"
+msgstr "向量源"
+
+msgid "Vector to Stream"
+msgstr "向量转流"
+
+msgid "Vector to Streams"
+msgstr "向量转多流"
+
+msgid "Verbose"
+msgstr "详细输出"
+
+msgid "Verbose Output"
+msgstr "详细输出"
+
+msgid "Vertical Alignment"
+msgstr "垂直对齐"
+
+msgid "Video"
+msgstr "视频"
+
+msgid "Video SDL Sink"
+msgstr "SDL 视频输出"
+
+msgid "View undo stack"
+msgstr "查看撤销历史"
+
+msgid "Viterbi"
+msgstr "维特比"
+
+msgid "Viterbi Combo"
+msgstr "维特比组合"
+
+msgid "Viterbi Decoder"
+msgstr "维特比解码器"
+
+msgid "WBFM Receive"
+msgstr "宽带 FM 接收"
+
+msgid "WBFM Receive PLL"
+msgstr "宽带 FM 接收（PLL）"
+
+msgid "WBFM Transmit"
+msgstr "宽带 FM 发射"
+
+msgid "Waterfall"
+msgstr "瀑布图"
+
+msgid "Waterfall Decimation"
+msgstr "瀑布图抽取"
+
+msgid "Waterfall Mode"
+msgstr "瀑布图模式"
+
+msgid "Waterfall Predecimation Ratio"
+msgstr "瀑布图预抽取比"
+
+msgid "Wav File Sink"
+msgstr "WAV 文件输出"
+
+msgid "Wav File Source"
+msgstr "WAV 文件源"
+
+msgid "Waveform"
+msgstr "波形"
+
+msgid "Waveform Generators"
+msgstr "波形发生器"
+
+msgid "White"
+msgstr "白色"
+
+msgid "White Noise Amplitude"
+msgstr "白噪声幅度"
+
+msgid "Widget"
+msgstr "控件"
+
+msgid "Widget Placement"
+msgstr "控件布局"
+
+msgid "Width"
+msgstr "宽度"
+
+msgid "Width Imaginary Sectors"
+msgstr "虚部扇区宽度"
+
+msgid "Width Real Sectors"
+msgstr "实部扇区宽度"
+
+msgid "Wiki"
+msgstr "Wiki"
+
+msgid "Window"
+msgstr "窗函数"
+
+msgid "Window Taps"
+msgstr "窗函数抽头"
+
+msgid "Window Type"
+msgstr "窗函数类型"
+
+msgid "Window size"
+msgstr "窗长"
+
+msgid "Wire Format"
+msgstr "线格式"
+
+msgid "WriteBack"
+msgstr "回写"
+
+msgid "X max"
+msgstr "X 最大值"
+
+msgid "X min"
+msgstr "X 最小值"
+
+msgid "X-Axis End Value"
+msgstr "X 轴结束值"
+
+msgid "X-Axis Label"
+msgstr "X 轴标签"
+
+msgid "X-Axis Start Value"
+msgstr "X 轴起始值"
+
+msgid "X-Axis Step Value"
+msgstr "X 轴步进值"
+
+msgid "X-Axis Units"
+msgstr "X 轴单位"
+
+msgid "X-Cross"
+msgstr "X 形十字"
+
+msgid "XMLRPC Client"
+msgstr "XMLRPC 客户端"
+
+msgid "XMLRPC Server"
+msgstr "XMLRPC 服务端"
+
+msgid "Xor"
+msgstr "逻辑异或"
+
+msgid "Y Axis Label"
+msgstr "Y 轴标签"
+
+msgid "Y Axis Unit"
+msgstr "Y 轴单位"
+
+msgid "Y Max"
+msgstr "Y 最大值"
+
+msgid "Y Min"
+msgstr "Y 最小值"
+
+msgid "Y label"
+msgstr "Y 轴标签"
+
+msgid "Y max"
+msgstr "Y 最大值"
+
+msgid "Y min"
+msgstr "Y 最小值"
+
+msgid "Y units"
+msgstr "Y 轴单位"
+
+msgid "Y-Axis End Value"
+msgstr "Y 轴结束值"
+
+msgid "Y-Axis Label"
+msgstr "Y 轴标签"
+
+msgid "Y-Axis Start Value"
+msgstr "Y 轴起始值"
+
+msgid "Y-Axis Units"
+msgstr "Y 轴单位"
+
+msgid "YAML Config"
+msgstr "YAML 配置"
+
+msgid "Yellow"
+msgstr "黄色"
+
+msgid "Yes"
+msgstr "是"
+
+msgid "ZMQ PUB Message Sink"
+msgstr "ZMQ PUB 消息输出"
+
+msgid "ZMQ PUB Sink"
+msgstr "ZMQ PUB 输出"
+
+msgid "ZMQ PULL Message Source"
+msgstr "ZMQ PULL 消息源"
+
+msgid "ZMQ PULL Source"
+msgstr "ZMQ PULL 源"
+
+msgid "ZMQ PUSH Message Sink"
+msgstr "ZMQ PUSH 消息输出"
+
+msgid "ZMQ PUSH Sink"
+msgstr "ZMQ PUSH 输出"
+
+msgid "ZMQ REP Message Sink"
+msgstr "ZMQ REP 消息输出"
+
+msgid "ZMQ REP Sink"
+msgstr "ZMQ REP 输出"
+
+msgid "ZMQ REQ Message Source"
+msgstr "ZMQ REQ 消息源"
+
+msgid "ZMQ REQ Source"
+msgstr "ZMQ REQ 源"
+
+msgid "ZMQ SUB Message Source"
+msgstr "ZMQ SUB 消息源"
+
+msgid "ZMQ SUB Source"
+msgstr "ZMQ SUB 源"
+
+msgid "ZeroMQ Interfaces"
+msgstr "ZeroMQ 接口"
+
+msgid "Zoom &in"
+msgstr "放大(&I)"
+
+msgid "Zoom &out"
+msgstr "缩小(&O)"
+
+msgid "[Core]"
+msgstr "[核心]"
+
+msgid "a prior prob"
+msgstr "先验概率"
+
+msgid "about"
+msgstr "关于(&A)"
+
+msgid "about-qt"
+msgstr "关于 Qt(&Q)"
+
+msgid "about-tooltip"
+msgstr "显示关于窗口"
+
+msgid "add"
+msgstr "加"
+
+msgid "angle"
+msgstr "角度"
+
+msgid "aqua"
+msgstr "水蓝色"
+
+msgid "async_msgs"
+msgstr "异步消息"
+
+msgid "attr"
+msgstr "属性"
+
+msgid "auto-scroll"
+msgstr "自动滚动"
+
+msgid "axi_ram"
+msgstr "AXI RAM"
+
+msgid "azel"
+msgstr "方位角/仰角"
+
+msgid "black"
+msgstr "黑色"
+
+msgid "block: Change properties"
+msgstr "模块：更改属性"
+
+msgid "block_dec_type"
+msgstr "减小模块类型"
+
+msgid "block_inc_type"
+msgstr "增大模块类型"
+
+msgid "blue"
+msgstr "蓝色"
+
+msgid "bw"
+msgstr "带宽"
+
+msgid "bypass"
+msgstr "旁路"
+
+msgid "clear"
+msgstr "清空"
+
+msgid "clear-tooltip"
+msgstr "清空控制台"
+
+msgid "close"
+msgstr "关闭(&C)"
+
+msgid "close-tooltip"
+msgstr "关闭当前流图"
+
+msgid "close_all"
+msgstr "全部关闭(&L)"
+
+msgid "close_all-tooltip"
+msgstr "关闭所有已打开的流图"
+
+msgid "cmd"
+msgstr "命令"
+
+msgid "command"
+msgstr "命令"
+
+msgid "conf"
+msgstr "配置"
+
+msgid "copy"
+msgstr "复制(&C)"
+
+msgid "copy-tooltip"
+msgstr "复制所选内容到剪贴板"
+
+msgid "corr"
+msgstr "相关"
+
+msgid "create_hier_block"
+msgstr "创建层次化模块"
+
+msgid "ctrl"
+msgstr "控制"
+
+msgid "ctrlport"
+msgstr "控制端口"
+
+msgid "cut"
+msgstr "剪切(&T)"
+
+msgid "cut-tooltip"
+msgstr "剪切所选内容到剪贴板"
+
+msgid "debug"
+msgstr "调试"
+
+msgid "debug_msgs"
+msgstr "调试消息"
+
+msgid "default"
+msgstr "默认"
+
+msgid "delete"
+msgstr "删除(&D)"
+
+msgid "delete-tooltip"
+msgstr "删除选中的模块"
+
+msgid "design SNR"
+msgstr "设计信噪比"
+
+msgid "detect"
+msgstr "检测"
+
+msgid "detects"
+msgstr "检测结果"
+
+msgid "dict"
+msgstr "字典"
+
+msgid "diff"
+msgstr "差"
+
+msgid "disable"
+msgstr "禁用"
+
+msgid "dly"
+msgstr "延迟"
+
+msgid "en"
+msgstr "使能"
+
+msgid "enable"
+msgstr "启用"
+
+msgid "err"
+msgstr "错误"
+
+msgid "error"
+msgstr "错误"
+
+msgid "errors"
+msgstr "错误(&E)"
+
+msgid "errors-tooltip"
+msgstr "查看当前流图中的错误"
+
+msgid "esno"
+msgstr "Es/N0"
+
+msgid "example_browser"
+msgstr "示例(&E)..."
+
+msgid "example_browser-tooltip"
+msgstr "打开示例浏览器"
+
+msgid "exit"
+msgstr "退出(&X)"
+
+msgid "exit-tooltip"
+msgstr "退出 GNU Radio Companion"
+
+msgid "fail"
+msgstr "失败"
+
+msgid "fake val"
+msgstr "测试值"
+
+msgid "fft_in"
+msgstr "FFT 输入"
+
+msgid "filename"
+msgstr "文件名"
+
+msgid "find"
+msgstr "查找模块(&F)"
+
+msgid "find-tooltip"
+msgstr "按名称（或关键字）搜索模块"
+
+msgid "flowgraph-properties"
+msgstr "属性"
+
+msgid "flowgraph-properties-tooltip"
+msgstr "显示流图属性"
+
+msgid "freq"
+msgstr "频率"
+
+msgid "freq_offset"
+msgstr "频率偏移"
+
+msgid "frequency"
+msgstr "频率"
+
+msgid "g711 Alaw Audio Encoder"
+msgstr "g711 A-law 音频编码器"
+
+msgid "g721 Audio Decoder"
+msgstr "g721 音频解码器"
+
+msgid "g721 Audio Encoder"
+msgstr "g721 音频编码器"
+
+msgid "g723_24 Audio Decoder"
+msgstr "g723_24 音频解码器"
+
+msgid "g723_24 Audio Encoder"
+msgstr "g723_24 音频编码器"
+
+msgid "g723_40 Audio Decoder"
+msgstr "g723_40 音频解码器"
+
+msgid "g723_40 Audio Encoder"
+msgstr "g723_40 音频编码器"
+
+msgid "generate"
+msgstr "生成"
+
+msgid "gray"
+msgstr "灰色"
+
+msgid "green"
+msgstr "绿色"
+
+msgid "header"
+msgstr "帧头"
+
+msgid "height"
+msgstr "高度"
+
+msgid "help"
+msgstr "帮助(&H)"
+
+msgid "help-tooltip"
+msgstr "显示帮助窗口"
+
+msgid "hist"
+msgstr "直方图"
+
+msgid "histo_out"
+msgstr "直方图输出"
+
+msgid "horizontal_align_center"
+msgstr "水平居中对齐"
+
+msgid "horizontal_align_left"
+msgstr "水平左对齐"
+
+msgid "horizontal_align_right"
+msgstr "水平右对齐"
+
+msgid "iindex"
+msgstr "输入索引"
+
+msgid "im"
+msgstr "虚部"
+
+msgid "in"
+msgstr "输入"
+
+msgid "in0"
+msgstr "输入 0"
+
+msgid "in1"
+msgstr "输入 1"
+
+msgid "in2"
+msgstr "输入 2"
+
+msgid "in3"
+msgstr "输入 3"
+
+msgid "in_"
+msgstr "输入"
+
+msgid "in_a"
+msgstr "输入 A"
+
+msgid "in_b"
+msgstr "输入 B"
+
+msgid "info"
+msgstr "信息"
+
+msgid "initial offset"
+msgstr "初始偏移"
+
+msgid "inmeta"
+msgstr "输入元数据"
+
+msgid "inpair"
+msgstr "输入对"
+
+msgid "lime"
+msgstr "青柠色"
+
+msgid "log"
+msgstr "日志"
+
+msgid "loop"
+msgstr "循环"
+
+msgid "mag"
+msgstr "幅度"
+
+msgid "max_inp"
+msgstr "最大输入"
+
+msgid "max_vec"
+msgstr "最大向量"
+
+msgid "mem_clk"
+msgstr "存储器时钟"
+
+msgid "msg"
+msgstr "消息"
+
+msgid "msg_in"
+msgstr "消息输入"
+
+msgid "msgout"
+msgstr "消息输出"
+
+msgid "navy"
+msgstr "藏青色"
+
+msgid "new"
+msgstr "新建(&N)"
+
+msgid "new-tooltip"
+msgstr "创建新的流图"
+
+msgid "noise"
+msgstr "噪声"
+
+msgid "offsets"
+msgstr "偏移量"
+
+msgid "oindex"
+msgstr "输出索引"
+
+msgid "ok"
+msgstr "正常"
+
+msgid "omega"
+msgstr "Omega"
+
+msgid "open"
+msgstr "打开(&O)..."
+
+msgid "open-recent-file"
+msgstr "打开最近使用的文件"
+
+msgid "open-tooltip"
+msgstr "打开已有的流图"
+
+msgid "open_hier_block"
+msgstr "打开层次化模块"
+
+msgid "open_recent"
+msgstr "最近打开"
+
+msgid "orange"
+msgstr "橙色"
+
+msgid "out"
+msgstr "输出"
+
+msgid "out0"
+msgstr "输出 0"
+
+msgid "out1"
+msgstr "输出 1"
+
+msgid "out2"
+msgstr "输出 2"
+
+msgid "out3"
+msgstr "输出 3"
+
+msgid "out_"
+msgstr "输出"
+
+msgid "out_hdr"
+msgstr "输出帧头"
+
+msgid "out_payload"
+msgstr "输出载荷"
+
+msgid "outpair"
+msgstr "输出对"
+
+msgid "overlay"
+msgstr "叠加"
+
+msgid "paste"
+msgstr "粘贴(&P)"
+
+msgid "paste-tooltip"
+msgstr "将剪贴板内容粘贴到当前位置"
+
+msgid "payload"
+msgstr "载荷"
+
+msgid "pdu"
+msgstr "PDU"
+
+msgid "pdus"
+msgstr "PDU"
+
+msgid "phase"
+msgstr "相位"
+
+msgid "plinfo"
+msgstr "载荷信息"
+
+msgid "preferences"
+msgstr "首选项(&P)"
+
+msgid "preferences-tooltip"
+msgstr "显示 GRC 首选项"
+
+msgid "pressed"
+msgstr "按下"
+
+msgid "print"
+msgstr "打印"
+
+msgid "print_pdu"
+msgstr "打印 PDU"
+
+msgid "priori"
+msgstr "先验输入"
+
+msgid "prioro"
+msgstr "先验输出"
+
+msgid "process-execute"
+msgstr "运行(&E)"
+
+msgid "process-execute-tooltip"
+msgstr "运行 Python 流图"
+
+msgid "process-generate"
+msgstr "生成(&G)"
+
+msgid "process-generate-tooltip"
+msgstr "生成 Python 流图代码"
+
+msgid "process-kill"
+msgstr "停止(&K)"
+
+msgid "process-kill-tooltip"
+msgstr "停止当前流图"
+
+msgid "purple"
+msgstr "紫色"
+
+msgid "radio"
+msgstr "射频"
+
+msgid "radius"
+msgstr "半径"
+
+msgid "rate"
+msgstr "速率"
+
+msgid "ready-message"
+msgstr "就绪"
+
+msgid "red"
+msgstr "红色"
+
+msgid "redo"
+msgstr "重做"
+
+msgid "redo-tooltip"
+msgstr "重做上一次更改"
+
+msgid "reload"
+msgstr "重新加载"
+
+msgid "reload-tooltip"
+msgstr "重新加载模块库"
+
+msgid "rotate_ccw"
+msgstr "逆时针旋转"
+
+msgid "rotate_ccw-tooltip"
+msgstr "将选中的模块逆时针旋转 90 度"
+
+msgid "rotate_cw"
+msgstr "顺时针旋转"
+
+msgid "rotate_cw-tooltip"
+msgstr "将选中的模块顺时针旋转 90 度"
+
+msgid "rotate_phase"
+msgstr "旋转相位"
+
+msgid "rsync"
+msgstr "读同步"
+
+msgid "save"
+msgstr "保存(&S)"
+
+msgid "save-tooltip"
+msgstr "保存当前流图"
+
+msgid "save_as"
+msgstr "另存为(&A)..."
+
+msgid "save_as-tooltip"
+msgstr "以新名称保存当前流图"
+
+msgid "save_copy"
+msgstr "保存副本(&Y)"
+
+msgid "screen_capture"
+msgstr "屏幕截图(&P)"
+
+msgid "screen_capture-tooltip"
+msgstr "为当前流图创建截图"
+
+msgid "select_all"
+msgstr "全选"
+
+msgid "select_all-tooltip"
+msgstr "选中画布上的所有项目"
+
+msgid "select_none-tooltip"
+msgstr "取消选择画布上的所有项目"
+
+msgid "set_A"
+msgstr "设置 A"
+
+msgid "set_constellation"
+msgstr "设置星座图"
+
+msgid "set_imag"
+msgstr "设置虚部"
+
+msgid "set_msg"
+msgstr "设置消息"
+
+msgid "set_mute"
+msgstr "设置静音"
+
+msgid "set_real"
+msgstr "设置实部"
+
+msgid "set_scalar"
+msgstr "设置标量"
+
+msgid "set_symbol_table"
+msgstr "设置符号表"
+
+msgid "share"
+msgstr "共享"
+
+msgid "shift"
+msgstr "偏移"
+
+msgid "show-level"
+msgstr "显示消息级别"
+
+msgid "signal"
+msgstr "信号"
+
+msgid "silver"
+msgstr "银色"
+
+msgid "sink"
+msgstr "输出端"
+
+msgid "snr"
+msgstr "信噪比"
+
+msgid "source"
+msgstr "源"
+
+msgid "state"
+msgstr "状态"
+
+msgid "store"
+msgstr "存储"
+
+msgid "strobe"
+msgstr "选通"
+
+msgid "sub"
+msgstr "减"
+
+msgid "sum"
+msgstr "和"
+
+msgid "switchOffBackground"
+msgstr "开关关闭背景"
+
+msgid "symbol"
+msgstr "符号"
+
+msgid "sync_start"
+msgstr "同步开始"
+
+msgid "systematic POLAR Decoder SC Definition"
+msgstr "系统 POLAR SC 解码器定义"
+
+msgid "systematic POLAR Encoder Definition"
+msgstr "系统 POLAR 编码器定义"
+
+msgid "taps"
+msgstr "抽头"
+
+msgid "teal"
+msgstr "青色"
+
+msgid "term_in"
+msgstr "终端输入"
+
+msgid "term_out"
+msgstr "终端输出"
+
+msgid "text"
+msgstr "文本"
+
+msgid "time"
+msgstr "时间"
+
+msgid "toggle_grid"
+msgstr "显示/隐藏网格"
+
+msgid "toggle_grid-tooltip"
+msgstr "切换画布网格"
+
+msgid "toggle_sink_bus"
+msgstr "切换汇聚总线"
+
+msgid "toggle_source_bus"
+msgstr "切换源总线"
+
+msgid "trigger"
+msgstr "触发"
+
+msgid "ulaw Audio Decoder"
+msgstr "μ-law 音频解码器"
+
+msgid "ulaw Audio Encoder"
+msgstr "μ-law 音频编码器"
+
+msgid "undo"
+msgstr "撤销"
+
+msgid "undo-tooltip"
+msgstr "撤销上一次更改"
+
+msgid "val"
+msgstr "值"
+
+msgid "value"
+msgstr "值"
+
+msgid "valuein"
+msgstr "输入值"
+
+msgid "valueout"
+msgstr "输出值"
+
+msgid "variable_editor_add_import"
+msgstr "添加导入(&I)"
+
+msgid "variable_editor_add_variable"
+msgstr "添加变量(&V)"
+
+msgid "variable_editor_delete"
+msgstr "删除(&L)"
+
+msgid "variable_editor_disable"
+msgstr "禁用(&D)"
+
+msgid "variable_editor_enable"
+msgstr "启用(&E)"
+
+msgid "variable_editor_properties"
+msgstr "属性(&P)..."
+
+msgid "vec"
+msgstr "向量"
+
+msgid "vertical_align_bottom"
+msgstr "垂直底部对齐"
+
+msgid "vertical_align_middle"
+msgstr "垂直居中对齐"
+
+msgid "vertical_align_top"
+msgstr "垂直顶部对齐"
+
+msgid "wf"
+msgstr "瀑布图"
+
+msgid "wf_out"
+msgstr "瀑布图输出"
+
+msgid "white"
+msgstr "白色"
+
+msgid "window-title"
+msgstr "GNU Radio Companion"
+
+msgid "xval"
+msgstr "X 值"
+
+msgid "yellow"
+msgstr "黄色"

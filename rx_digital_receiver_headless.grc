@@ -1,0 +1,2100 @@
+options:
+  parameters:
+    author: ''
+    catch_exceptions: 'True'
+    category: '[GRC Hier Blocks]'
+    cmake_opt: ''
+    comment: ''
+    copyright: ''
+    description: ''
+    gen_cmake: 'On'
+    gen_linking: dynamic
+    generate_options: no_gui
+    hier_block_src_path: '.:'
+    id: rx_digital_receiver_headless
+    max_nouts: '0'
+    output_language: python
+    placement: (0,0)
+    qt_qss_theme: ''
+    realtime_scheduling: ''
+    run: 'True'
+    run_command: '{python} -u {filename}'
+    run_options: run
+    sizing_mode: fixed
+    thread_safe_setters: ''
+    title: 数字接收系统 · 全功能实验平台 (headless)
+    window_size: (1600,1000)
+  states:
+    bus_sink: false
+    bus_source: false
+    bus_structure: null
+    coordinate:
+    - 8
+    - 8
+    rotation: 0
+    state: enabled
+blocks:
+- name: samp_rate
+  id: variable
+  parameters:
+    comment: 采样率 1 MS/s
+    value: '1000000'
+  states:
+    bus_sink: false
+    bus_source: false
+    bus_structure: null
+    coordinate:
+    - 60
+    - 80
+    rotation: 0
+    state: enabled
+- name: sig_file
+  id: variable
+  parameters:
+    comment: 赛题信号文件 complex64 IQ
+    value: '''sim/sim_signal.cfile'''
+  states:
+    bus_sink: false
+    bus_source: false
+    bus_structure: null
+    coordinate:
+    - 60
+    - 190
+    rotation: 0
+    state: enabled
+- name: truth_file
+  id: variable
+  parameters:
+    comment: 真值（BER 评估）
+    value: '''sim/sim_truth.json'''
+  states:
+    bus_sink: false
+    bus_source: false
+    bus_structure: null
+    coordinate:
+    - 60
+    - 300
+    rotation: 0
+    state: enabled
+- name: out_dir
+  id: variable
+  parameters:
+    comment: 输出目录
+    value: '''out_grc_headless'''
+  states:
+    bus_sink: false
+    bus_source: false
+    bus_structure: null
+    coordinate:
+    - 60
+    - 410
+    rotation: 0
+    state: enabled
+- name: rf_gain
+  id: variable
+  parameters:
+    comment: 前端增益
+    value: '1.0'
+  states:
+    bus_sink: false
+    bus_source: false
+    bus_structure: null
+    coordinate:
+    - 60
+    - 520
+    rotation: 0
+    state: enabled
+- name: noise_amp
+  id: variable
+  parameters:
+    comment: 附加高斯噪声幅度
+    value: '0.01'
+  states:
+    bus_sink: false
+    bus_source: false
+    bus_structure: null
+    coordinate:
+    - 60
+    - 630
+    rotation: 0
+    state: enabled
+- name: tone_amp
+  id: variable
+  parameters:
+    comment: 窄带单音干扰幅度
+    value: '0.03'
+  states:
+    bus_sink: false
+    bus_source: false
+    bus_structure: null
+    coordinate:
+    - 60
+    - 740
+    rotation: 0
+    state: enabled
+- name: tone1_freq
+  id: variable
+  parameters:
+    comment: 干扰 1 (+120 kHz)
+    value: 120e3
+  states:
+    bus_sink: false
+    bus_source: false
+    bus_structure: null
+    coordinate:
+    - 60
+    - 850
+    rotation: 0
+    state: enabled
+- name: tone2_freq
+  id: variable
+  parameters:
+    comment: 干扰 2 (-210 kHz)
+    value: -210e3
+  states:
+    bus_sink: false
+    bus_source: false
+    bus_structure: null
+    coordinate:
+    - 60
+    - 960
+    rotation: 0
+    state: enabled
+- name: tone3_freq
+  id: variable
+  parameters:
+    comment: 干扰 3 (+310 kHz)
+    value: 310e3
+  states:
+    bus_sink: false
+    bus_source: false
+    bus_structure: null
+    coordinate:
+    - 60
+    - 1070
+    rotation: 0
+    state: enabled
+- name: chan_cfo
+  id: variable
+  parameters:
+    comment: 信道载波频偏 Hz
+    value: '0.0'
+  states:
+    bus_sink: false
+    bus_source: false
+    bus_structure: null
+    coordinate:
+    - 60
+    - 1180
+    rotation: 0
+    state: enabled
+- name: chan_eps
+  id: variable
+  parameters:
+    comment: 信道采样偏差 (epsilon)
+    value: '1.0'
+  states:
+    bus_sink: false
+    bus_source: false
+    bus_structure: null
+    coordinate:
+    - 60
+    - 1290
+    rotation: 0
+    state: enabled
+- name: chan_noise
+  id: variable
+  parameters:
+    comment: 信道噪声电压
+    value: '0.002'
+  states:
+    bus_sink: false
+    bus_source: false
+    bus_structure: null
+    coordinate:
+    - 60
+    - 1400
+    rotation: 0
+    state: enabled
+- name: chan_taps
+  id: variable
+  parameters:
+    comment: 多径信道抽头
+    value: '[1.0 + 0.0j, 0.15 - 0.05j, -0.05 + 0.02j]'
+  states:
+    bus_sink: false
+    bus_source: false
+    bus_structure: null
+    coordinate:
+    - 60
+    - 1510
+    rotation: 0
+    state: enabled
+- name: lpf_cutoff
+  id: variable
+  parameters:
+    comment: 接收低通截止频率
+    value: 250e3
+  states:
+    bus_sink: false
+    bus_source: false
+    bus_structure: null
+    coordinate:
+    - 60
+    - 1620
+    rotation: 0
+    state: enabled
+- name: lpf_trans
+  id: variable
+  parameters:
+    comment: 低通过渡带
+    value: 100e3
+  states:
+    bus_sink: false
+    bus_source: false
+    bus_structure: null
+    coordinate:
+    - 60
+    - 1730
+    rotation: 0
+    state: enabled
+- name: lpf_taps
+  id: variable
+  parameters:
+    comment: 接收低通抽头
+    value: firdes.low_pass(1.0, samp_rate, lpf_cutoff, lpf_trans)
+  states:
+    bus_sink: false
+    bus_source: false
+    bus_structure: null
+    coordinate:
+    - 60
+    - 1840
+    rotation: 0
+    state: enabled
+- name: fsk_dev
+  id: variable
+  parameters:
+    comment: FSK 频偏
+    value: 25e3
+  states:
+    bus_sink: false
+    bus_source: false
+    bus_structure: null
+    coordinate:
+    - 60
+    - 1950
+    rotation: 0
+    state: enabled
+- name: fsk_gain
+  id: variable
+  parameters:
+    comment: 正交鉴频增益
+    value: samp_rate/(2*3.141592653589793*fsk_dev)
+  states:
+    bus_sink: false
+    bus_source: false
+    bus_structure: null
+    coordinate:
+    - 60
+    - 2060
+    rotation: 0
+    state: enabled
+- name: sps
+  id: variable
+  parameters:
+    comment: 每符号样点数（估计值）
+    value: '8'
+  states:
+    bus_sink: false
+    bus_source: false
+    bus_structure: null
+    coordinate:
+    - 60
+    - 2170
+    rotation: 0
+    state: enabled
+- name: costas_bw
+  id: variable
+  parameters:
+    comment: Costas 环带宽
+    value: 6.28/100.0
+  states:
+    bus_sink: false
+    bus_source: false
+    bus_structure: null
+    coordinate:
+    - 60
+    - 2280
+    rotation: 0
+    state: enabled
+- name: sync_bw
+  id: variable
+  parameters:
+    comment: 符号同步环带宽
+    value: '0.045'
+  states:
+    bus_sink: false
+    bus_source: false
+    bus_structure: null
+    coordinate:
+    - 60
+    - 2390
+    rotation: 0
+    state: enabled
+- name: access_code
+  id: variable
+  parameters:
+    comment: 同步字（32 bit）
+    value: '''10101010101010101010101010101010'''
+  states:
+    bus_sink: false
+    bus_source: false
+    bus_structure: null
+    coordinate:
+    - 60
+    - 2500
+    rotation: 0
+    state: enabled
+- name: constellation_bpsk
+  id: variable
+  parameters:
+    comment: BPSK 星座
+    value: digital.constellation_bpsk()
+  states:
+    bus_sink: false
+    bus_source: false
+    bus_structure: null
+    coordinate:
+    - 60
+    - 2610
+    rotation: 0
+    state: enabled
+- name: constellation_qpsk
+  id: variable
+  parameters:
+    comment: QPSK 星座
+    value: digital.constellation_qpsk()
+  states:
+    bus_sink: false
+    bus_source: false
+    bus_structure: null
+    coordinate:
+    - 60
+    - 2720
+    rotation: 0
+    state: enabled
+- name: bit_file_ask
+  id: variable
+  parameters:
+    comment: ASK 恢复比特
+    value: out_dir + '/ask_bits.bin'
+  states:
+    bus_sink: false
+    bus_source: false
+    bus_structure: null
+    coordinate:
+    - 60
+    - 2830
+    rotation: 0
+    state: enabled
+- name: bit_file_fsk
+  id: variable
+  parameters:
+    comment: FSK 恢复比特
+    value: out_dir + '/fsk_bits.bin'
+  states:
+    bus_sink: false
+    bus_source: false
+    bus_structure: null
+    coordinate:
+    - 60
+    - 2940
+    rotation: 0
+    state: enabled
+- name: bit_file_bpsk
+  id: variable
+  parameters:
+    comment: BPSK 恢复比特
+    value: out_dir + '/bpsk_bits.bin'
+  states:
+    bus_sink: false
+    bus_source: false
+    bus_structure: null
+    coordinate:
+    - 60
+    - 3050
+    rotation: 0
+    state: enabled
+- name: bit_file_qpsk
+  id: variable
+  parameters:
+    comment: QPSK 恢复比特
+    value: out_dir + '/qpsk_bits.bin'
+  states:
+    bus_sink: false
+    bus_source: false
+    bus_structure: null
+    coordinate:
+    - 60
+    - 3160
+    rotation: 0
+    state: enabled
+- name: file_source
+  id: blocks_file_source
+  parameters:
+    repeat: 'False'
+    vlen: 1
+    begin_tag: pmt.PMT_NIL
+    offset: 0
+    length: 0
+    file: sig_file
+    type: complex
+  states:
+    bus_sink: false
+    bus_source: false
+    bus_structure: null
+    coordinate:
+    - 440
+    - 80
+    rotation: 0
+    state: enabled
+- name: throttle
+  id: blocks_throttle2
+  parameters:
+    samples_per_second: samp_rate
+    vlen: 1
+    ignoretag: 'True'
+    maximum: 0.1
+    type: complex
+    limit: auto
+  states:
+    bus_sink: false
+    bus_source: false
+    bus_structure: null
+    coordinate:
+    - 440
+    - 190
+    rotation: 0
+    state: enabled
+- name: tone1
+  id: analog_sig_source_x
+  parameters:
+    samp_rate: samp_rate
+    waveform: analog.GR_COS_WAVE
+    freq: tone1_freq
+    amp: tone_amp
+    offset: 0
+    phase: 0
+    showports: 'False'
+    type: complex
+  states:
+    bus_sink: false
+    bus_source: false
+    bus_structure: null
+    coordinate:
+    - 440
+    - 300
+    rotation: 0
+    state: enabled
+- name: tone2
+  id: analog_sig_source_x
+  parameters:
+    samp_rate: samp_rate
+    waveform: analog.GR_COS_WAVE
+    freq: tone2_freq
+    amp: tone_amp
+    offset: 0
+    phase: 0
+    showports: 'False'
+    type: complex
+  states:
+    bus_sink: false
+    bus_source: false
+    bus_structure: null
+    coordinate:
+    - 440
+    - 410
+    rotation: 0
+    state: enabled
+- name: tone3
+  id: analog_sig_source_x
+  parameters:
+    samp_rate: samp_rate
+    waveform: analog.GR_COS_WAVE
+    freq: tone3_freq
+    amp: tone_amp
+    offset: 0
+    phase: 0
+    showports: 'False'
+    type: complex
+  states:
+    bus_sink: false
+    bus_source: false
+    bus_structure: null
+    coordinate:
+    - 440
+    - 520
+    rotation: 0
+    state: enabled
+- name: noise_src
+  id: analog_noise_source_x
+  parameters:
+    noise_type: analog.GR_GAUSSIAN
+    amp: noise_amp
+    seed: 42
+    type: complex
+  states:
+    bus_sink: false
+    bus_source: false
+    bus_structure: null
+    coordinate:
+    - 440
+    - 630
+    rotation: 0
+    state: enabled
+- name: add_tones1
+  id: blocks_add_xx
+  parameters:
+    num_inputs: 2
+    vlen: 1
+    type: cc
+  states:
+    bus_sink: false
+    bus_source: false
+    bus_structure: null
+    coordinate:
+    - 440
+    - 740
+    rotation: 0
+    state: enabled
+- name: add_tones2
+  id: blocks_add_xx
+  parameters:
+    num_inputs: 2
+    vlen: 1
+    type: cc
+  states:
+    bus_sink: false
+    bus_source: false
+    bus_structure: null
+    coordinate:
+    - 440
+    - 850
+    rotation: 0
+    state: enabled
+- name: add_noise
+  id: blocks_add_xx
+  parameters:
+    num_inputs: 2
+    vlen: 1
+    type: cc
+  states:
+    bus_sink: false
+    bus_source: false
+    bus_structure: null
+    coordinate:
+    - 440
+    - 960
+    rotation: 0
+    state: enabled
+- name: add_signal
+  id: blocks_add_xx
+  parameters:
+    num_inputs: 2
+    vlen: 1
+    type: cc
+  states:
+    bus_sink: false
+    bus_source: false
+    bus_structure: null
+    coordinate:
+    - 440
+    - 1070
+    rotation: 0
+    state: enabled
+- name: channel
+  id: channels_channel_model
+  parameters:
+    noise_voltage: chan_noise
+    freq_offset: chan_cfo
+    epsilon: chan_eps
+    taps: chan_taps
+    seed: 7
+    block_tags: 'False'
+  states:
+    bus_sink: false
+    bus_source: false
+    bus_structure: null
+    coordinate:
+    - 440
+    - 1180
+    rotation: 0
+    state: enabled
+- name: agc_rx
+  id: analog_agc2_xx
+  parameters:
+    attack_rate: 0.1
+    decay_rate: 0.01
+    reference: 1.0
+    gain: 1.0
+    max_gain: 65536
+    type: complex
+  states:
+    bus_sink: false
+    bus_source: false
+    bus_structure: null
+    coordinate:
+    - 440
+    - 1290
+    rotation: 0
+    state: enabled
+- name: gain_rx
+  id: blocks_multiply_const_vxx
+  parameters:
+    const: rf_gain
+    vlen: 1
+    type: complex
+  states:
+    bus_sink: false
+    bus_source: false
+    bus_structure: null
+    coordinate:
+    - 440
+    - 1400
+    rotation: 0
+    state: enabled
+- name: lpf_rx
+  id: fir_filter_xxx
+  parameters:
+    decim: 1
+    samp_delay: 0
+    type: ccf
+    taps: lpf_taps
+  states:
+    bus_sink: false
+    bus_source: false
+    bus_structure: null
+    coordinate:
+    - 440
+    - 1510
+    rotation: 0
+    state: enabled
+- name: receiver
+  id: epy_block
+  parameters:
+    _source_code: "import os\nimport queue\nimport sys\nimport threading\n\n# Make\
+      \ the rxproto package importable when GRC runs this file.\n_here = os.path.dirname(os.path.abspath(__file__))\
+      \ if '__file__' in globals() else os.getcwd()\nfor _p in (_here, os.path.dirname(_here),\
+      \ os.getcwd()):\n    if _p not in sys.path:\n        sys.path.insert(0, _p)\n\
+      \nimport numpy as np\nfrom gnuradio import gr\nfrom rxproto.signal_io import\
+      \ Signal\nfrom rxproto.pipeline import receive_signal\n\n# The GNU Radio worker\
+      \ thread has a small native stack; scipy/numpy inside\n# receive_signal needs\
+      \ a deeper one, so the heavy work runs on this thread.\n_WORKER_STACK = 64 *\
+      \ 1024 * 1024\n\n\nclass blk(gr.sync_block):\n    \"\"\"数字接收系统: 观测 -> 干扰抑制 ->\
+      \ 分段 -> 识别 -> 解调 -> 报文恢复.\"\"\"\n\n    def __init__(self, fs=1000000.0, sig_file='sim/sim_signal.cfile',\n\
+      \                 truth_file='', out_dir='out_grc'):\n        gr.sync_block.__init__(\n\
+      \            self, name='数字接收机', in_sig=[np.complex64], out_sig=None)\n    \
+      \    self.fs = float(fs)\n        self.sig_file = sig_file\n        self.truth_file\
+      \ = truth_file or None\n        self.out_dir = out_dir\n        self.buf = np.empty(0,\
+      \ dtype=np.complex64)\n        self.done = False\n        try:\n           \
+      \ self.expected = os.path.getsize(sig_file) // 8   # complex64\n        except\
+      \ OSError:\n            self.expected = 0\n        self._jobs = queue.Queue()\n\
+      \        old = threading.stack_size()\n        try:\n            threading.stack_size(_WORKER_STACK)\n\
+      \        except (ValueError, RuntimeError):\n            pass\n        self._worker\
+      \ = threading.Thread(target=self._worker_main, name='rx-worker',\n         \
+      \                               daemon=True)\n        self._worker.start()\n\
+      \        threading.stack_size(old)\n\n    def _worker_main(self):\n        while\
+      \ True:\n            job, done = self._jobs.get()\n            if job is None:\n\
+      \                return\n            try:\n                self._process(job)\n\
+      \            except Exception as exc:  # never leave work() waiting forever\n\
+      \                print('[rx] processing error: %s' % exc)\n            finally:\n\
+      \                done.set()\n\n    def _submit_and_wait(self, samples):\n  \
+      \      done = threading.Event()\n        self._jobs.put((samples, done))\n \
+      \       done.wait()\n\n    def _process(self, samples):\n        if len(samples)\
+      \ < 512:\n            return\n        rep = receive_signal(\n            Signal(np.asarray(samples,\
+      \ dtype=np.complex64), self.fs),\n            out_dir=self.out_dir, truth_path=self.truth_file,\
+      \ plot=False)\n        lines = []\n        for s in rep['segments']:\n     \
+      \       t = s.get('truth', {})\n            lines.append('[接收机] %-4s 符号率=%8.1f\
+      \ Hz 识别正确=%s BER=%s 报文=%r' % (\n                s['modulation'], s['symbol_rate_hz'],\
+      \ t.get('mod_correct', '?'),\n                t.get('best_ber', '?'), s['best_text']))\n\
+      \            # ASCII-safe console line (Windows consoles are often GBK)\n  \
+      \          print('[rx] %-4s sr=%8.1f Hz mod_ok=%s ber=%s text=%r' % (\n    \
+      \            s['modulation'], s['symbol_rate_hz'], t.get('mod_correct', 'n/a'),\n\
+      \                t.get('best_ber', 'n/a'),\n                str(s['best_text']).encode('ascii',\
+      \ 'backslashreplace').decode('ascii')))\n        lines.append('[接收机] 窄带干扰(Hz):\
+      \ %s' % rep['interference']['notched_hz'])\n        text = '\\n'.join(lines)\n\
+      \        print('[rx] notched interferers (Hz): %s' % rep['interference']['notched_hz'])\n\
+      \        os.makedirs(self.out_dir, exist_ok=True)\n        path = os.path.join(self.out_dir,\
+      \ 'recovered_messages.txt')\n        with open(path, 'w', encoding='utf-8')\
+      \ as f:\n            f.write(text + '\\n')\n\n    def work(self, input_items,\
+      \ output_items):\n        x = input_items[0]\n        if self.done:\n      \
+      \      return len(x)\n        self.buf = np.concatenate([self.buf, x])\n   \
+      \     if self.expected and len(self.buf) >= self.expected:\n            self._submit_and_wait(self.buf[:self.expected])\n\
+      \            self.done = True\n            self.buf = np.empty(0, dtype=np.complex64)\n\
+      \        return len(x)\n\n    def stop(self):\n        if not self.done:\n \
+      \           self._submit_and_wait(self.buf)\n            self.done = True\n\
+      \        self._jobs.put((None, None))\n        self._worker.join(timeout=5.0)\n"
+    affinity: ''
+    alias: 数字接收机
+    comment: ''
+    fs: samp_rate
+    sig_file: sig_file
+    truth_file: truth_file
+    out_dir: out_dir
+    maxoutbuf: '0'
+    minoutbuf: '0'
+  states:
+    _io_cache: ''
+    bus_sink: false
+    bus_source: false
+    bus_structure: null
+    coordinate:
+    - 440
+    - 1620
+    rotation: 0
+    state: true
+- name: ask_mag
+  id: blocks_complex_to_mag
+  parameters:
+    vlen: 1
+  states:
+    bus_sink: false
+    bus_source: false
+    bus_structure: null
+    coordinate:
+    - 820
+    - 80
+    rotation: 0
+    state: enabled
+- name: ask_agc
+  id: analog_agc_xx
+  parameters:
+    rate: 0.0001
+    reference: 1.0
+    gain: 1.0
+    max_gain: 65536
+    type: float
+  states:
+    bus_sink: false
+    bus_source: false
+    bus_structure: null
+    coordinate:
+    - 820
+    - 190
+    rotation: 0
+    state: enabled
+- name: ask_lpf
+  id: fir_filter_xxx
+  parameters:
+    decim: 1
+    samp_delay: 0
+    type: fff
+    taps: firdes.low_pass(1.0, samp_rate, 60e3, 20e3)
+  states:
+    bus_sink: false
+    bus_source: false
+    bus_structure: null
+    coordinate:
+    - 820
+    - 300
+    rotation: 0
+    state: enabled
+- name: ask_slicer
+  id: digital_binary_slicer_fb
+  parameters: {}
+  states:
+    bus_sink: false
+    bus_source: false
+    bus_structure: null
+    coordinate:
+    - 820
+    - 410
+    rotation: 0
+    state: enabled
+- name: ask_b2f
+  id: blocks_char_to_float
+  parameters:
+    vlen: 1
+    scale: 1.0
+  states:
+    bus_sink: false
+    bus_source: false
+    bus_structure: null
+    coordinate:
+    - 820
+    - 520
+    rotation: 0
+    state: enabled
+- name: ask_sync
+  id: digital_symbol_sync_xx
+  parameters:
+    constellation: constellation_bpsk.base()
+    sps: sps
+    ted_gain: 1.0
+    loop_bw: sync_bw
+    damping: 1.0
+    max_dev: 1.5
+    osps: 1
+    nfilters: 32
+    pfb_mf_taps: '[]'
+    type: ff
+    ted_type: digital.TED_MUELLER_AND_MULLER
+    resamp_type: digital.IR_MMSE_8TAP
+  states:
+    bus_sink: false
+    bus_source: false
+    bus_structure: null
+    coordinate:
+    - 820
+    - 630
+    rotation: 0
+    state: enabled
+- name: ask_slicer2
+  id: digital_binary_slicer_fb
+  parameters: {}
+  states:
+    bus_sink: false
+    bus_source: false
+    bus_structure: null
+    coordinate:
+    - 820
+    - 740
+    rotation: 0
+    state: enabled
+- name: ask_corr
+  id: digital_correlate_access_code_tag_xx
+  parameters:
+    access_code: access_code
+    type: byte
+    threshold: 0
+    tagname: sync
+  states:
+    bus_sink: false
+    bus_source: false
+    bus_structure: null
+    coordinate:
+    - 820
+    - 850
+    rotation: 0
+    state: enabled
+- name: ask_pack
+  id: blocks_pack_k_bits_bb
+  parameters:
+    k: 8
+  states:
+    bus_sink: false
+    bus_source: false
+    bus_structure: null
+    coordinate:
+    - 820
+    - 960
+    rotation: 0
+    state: enabled
+- name: ask_file
+  id: blocks_file_sink
+  parameters:
+    vlen: 1
+    unbuffered: 'False'
+    append: 'False'
+    file: bit_file_ask
+    type: byte
+  states:
+    bus_sink: false
+    bus_source: false
+    bus_structure: null
+    coordinate:
+    - 820
+    - 1070
+    rotation: 0
+    state: enabled
+- name: ask_probe
+  id: blocks_probe_signal_x
+  parameters:
+    type: float
+  states:
+    bus_sink: false
+    bus_source: false
+    bus_structure: null
+    coordinate:
+    - 820
+    - 1180
+    rotation: 0
+    state: enabled
+- name: ask_soft_file
+  id: blocks_file_sink
+  parameters:
+    vlen: 1
+    unbuffered: 'False'
+    append: 'False'
+    file: out_dir + '/ask_soft.f32'
+    type: float
+  states:
+    bus_sink: false
+    bus_source: false
+    bus_structure: null
+    coordinate:
+    - 820
+    - 1290
+    rotation: 0
+    state: enabled
+- name: ask_vec
+  id: blocks_vector_sink_x
+  parameters:
+    vlen: 1
+    reserve_items: 1024
+    type: float
+  states:
+    bus_sink: false
+    bus_source: false
+    bus_structure: null
+    coordinate:
+    - 820
+    - 1400
+    rotation: 0
+    state: enabled
+- name: fsk_demod
+  id: analog_quadrature_demod_cf
+  parameters:
+    gain: fsk_gain
+  states:
+    bus_sink: false
+    bus_source: false
+    bus_structure: null
+    coordinate:
+    - 1200
+    - 80
+    rotation: 0
+    state: enabled
+- name: fsk_lpf
+  id: fir_filter_xxx
+  parameters:
+    decim: 1
+    samp_delay: 0
+    type: fff
+    taps: firdes.low_pass(1.0, samp_rate, 80e3, 30e3)
+  states:
+    bus_sink: false
+    bus_source: false
+    bus_structure: null
+    coordinate:
+    - 1200
+    - 190
+    rotation: 0
+    state: enabled
+- name: fsk_agc
+  id: analog_agc_xx
+  parameters:
+    rate: 0.0001
+    reference: 1.0
+    gain: 1.0
+    max_gain: 65536
+    type: float
+  states:
+    bus_sink: false
+    bus_source: false
+    bus_structure: null
+    coordinate:
+    - 1200
+    - 300
+    rotation: 0
+    state: enabled
+- name: fsk_slicer
+  id: digital_binary_slicer_fb
+  parameters: {}
+  states:
+    bus_sink: false
+    bus_source: false
+    bus_structure: null
+    coordinate:
+    - 1200
+    - 410
+    rotation: 0
+    state: enabled
+- name: fsk_b2f
+  id: blocks_char_to_float
+  parameters:
+    vlen: 1
+    scale: 1.0
+  states:
+    bus_sink: false
+    bus_source: false
+    bus_structure: null
+    coordinate:
+    - 1200
+    - 520
+    rotation: 0
+    state: enabled
+- name: fsk_sync
+  id: digital_symbol_sync_xx
+  parameters:
+    constellation: constellation_bpsk.base()
+    sps: sps
+    ted_gain: 1.0
+    loop_bw: sync_bw
+    damping: 1.0
+    max_dev: 1.5
+    osps: 1
+    nfilters: 32
+    pfb_mf_taps: '[]'
+    type: ff
+    ted_type: digital.TED_MUELLER_AND_MULLER
+    resamp_type: digital.IR_MMSE_8TAP
+  states:
+    bus_sink: false
+    bus_source: false
+    bus_structure: null
+    coordinate:
+    - 1200
+    - 630
+    rotation: 0
+    state: enabled
+- name: fsk_slicer2
+  id: digital_binary_slicer_fb
+  parameters: {}
+  states:
+    bus_sink: false
+    bus_source: false
+    bus_structure: null
+    coordinate:
+    - 1200
+    - 740
+    rotation: 0
+    state: enabled
+- name: fsk_corr
+  id: digital_correlate_access_code_tag_xx
+  parameters:
+    access_code: access_code
+    type: byte
+    threshold: 0
+    tagname: sync
+  states:
+    bus_sink: false
+    bus_source: false
+    bus_structure: null
+    coordinate:
+    - 1200
+    - 850
+    rotation: 0
+    state: enabled
+- name: fsk_pack
+  id: blocks_pack_k_bits_bb
+  parameters:
+    k: 8
+  states:
+    bus_sink: false
+    bus_source: false
+    bus_structure: null
+    coordinate:
+    - 1200
+    - 960
+    rotation: 0
+    state: enabled
+- name: fsk_file
+  id: blocks_file_sink
+  parameters:
+    vlen: 1
+    unbuffered: 'False'
+    append: 'False'
+    file: bit_file_fsk
+    type: byte
+  states:
+    bus_sink: false
+    bus_source: false
+    bus_structure: null
+    coordinate:
+    - 1200
+    - 1070
+    rotation: 0
+    state: enabled
+- name: fsk_probe
+  id: blocks_probe_signal_x
+  parameters:
+    type: float
+  states:
+    bus_sink: false
+    bus_source: false
+    bus_structure: null
+    coordinate:
+    - 1200
+    - 1180
+    rotation: 0
+    state: enabled
+- name: fsk_disc_file
+  id: blocks_file_sink
+  parameters:
+    vlen: 1
+    unbuffered: 'False'
+    append: 'False'
+    file: out_dir + '/fsk_disc.f32'
+    type: float
+  states:
+    bus_sink: false
+    bus_source: false
+    bus_structure: null
+    coordinate:
+    - 1200
+    - 1290
+    rotation: 0
+    state: enabled
+- name: fsk_vec
+  id: blocks_vector_sink_x
+  parameters:
+    vlen: 1
+    reserve_items: 1024
+    type: float
+  states:
+    bus_sink: false
+    bus_source: false
+    bus_structure: null
+    coordinate:
+    - 1200
+    - 1400
+    rotation: 0
+    state: enabled
+- name: bpsk_costas
+  id: digital_costas_loop_cc
+  parameters:
+    use_snr: 'False'
+    w: costas_bw
+    order: 2
+  states:
+    bus_sink: false
+    bus_source: false
+    bus_structure: null
+    coordinate:
+    - 1580
+    - 80
+    rotation: 0
+    state: enabled
+- name: bpsk_sync
+  id: digital_symbol_sync_xx
+  parameters:
+    constellation: constellation_bpsk.base()
+    sps: sps
+    ted_gain: 1.0
+    loop_bw: sync_bw
+    damping: 1.0
+    max_dev: 1.5
+    osps: 1
+    nfilters: 32
+    pfb_mf_taps: '[]'
+    type: cc
+    ted_type: digital.TED_MUELLER_AND_MULLER
+    resamp_type: digital.IR_MMSE_8TAP
+  states:
+    bus_sink: false
+    bus_source: false
+    bus_structure: null
+    coordinate:
+    - 1580
+    - 190
+    rotation: 0
+    state: enabled
+- name: bpsk_dec
+  id: digital_constellation_decoder_cb
+  parameters:
+    constellation: constellation_bpsk
+  states:
+    bus_sink: false
+    bus_source: false
+    bus_structure: null
+    coordinate:
+    - 1580
+    - 300
+    rotation: 0
+    state: enabled
+- name: bpsk_diff
+  id: digital_diff_decoder_bb
+  parameters:
+    coding: digital.DIFF_DIFFERENTIAL
+    modulus: 2
+  states:
+    bus_sink: false
+    bus_source: false
+    bus_structure: null
+    coordinate:
+    - 1580
+    - 410
+    rotation: 0
+    state: enabled
+- name: bpsk_corr
+  id: digital_correlate_access_code_tag_xx
+  parameters:
+    access_code: access_code
+    type: byte
+    threshold: 0
+    tagname: sync
+  states:
+    bus_sink: false
+    bus_source: false
+    bus_structure: null
+    coordinate:
+    - 1580
+    - 520
+    rotation: 0
+    state: enabled
+- name: bpsk_pack
+  id: blocks_pack_k_bits_bb
+  parameters:
+    k: 8
+  states:
+    bus_sink: false
+    bus_source: false
+    bus_structure: null
+    coordinate:
+    - 1580
+    - 630
+    rotation: 0
+    state: enabled
+- name: bpsk_file
+  id: blocks_file_sink
+  parameters:
+    vlen: 1
+    unbuffered: 'False'
+    append: 'False'
+    file: bit_file_bpsk
+    type: byte
+  states:
+    bus_sink: false
+    bus_source: false
+    bus_structure: null
+    coordinate:
+    - 1580
+    - 740
+    rotation: 0
+    state: enabled
+- name: bpsk_probe
+  id: blocks_probe_signal_x
+  parameters:
+    type: complex
+  states:
+    bus_sink: false
+    bus_source: false
+    bus_structure: null
+    coordinate:
+    - 1580
+    - 850
+    rotation: 0
+    state: enabled
+- name: bpsk_sym_file
+  id: blocks_file_sink
+  parameters:
+    vlen: 1
+    unbuffered: 'False'
+    append: 'False'
+    file: out_dir + '/bpsk_symbols.cfile'
+    type: complex
+  states:
+    bus_sink: false
+    bus_source: false
+    bus_structure: null
+    coordinate:
+    - 1580
+    - 960
+    rotation: 0
+    state: enabled
+- name: bpsk_vec
+  id: blocks_vector_sink_x
+  parameters:
+    vlen: 1
+    reserve_items: 1024
+    type: complex
+  states:
+    bus_sink: false
+    bus_source: false
+    bus_structure: null
+    coordinate:
+    - 1580
+    - 1070
+    rotation: 0
+    state: enabled
+- name: qpsk_costas
+  id: digital_costas_loop_cc
+  parameters:
+    use_snr: 'False'
+    w: costas_bw
+    order: 4
+  states:
+    bus_sink: false
+    bus_source: false
+    bus_structure: null
+    coordinate:
+    - 1960
+    - 80
+    rotation: 0
+    state: enabled
+- name: qpsk_sync
+  id: digital_symbol_sync_xx
+  parameters:
+    constellation: constellation_qpsk.base()
+    sps: sps
+    ted_gain: 1.0
+    loop_bw: sync_bw
+    damping: 1.0
+    max_dev: 1.5
+    osps: 1
+    nfilters: 32
+    pfb_mf_taps: '[]'
+    type: cc
+    ted_type: digital.TED_MUELLER_AND_MULLER
+    resamp_type: digital.IR_MMSE_8TAP
+  states:
+    bus_sink: false
+    bus_source: false
+    bus_structure: null
+    coordinate:
+    - 1960
+    - 190
+    rotation: 0
+    state: enabled
+- name: qpsk_dec
+  id: digital_constellation_decoder_cb
+  parameters:
+    constellation: constellation_qpsk
+  states:
+    bus_sink: false
+    bus_source: false
+    bus_structure: null
+    coordinate:
+    - 1960
+    - 300
+    rotation: 0
+    state: enabled
+- name: qpsk_diff
+  id: digital_diff_decoder_bb
+  parameters:
+    coding: digital.DIFF_DIFFERENTIAL
+    modulus: 4
+  states:
+    bus_sink: false
+    bus_source: false
+    bus_structure: null
+    coordinate:
+    - 1960
+    - 410
+    rotation: 0
+    state: enabled
+- name: qpsk_unpack
+  id: blocks_unpack_k_bits_bb
+  parameters:
+    k: 2
+  states:
+    bus_sink: false
+    bus_source: false
+    bus_structure: null
+    coordinate:
+    - 1960
+    - 520
+    rotation: 0
+    state: enabled
+- name: qpsk_corr
+  id: digital_correlate_access_code_tag_xx
+  parameters:
+    access_code: access_code
+    type: byte
+    threshold: 0
+    tagname: sync
+  states:
+    bus_sink: false
+    bus_source: false
+    bus_structure: null
+    coordinate:
+    - 1960
+    - 630
+    rotation: 0
+    state: enabled
+- name: qpsk_pack
+  id: blocks_pack_k_bits_bb
+  parameters:
+    k: 8
+  states:
+    bus_sink: false
+    bus_source: false
+    bus_structure: null
+    coordinate:
+    - 1960
+    - 740
+    rotation: 0
+    state: enabled
+- name: qpsk_file
+  id: blocks_file_sink
+  parameters:
+    vlen: 1
+    unbuffered: 'False'
+    append: 'False'
+    file: bit_file_qpsk
+    type: byte
+  states:
+    bus_sink: false
+    bus_source: false
+    bus_structure: null
+    coordinate:
+    - 1960
+    - 850
+    rotation: 0
+    state: enabled
+- name: qpsk_probe
+  id: blocks_probe_signal_x
+  parameters:
+    type: complex
+  states:
+    bus_sink: false
+    bus_source: false
+    bus_structure: null
+    coordinate:
+    - 1960
+    - 960
+    rotation: 0
+    state: enabled
+- name: qpsk_sym_file
+  id: blocks_file_sink
+  parameters:
+    vlen: 1
+    unbuffered: 'False'
+    append: 'False'
+    file: out_dir + '/qpsk_symbols.cfile'
+    type: complex
+  states:
+    bus_sink: false
+    bus_source: false
+    bus_structure: null
+    coordinate:
+    - 1960
+    - 1070
+    rotation: 0
+    state: enabled
+- name: qpsk_vec
+  id: blocks_vector_sink_x
+  parameters:
+    vlen: 1
+    reserve_items: 1024
+    type: complex
+  states:
+    bus_sink: false
+    bus_source: false
+    bus_structure: null
+    coordinate:
+    - 1960
+    - 1180
+    rotation: 0
+    state: enabled
+- name: fec_data
+  id: blocks_vector_source_x
+  parameters:
+    vector: '[1, 0, 1, 1, 0, 0, 1, 0, 1, 1, 1, 0, 0, 1, 0, 1, 0, 1, 1, 0, 0, 1, 1,
+      0, 1, 0, 0, 1, 1, 1, 0, 0]'
+    tags: '[]'
+    repeat: 'False'
+    vlen: 1
+    type: byte
+  states:
+    bus_sink: false
+    bus_source: false
+    bus_structure: null
+    coordinate:
+    - 2340
+    - 80
+    rotation: 0
+    state: enabled
+- name: fec_enc
+  id: fec_encode_ccsds_27_bb
+  parameters: {}
+  states:
+    bus_sink: false
+    bus_source: false
+    bus_structure: null
+    coordinate:
+    - 2340
+    - 190
+    rotation: 0
+    state: enabled
+- name: fec_c2f
+  id: blocks_char_to_float
+  parameters:
+    vlen: 1
+    scale: 1.0
+  states:
+    bus_sink: false
+    bus_source: false
+    bus_structure: null
+    coordinate:
+    - 2340
+    - 300
+    rotation: 0
+    state: enabled
+- name: fec_dec
+  id: fec_decode_ccsds_27_fb
+  parameters: {}
+  states:
+    bus_sink: false
+    bus_source: false
+    bus_structure: null
+    coordinate:
+    - 2340
+    - 410
+    rotation: 0
+    state: enabled
+- name: fec_c2f2
+  id: blocks_char_to_float
+  parameters:
+    vlen: 1
+    scale: 1.0
+  states:
+    bus_sink: false
+    bus_source: false
+    bus_structure: null
+    coordinate:
+    - 2340
+    - 520
+    rotation: 0
+    state: enabled
+- name: fec_dec_file
+  id: blocks_file_sink
+  parameters:
+    vlen: 1
+    unbuffered: 'False'
+    append: 'False'
+    file: out_dir + '/fec_decoded.bin'
+    type: byte
+  states:
+    bus_sink: false
+    bus_source: false
+    bus_structure: null
+    coordinate:
+    - 2340
+    - 630
+    rotation: 0
+    state: enabled
+- name: fec_ref_file
+  id: blocks_file_sink
+  parameters:
+    vlen: 1
+    unbuffered: 'False'
+    append: 'False'
+    file: out_dir + '/fec_reference.bin'
+    type: byte
+  states:
+    bus_sink: false
+    bus_source: false
+    bus_structure: null
+    coordinate:
+    - 2340
+    - 740
+    rotation: 0
+    state: enabled
+- name: fec_vec
+  id: blocks_vector_sink_x
+  parameters:
+    vlen: 1
+    reserve_items: 1024
+    type: float
+  states:
+    bus_sink: false
+    bus_source: false
+    bus_structure: null
+    coordinate:
+    - 2340
+    - 850
+    rotation: 0
+    state: enabled
+- name: pdu_tags
+  id: pdu_tags_to_pdu_x
+  parameters:
+    start_tag: sync
+    end_tag: sync
+    max_pdu_size: 1024
+    rate: samp_rate
+    prepend: '[]'
+    cfg_port: 'False'
+    pub_det: 'False'
+    tail_size: 0
+    eob_alignment: 1
+    eob_offset: 0
+    start_time: 0.0
+    boost_time: 'False'
+    type: b
+  states:
+    bus_sink: false
+    bus_source: false
+    bus_structure: null
+    coordinate:
+    - 2340
+    - 960
+    rotation: 0
+    state: enabled
+- name: pdu_lam
+  id: pdu_pdu_lambda
+  parameters:
+    fn: 'lambda x: x'
+    metadict: Metadata
+    key: pmt.intern("key")
+  states:
+    bus_sink: false
+    bus_source: false
+    bus_structure: null
+    coordinate:
+    - 2340
+    - 1070
+    rotation: 0
+    state: enabled
+- name: msg_debug
+  id: blocks_message_debug
+  parameters:
+    en_uvec: 'True'
+    log_level: info
+  states:
+    bus_sink: false
+    bus_source: false
+    bus_structure: null
+    coordinate:
+    - 2340
+    - 1180
+    rotation: 0
+    state: enabled
+- name: tag_src
+  id: blocks_tag_debug
+  parameters:
+    filter: '""'
+    num_inputs: 1
+    vlen: 1
+    display: 'True'
+    type: complex
+    name: 源信号标签
+  states:
+    bus_sink: false
+    bus_source: false
+    bus_structure: null
+    coordinate:
+    - 2340
+    - 1290
+    rotation: 0
+    state: enabled
+- name: mag_rx
+  id: blocks_complex_to_mag
+  parameters:
+    vlen: 1
+  states:
+    bus_sink: false
+    bus_source: false
+    bus_structure: null
+    coordinate:
+    - 2720
+    - 80
+    rotation: 0
+    state: enabled
+- name: mag_file
+  id: blocks_file_sink
+  parameters:
+    vlen: 1
+    unbuffered: 'False'
+    append: 'False'
+    file: out_dir + '/lab_mag.f32'
+    type: float
+  states:
+    bus_sink: false
+    bus_source: false
+    bus_structure: null
+    coordinate:
+    - 2720
+    - 190
+    rotation: 0
+    state: enabled
+- name: probe_mag
+  id: blocks_probe_signal_x
+  parameters:
+    type: float
+  states:
+    bus_sink: false
+    bus_source: false
+    bus_structure: null
+    coordinate:
+    - 2720
+    - 300
+    rotation: 0
+    state: enabled
+- name: probe_avg
+  id: analog_probe_avg_mag_sqrd_x
+  parameters:
+    threshold: 0
+    alpha: 0.1
+    type: float
+  states:
+    bus_sink: false
+    bus_source: false
+    bus_structure: null
+    coordinate:
+    - 2720
+    - 410
+    rotation: 0
+    state: enabled
+- name: tag_lpf
+  id: blocks_tag_debug
+  parameters:
+    filter: '""'
+    num_inputs: 1
+    vlen: 1
+    display: 'True'
+    type: complex
+    name: 滤波后标签
+  states:
+    bus_sink: false
+    bus_source: false
+    bus_structure: null
+    coordinate:
+    - 2720
+    - 520
+    rotation: 0
+    state: enabled
+- name: file_iq
+  id: blocks_file_sink
+  parameters:
+    vlen: 1
+    unbuffered: 'False'
+    append: 'False'
+    file: out_dir + '/lab_filtered.cfile'
+    type: complex
+  states:
+    bus_sink: false
+    bus_source: false
+    bus_structure: null
+    coordinate:
+    - 2720
+    - 630
+    rotation: 0
+    state: enabled
+- name: vec_iq
+  id: blocks_vector_sink_x
+  parameters:
+    vlen: 1
+    reserve_items: 1024
+    type: complex
+  states:
+    bus_sink: false
+    bus_source: false
+    bus_structure: null
+    coordinate:
+    - 2720
+    - 740
+    rotation: 0
+    state: enabled
+connections:
+- - file_source
+  - '0'
+  - throttle
+  - '0'
+- - throttle
+  - '0'
+  - add_signal
+  - '0'
+- - tone1
+  - '0'
+  - add_tones1
+  - '0'
+- - tone2
+  - '0'
+  - add_tones1
+  - '1'
+- - add_tones1
+  - '0'
+  - add_tones2
+  - '0'
+- - tone3
+  - '0'
+  - add_tones2
+  - '1'
+- - add_tones2
+  - '0'
+  - add_noise
+  - '0'
+- - noise_src
+  - '0'
+  - add_noise
+  - '1'
+- - add_noise
+  - '0'
+  - add_signal
+  - '1'
+- - add_signal
+  - '0'
+  - channel
+  - '0'
+- - channel
+  - '0'
+  - agc_rx
+  - '0'
+- - agc_rx
+  - '0'
+  - gain_rx
+  - '0'
+- - gain_rx
+  - '0'
+  - lpf_rx
+  - '0'
+- - throttle
+  - '0'
+  - receiver
+  - '0'
+- - lpf_rx
+  - '0'
+  - ask_mag
+  - '0'
+- - ask_mag
+  - '0'
+  - ask_agc
+  - '0'
+- - ask_agc
+  - '0'
+  - ask_lpf
+  - '0'
+- - ask_lpf
+  - '0'
+  - ask_slicer
+  - '0'
+- - ask_slicer
+  - '0'
+  - ask_b2f
+  - '0'
+- - ask_b2f
+  - '0'
+  - ask_sync
+  - '0'
+- - ask_sync
+  - '0'
+  - ask_slicer2
+  - '0'
+- - ask_slicer2
+  - '0'
+  - ask_corr
+  - '0'
+- - ask_corr
+  - '0'
+  - ask_pack
+  - '0'
+- - ask_pack
+  - '0'
+  - ask_file
+  - '0'
+- - ask_lpf
+  - '0'
+  - ask_probe
+  - '0'
+- - ask_sync
+  - '0'
+  - ask_soft_file
+  - '0'
+- - ask_lpf
+  - '0'
+  - ask_vec
+  - '0'
+- - lpf_rx
+  - '0'
+  - fsk_demod
+  - '0'
+- - fsk_demod
+  - '0'
+  - fsk_lpf
+  - '0'
+- - fsk_lpf
+  - '0'
+  - fsk_agc
+  - '0'
+- - fsk_agc
+  - '0'
+  - fsk_slicer
+  - '0'
+- - fsk_slicer
+  - '0'
+  - fsk_b2f
+  - '0'
+- - fsk_b2f
+  - '0'
+  - fsk_sync
+  - '0'
+- - fsk_sync
+  - '0'
+  - fsk_slicer2
+  - '0'
+- - fsk_slicer2
+  - '0'
+  - fsk_corr
+  - '0'
+- - fsk_corr
+  - '0'
+  - fsk_pack
+  - '0'
+- - fsk_pack
+  - '0'
+  - fsk_file
+  - '0'
+- - fsk_lpf
+  - '0'
+  - fsk_probe
+  - '0'
+- - fsk_lpf
+  - '0'
+  - fsk_disc_file
+  - '0'
+- - fsk_lpf
+  - '0'
+  - fsk_vec
+  - '0'
+- - lpf_rx
+  - '0'
+  - bpsk_costas
+  - '0'
+- - bpsk_costas
+  - '0'
+  - bpsk_sync
+  - '0'
+- - bpsk_sync
+  - '0'
+  - bpsk_dec
+  - '0'
+- - bpsk_dec
+  - '0'
+  - bpsk_diff
+  - '0'
+- - bpsk_diff
+  - '0'
+  - bpsk_corr
+  - '0'
+- - bpsk_corr
+  - '0'
+  - bpsk_pack
+  - '0'
+- - bpsk_pack
+  - '0'
+  - bpsk_file
+  - '0'
+- - bpsk_costas
+  - '0'
+  - bpsk_probe
+  - '0'
+- - bpsk_sync
+  - '0'
+  - bpsk_sym_file
+  - '0'
+- - bpsk_sync
+  - '0'
+  - bpsk_vec
+  - '0'
+- - lpf_rx
+  - '0'
+  - qpsk_costas
+  - '0'
+- - qpsk_costas
+  - '0'
+  - qpsk_sync
+  - '0'
+- - qpsk_sync
+  - '0'
+  - qpsk_dec
+  - '0'
+- - qpsk_dec
+  - '0'
+  - qpsk_diff
+  - '0'
+- - qpsk_diff
+  - '0'
+  - qpsk_unpack
+  - '0'
+- - qpsk_unpack
+  - '0'
+  - qpsk_corr
+  - '0'
+- - qpsk_corr
+  - '0'
+  - qpsk_pack
+  - '0'
+- - qpsk_pack
+  - '0'
+  - qpsk_file
+  - '0'
+- - qpsk_costas
+  - '0'
+  - qpsk_probe
+  - '0'
+- - qpsk_sync
+  - '0'
+  - qpsk_sym_file
+  - '0'
+- - qpsk_sync
+  - '0'
+  - qpsk_vec
+  - '0'
+- - fec_data
+  - '0'
+  - fec_enc
+  - '0'
+- - fec_enc
+  - '0'
+  - fec_c2f
+  - '0'
+- - fec_c2f
+  - '0'
+  - fec_dec
+  - '0'
+- - fec_dec
+  - '0'
+  - fec_c2f2
+  - '0'
+- - fec_dec
+  - '0'
+  - fec_dec_file
+  - '0'
+- - fec_data
+  - '0'
+  - fec_ref_file
+  - '0'
+- - fec_c2f2
+  - '0'
+  - fec_vec
+  - '0'
+- - ask_corr
+  - '0'
+  - pdu_tags
+  - '0'
+- - pdu_tags
+  - pdus
+  - pdu_lam
+  - pdu
+- - pdu_lam
+  - pdu
+  - msg_debug
+  - print
+- - file_source
+  - '0'
+  - tag_src
+  - '0'
+- - lpf_rx
+  - '0'
+  - mag_rx
+  - '0'
+- - mag_rx
+  - '0'
+  - mag_file
+  - '0'
+- - mag_rx
+  - '0'
+  - probe_mag
+  - '0'
+- - lpf_rx
+  - '0'
+  - probe_avg
+  - '0'
+- - lpf_rx
+  - '0'
+  - tag_lpf
+  - '0'
+- - lpf_rx
+  - '0'
+  - file_iq
+  - '0'
+- - lpf_rx
+  - '0'
+  - vec_iq
+  - '0'
+metadata:
+  file_format: 1
+  grc_version: 3.10.12.0
